@@ -76,11 +76,6 @@ function renderForm(f) {
     ${title}
     <section class="panel chant"><div class="cgrid">
       <div>
-        <div class="tabs">
-          <button class="chip" data-s="de">देवनागरी</button>
-          <button class="chip" data-s="te" style="font-family:'Noto Sans Telugu'">తెలుగు</button>
-          <button class="chip" data-s="la">Roman</button>
-        </div>
         <div class="verse" id="verse" lang="sa"></div>
         <p class="mean"><b>Meaning:</b> ${esc(f.meaning)}</p>
       </div>
@@ -100,7 +95,7 @@ function renderForm(f) {
     <section class="sec">
       <h2>Say it word by word</h2>
       <p class="lede">Each word is split into syllables. Tap a word to hear your device's voice say it, then copy the chanter in the video.</p>
-      <div class="words" id="words">${f.words.map((w, j) => `<button class="word" data-w="${j}"><span class="dv">${esc(w[0])}</span><span class="sy">${esc(w[1])}</span><span class="mn">${esc(w[2])}</span></button>`).join("")}</div>
+      <div class="words" id="words">${f.words.map((w, j) => `<button class="word" data-w="${j}"><span class="dv te">${esc(w[3])}</span><span class="sy">${esc(w[1])}</span><span class="mn">${esc(w[2])}</span></button>`).join("")}</div>
       <ul class="tips">
         <li><b>Keep every vowel.</b> Short final vowels are spoken in Sanskrit, so don't clip the ends of words.</li>
         <li><b>Long vowels (ā, ī, ū)</b> are held twice as long as short ones.</li>
@@ -170,15 +165,9 @@ function renderForm(f) {
   }));
   $("gridBtn").addEventListener("click", () => { gridOn = !gridOn; store.set("rd-grid", gridOn); drawGrid(); });
 
-  /* verse */
-  let script = store.get("rd-script", "de");
-  const renderVerse = () => {
-    $("verse").className = "verse " + script;
-    $("verse").innerHTML = f.verse[script].map((l, j) => `<span class="seg" data-i="${j}">${esc(nb(l))}</span>`).join("");
-    document.querySelectorAll(".tabs .chip").forEach(x => x.setAttribute("aria-pressed", x.dataset.s === script));
-  };
-  renderVerse();
-  document.querySelectorAll(".tabs .chip").forEach(b => b.addEventListener("click", () => { script = b.dataset.s; store.set("rd-script", script); renderVerse(); }));
+  /* verse, in Telugu script */
+  $("verse").className = "verse te";
+  $("verse").innerHTML = f.verse.te.map((l, j) => `<span class="seg" data-i="${j}">${esc(nb(l))}</span>`).join("");
 
   /* steps */
   const sk = "rd-steps-" + f.id; let done = store.get(sk, []);
