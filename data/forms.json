@@ -10364,189 +10364,5057 @@
    "id": "kumara-jnanasaktidhara-svami",
    "no": 1,
    "section": "kumara",
-   "status": "soon",
+   "status": "complete",
    "name": {
     "iast": "Jñānaśaktidhara Svāmī",
     "te": "జ్ఞానశక్తిధర స్వామీ"
    },
-   "bookPage": 21
+   "tagline": "The bearer of the spear of knowledge",
+   "bookPage": 21,
+   "verse": {
+    "te": [
+     "ఏకాస్యం ద్విభుజం వామే వజ్రం దక్షిణజే కరే ।",
+     "ఇచ్ఛాజ్ఞానక్రియాశక్తిరూపం శక్తిధరం భజే ॥"
+    ],
+    "de": [
+     "एकास्यं द्विभुजं वामे वज्रं दक्षिणजे करे ।",
+     "इच्छाज्ञानक्रियाशक्तिरूपं शक्तिधरं भजे ॥"
+    ],
+    "la": [
+     "ekāsyaṃ dvibhujaṃ vāme vajraṃ dakṣiṇaje kare |",
+     "icchā-jñāna-kriyā-śakti-rūpaṃ śakti-dharaṃ bhaje ||"
+    ]
+   },
+   "speech": [
+    {
+     "te": "ఏకాస్యం ద్విభుజం వామే వజ్రం దక్షిణజే కరే",
+     "hi": "एकास्यं द्विभुजं वामे वज्रं दक्षिणजे करे",
+     "en": "ekaasyam dvibhujam vaame vajram dakshinaje kare"
+    },
+    {
+     "te": "ఇచ్ఛాజ్ఞానక్రియాశక్తిరూపం శక్తిధరం భజే",
+     "hi": "इच्छाज्ञानक्रियाशक्तिरूपं शक्तिधरं भजे",
+     "en": "ichchhaa jnaana kriyaa shakti roopam shakti dharam bhaje"
+    }
+   ],
+   "meaning": "I worship the bearer of the spear: one face, two arms, a thunderbolt in his left hand and the spear in his right, the very form of the powers of will, knowledge and action.",
+   "words": [
+    [
+     "एकास्य",
+     "e·kās·ya",
+     "one face",
+     "ఏకాస్య",
+     "एकास्य",
+     "ekaasya"
+    ],
+    [
+     "द्विभुज",
+     "dvi·bhu·ja",
+     "two arms",
+     "ద్విభుజ",
+     "द्विभुज",
+     "dvibhuja"
+    ],
+    [
+     "वाम",
+     "vā·ma",
+     "left",
+     "వామ",
+     "वाम",
+     "vaama"
+    ],
+    [
+     "वज्र",
+     "vaj·ra",
+     "thunderbolt",
+     "వజ్ర",
+     "वज्र",
+     "vajra"
+    ],
+    [
+     "दक्षिण",
+     "dak·ṣi·ṇa",
+     "right",
+     "దక్షిణ",
+     "दक्षिण",
+     "dakshina"
+    ],
+    [
+     "कर",
+     "ka·ra",
+     "hand",
+     "కర",
+     "कर",
+     "kara"
+    ],
+    [
+     "इच्छा",
+     "ic·chā",
+     "will",
+     "ఇచ్ఛా",
+     "इच्छा",
+     "ichchhaa"
+    ],
+    [
+     "ज्ञान",
+     "jñā·na",
+     "knowledge",
+     "జ్ఞాన",
+     "ज्ञान",
+     "jnaana"
+    ],
+    [
+     "क्रिया",
+     "kri·yā",
+     "action",
+     "క్రియా",
+     "क्रिया",
+     "kriyaa"
+    ],
+    [
+     "शक्ति",
+     "śak·ti",
+     "power, the spear",
+     "శక్తి",
+     "शक्ति",
+     "shakti"
+    ],
+    [
+     "भजे",
+     "bha·je",
+     "I worship",
+     "భజే",
+     "भजे",
+     "bhaje"
+    ]
+   ],
+   "handsNote": "The book counts the hands from the bottom up, starting on the god's own right side. In the picture, his right side is on your left.",
+   "hands": [
+    [
+     "Right, 1st from bottom",
+     "Spear (śakti / vel)",
+     "#9aa3a8",
+     "Steel leaf-shaped blade"
+    ],
+    [
+     "Left, 1st from bottom",
+     "Thunderbolt (vajra)",
+     "#d4a017",
+     "Gold"
+    ]
+   ],
+   "steps": [
+    [
+     "Mark the frame",
+     "Draw a vertical centre line and a box for the whole figure. A standing figure is about 2½ units wide and 7 tall. Keep the body symmetrical about the line, except for the hands."
+    ],
+    [
+     "Block the base",
+     "Use the bottom of the box for a round lotus base on a low stepped plinth."
+    ],
+    [
+     "Rough in the body",
+     "Sketch a youthful, slender body standing straight: broad shoulders, narrow waist and long legs, weight evenly on both feet."
+    ],
+    [
+     "Face and crown",
+     "Draw one oval face with two almond eyes and a gentle smile. Top it with a tall conical crown (karaṇḍa-mukuṭa) and long earrings."
+    ],
+    [
+     "Two arms",
+     "Draw two arms: in the right, a spear; in the left, a thunderbolt."
+    ],
+    [
+     "Crown and ornaments",
+     "Draw a tall, tapering crown in stacked rings, then the necklaces, armlets, bracelets, waist belt, anklets and the sacred thread across the chest."
+    ],
+    [
+     "Ink and colour",
+     "Ink the final lines, erase the guides and colour him using the guide below."
+    ]
+   ],
+   "details": [
+    [
+     "Posture",
+     "Standing upright on a lotus base, weight slightly on one leg."
+    ],
+    [
+     "Arms and faces",
+     "2 arms, 1 face."
+    ],
+    [
+     "Colour",
+     "The book does not name a body colour; rakta (red) is the traditional choice."
+    ]
+   ],
+   "palette": [
+    [
+     "Body (skin)",
+     "#d8452b",
+     "Red, like the rising sun",
+     "custom"
+    ],
+    [
+     "Garments",
+     "#f0c419",
+     "Silk, with a woven border",
+     "custom"
+    ],
+    [
+     "Crown & jewellery",
+     "#d4a017",
+     "Gold, with red or green gem dots",
+     "custom"
+    ],
+    [
+     "Spear",
+     "#9aa3a8",
+     "Steel leaf-shaped blade",
+     "custom"
+    ],
+    [
+     "Thunderbolt",
+     "#d4a017",
+     "Gold",
+     "custom"
+    ]
+   ],
+   "colourNote": "The book does not name a body colour for this form; rakta (red) is the traditional choice. Fill the large areas first, then the objects in the hands, and finish with the gold ornaments.",
+   "video": null,
+   "images": {
+    "drawing": "images/drawings/kumara-jnanasaktidhara-svami.png",
+    "proportion": "kasyapa-dasa-tala",
+    "drawingRatio": [
+     366,
+     1146
+    ],
+    "coloured": "images/coloured/kumara-jnanasaktidhara-svami.jpg"
+   }
   },
   {
    "id": "kumara-skanda-svami",
    "no": 2,
    "section": "kumara",
-   "status": "soon",
+   "status": "complete",
    "name": {
     "iast": "Skanda Svāmī",
     "te": "స్కంద స్వామీ"
    },
-   "bookPage": 21
+   "tagline": "Skanda with his staff, the wish-tree of devotees",
+   "bookPage": 21,
+   "verse": {
+    "te": [
+     "కల్పద్రుమం ప్రణమతాం కమలారుణాభం స్కందం భుజద్వయమనామయమేకవక్త్రమ్ ।",
+     "కాత్యాయనీసుతమహం కటిబద్ధవామహస్తం చ దండధరదక్షిణహస్తమీడే ॥"
+    ],
+    "de": [
+     "कल्पद्रुमं प्रणमतां कमलारुणाभं स्कंदं भुजद्वयमनामयमेकवक्त्रम् ।",
+     "कात्यायनीसुतमहं कटिबद्धवामहस्तं च दंडधरदक्षिणहस्तमीडे ॥"
+    ],
+    "la": [
+     "kalpadrumaṃ praṇamatāṃ kamalāruṇābhaṃ skandaṃ bhuja-dvayam anāmayam eka-vaktram |",
+     "kātyāyanī-sutam ahaṃ kaṭi-baddha-vāma-hastaṃ ca daṇḍa-dhara-dakṣiṇa-hastam īḍe ||"
+    ]
+   },
+   "speech": [
+    {
+     "te": "కల్పద్రుమం ప్రణమతాం కమలారుణాభం స్కందం భుజద్వయమనామయమేకవక్త్రమ్",
+     "hi": "कल्पद्रुमं प्रणमतां कमलारुणाभं स्कंदं भुजद्वयमनामयमेकवक्त्रम्",
+     "en": "kalpadrumam pranamataam kamalaarunaabham skandam bhuja dvayam anaamayam eka vaktram"
+    },
+    {
+     "te": "కాత్యాయనీసుతమహం కటిబద్ధవామహస్తం చ దండధరదక్షిణహస్తమీడే",
+     "hi": "कात्यायनीसुतमहं कटिबद्धवामहस्तं च दंडधरदक्षिणहस्तमीडे",
+     "en": "kaatyaayanee sutam aham kati baddha vaama hastam cha danda dhara dakshina hastam eede"
+    }
+   ],
+   "meaning": "I praise Skanda, son of Kātyāyanī: a wish-granting tree to those who bow, red as a red lotus, two-armed, one-faced and free of all ills, his left hand on his hip and his right holding a staff.",
+   "words": [
+    [
+     "कल्पद्रुम",
+     "kal·pad·ru·ma",
+     "wish-granting tree",
+     "కల్పద్రుమ",
+     "कल्पद्रुम",
+     "kalpadruma"
+    ],
+    [
+     "प्रणमताम्",
+     "pra·ṇa·ma·tām",
+     "to those who bow",
+     "ప్రణమతామ్",
+     "प्रणमताम्",
+     "pranamataam"
+    ],
+    [
+     "कमल",
+     "ka·ma·la",
+     "lotus",
+     "కమల",
+     "कमल",
+     "kamala"
+    ],
+    [
+     "अरुण",
+     "a·ru·ṇa",
+     "red",
+     "అరుణ",
+     "अरुण",
+     "aruna"
+    ],
+    [
+     "भुजद्वय",
+     "bhu·jad·va·ya",
+     "two arms",
+     "భుజద్వయ",
+     "भुजद्वय",
+     "bhujadvaya"
+    ],
+    [
+     "अनामय",
+     "a·nā·ma·ya",
+     "free of ills",
+     "అనామయ",
+     "अनामय",
+     "anaamaya"
+    ],
+    [
+     "एकवक्त्र",
+     "e·ka·vak·tra",
+     "one face",
+     "ఏకవక్త్ర",
+     "एकवक्त्र",
+     "ekavaktra"
+    ],
+    [
+     "कात्यायनी",
+     "kāt·yā·ya·nī",
+     "Pārvatī",
+     "కాత్యాయనీ",
+     "कात्यायनी",
+     "kaatyaayanee"
+    ],
+    [
+     "सुत",
+     "su·ta",
+     "son",
+     "సుత",
+     "सुत",
+     "suta"
+    ],
+    [
+     "कटि",
+     "ka·ṭi",
+     "hip",
+     "కటి",
+     "कटि",
+     "kati"
+    ],
+    [
+     "दंड",
+     "daṇ·ḍa",
+     "staff",
+     "దండ",
+     "दंड",
+     "danda"
+    ],
+    [
+     "ईडे",
+     "ī·ḍe",
+     "I praise",
+     "ఈడే",
+     "ईडे",
+     "eede"
+    ]
+   ],
+   "handsNote": "The book counts the hands from the bottom up, starting on the god's own right side. In the picture, his right side is on your left.",
+   "hands": [
+    [
+     "Right, 1st from bottom",
+     "Staff (daṇḍa)",
+     "#8a5a2b",
+     "Wooden brown"
+    ],
+    [
+     "Left, 1st from bottom",
+     "Rests on the hip (kaṭi-hasta)",
+     "#e0604a",
+     "Hand on the waist"
+    ]
+   ],
+   "steps": [
+    [
+     "Mark the frame",
+     "Draw a vertical centre line and a box for the whole figure. A standing figure is about 2½ units wide and 7 tall. Keep the body symmetrical about the line, except for the hands."
+    ],
+    [
+     "Block the base",
+     "Use the bottom of the box for a round lotus base on a low stepped plinth."
+    ],
+    [
+     "Rough in the body",
+     "Sketch a youthful, slender body standing straight: broad shoulders, narrow waist and long legs, weight evenly on both feet."
+    ],
+    [
+     "Face and crown",
+     "Draw one oval face with two almond eyes and a gentle smile. Top it with a tall conical crown (karaṇḍa-mukuṭa) and long earrings."
+    ],
+    [
+     "Two arms",
+     "Draw two arms: in the right, a staff; in the left, a rests on the hip."
+    ],
+    [
+     "Crown and ornaments",
+     "Draw a tall, tapering crown in stacked rings, then the necklaces, armlets, bracelets, waist belt, anklets and the sacred thread across the chest."
+    ],
+    [
+     "Ink and colour",
+     "Ink the final lines, erase the guides and colour him using the guide below."
+    ]
+   ],
+   "details": [
+    [
+     "Posture",
+     "Standing upright on a lotus base, weight slightly on one leg."
+    ],
+    [
+     "Arms and faces",
+     "2 arms, 1 face."
+    ],
+    [
+     "Colour",
+     "The book gives the body colour as padma (red-lotus pink)."
+    ]
+   ],
+   "palette": [
+    [
+     "Body (skin)",
+     "#e0604a",
+     "Red like a red lotus",
+     "book"
+    ],
+    [
+     "Garments",
+     "#f0c419",
+     "Silk, with a woven border",
+     "custom"
+    ],
+    [
+     "Crown & jewellery",
+     "#d4a017",
+     "Gold, with red or green gem dots",
+     "custom"
+    ],
+    [
+     "Staff",
+     "#8a5a2b",
+     "Wooden brown",
+     "custom"
+    ]
+   ],
+   "colourNote": "The book gives the body colour as padma (red-lotus pink). Fill the large areas first, then the objects in the hands, and finish with the gold ornaments.",
+   "video": null,
+   "images": {
+    "drawing": "images/drawings/kumara-skanda-svami.png",
+    "proportion": "kasyapa-dasa-tala",
+    "drawingRatio": [
+     481,
+     1163
+    ],
+    "coloured": "images/coloured/kumara-skanda-svami.jpg"
+   }
   },
   {
    "id": "kumara-senapati",
    "no": 3,
    "section": "kumara",
-   "status": "soon",
+   "status": "complete",
    "name": {
-    "iast": "Senāpati",
-    "te": "సేనాపతి"
+    "iast": "Deva Senāpati",
+    "te": "దేవసేనాపతి"
    },
-   "bookPage": 22
+   "tagline": "The commander of the gods, with his beloved",
+   "bookPage": 22,
+   "verse": {
+    "te": [
+     "నౌమ్యాదిత్యప్రభం ద్వాదశనయనధరం షణ్ముఖం మందహాసం",
+     "వామాంకే సుస్థితాయా ధృతసరసిరుహాలింగితాయాః ప్రియాయాః ।",
+     "ఉత్తుంగోరుస్తనాగ్రే విహితకరతలం భీతిఖేటాదిశూల",
+     "హ్రాదిన్యుద్దీప్తశక్తిప్రవరఘనగదాకుక్కుటాబ్జేషుహస్తమ్ ॥"
+    ],
+    "de": [
+     "नौम्यादित्यप्रभं द्वादशनयनधरं षण्मुखं मंदहासं",
+     "वामांके सुस्थिताया धृतसरसिरुहालिंगितायाः प्रियायाः ।",
+     "उत्तुंगोरुस्तनाग्रे विहितकरतलं भीतिखेटादिशूल",
+     "ह्रादिन्युद्दीप्तशक्तिप्रवरघनगदाकुक्कुटाब्जेषुहस्तम् ॥"
+    ],
+    "la": [
+     "naumy āditya-prabhaṃ dvādaśa-nayana-dharaṃ ṣaṇmukhaṃ manda-hāsaṃ",
+     "vāmāṅke susthitāyā dhṛta-sarasiruhāliṅgitāyāḥ priyāyāḥ |",
+     "uttuṅgoru-stanāgre vihita-kara-talaṃ bhīti-kheṭādi-śūla-",
+     "hrādiny-uddīpta-śakti-pravara-ghana-gadā-kukkuṭābjeṣu-hastam ||"
+    ]
+   },
+   "speech": [
+    {
+     "te": "నౌమ్యాదిత్యప్రభం ద్వాదశనయనధరం షణ్ముఖం మందహాసం",
+     "hi": "नौम्यादित्यप्रभं द्वादशनयनधरं षण्मुखं मंदहासं",
+     "en": "naumy aaditya prabham dvaadasha nayana dharam shanmukham manda haasam"
+    },
+    {
+     "te": "వామాంకే సుస్థితాయా ధృతసరసిరుహాలింగితాయాః ప్రియాయాః",
+     "hi": "वामांके सुस्थिताया धृतसरसिरुहालिंगितायाः प्रियायाः",
+     "en": "vaamaanke susthitaayaa dhrita sarasiruhaalingitaayaah priyaayaah"
+    },
+    {
+     "te": "ఉత్తుంగోరుస్తనాగ్రే విహితకరతలం భీతిఖేటాదిశూల",
+     "hi": "उत्तुंगोरुस्तनाग्रे विहितकरतलं भीतिखेटादिशूल",
+     "en": "uttungoru stanaagre vihita kara talam bheeti khetaadi shoola"
+    },
+    {
+     "te": "హ్రాదిన్యుద్దీప్తశక్తిప్రవరఘనగదాకుక్కుటాబ్జేషుహస్తమ్",
+     "hi": "ह्रादिन्युद्दीप्तशक्तिप्रवरघनगदाकुक्कुटाब्जेषुहस्तम्",
+     "en": "hraadiny uddeepta shakti pravara ghana gadaa kukkutaabjeshu hastam"
+    }
+   ],
+   "meaning": "I bow to him: bright as the sun, six-faced, twelve-eyed and gently smiling, embracing his beloved who sits on his left holding a lotus, his hands showing fearlessness and holding a shield, a trident, a thunderbolt, a blazing spear, a heavy mace, a rooster, a lotus and an arrow.",
+   "words": [
+    [
+     "नौमि",
+     "nau·mi",
+     "I bow",
+     "నౌమి",
+     "नौमि",
+     "naumi"
+    ],
+    [
+     "आदित्य",
+     "ā·dit·ya",
+     "sun",
+     "ఆదిత్య",
+     "आदित्य",
+     "aaditya"
+    ],
+    [
+     "प्रभ",
+     "pra·bha",
+     "radiance",
+     "ప్రభ",
+     "प्रभ",
+     "prabha"
+    ],
+    [
+     "द्वादश",
+     "dvā·da·śa",
+     "twelve",
+     "ద్వాదశ",
+     "द्वादश",
+     "dvaadasha"
+    ],
+    [
+     "नयन",
+     "na·ya·na",
+     "eye",
+     "నయన",
+     "नयन",
+     "nayana"
+    ],
+    [
+     "षण्मुख",
+     "ṣaṇ·mu·kha",
+     "six-faced",
+     "షణ్ముఖ",
+     "षण्मुख",
+     "shanmukha"
+    ],
+    [
+     "मंदहास",
+     "man·da·hā·sa",
+     "gentle smile",
+     "మందహాస",
+     "मंदहास",
+     "mandahaasa"
+    ],
+    [
+     "वामांक",
+     "vā·māṅ·ka",
+     "left lap",
+     "వామాంక",
+     "वामांक",
+     "vaamaanka"
+    ],
+    [
+     "सरसिरुह",
+     "sa·ra·si·ru·ha",
+     "lotus",
+     "సరసిరుహ",
+     "सरसिरुह",
+     "sarasiruha"
+    ],
+    [
+     "प्रिया",
+     "pri·yā",
+     "beloved",
+     "ప్రియా",
+     "प्रिया",
+     "priyaa"
+    ],
+    [
+     "खेट",
+     "khe·ṭa",
+     "shield",
+     "ఖేట",
+     "खेट",
+     "kheta"
+    ],
+    [
+     "शूल",
+     "śū·la",
+     "trident",
+     "శూల",
+     "शूल",
+     "shoola"
+    ],
+    [
+     "ह्रादिनी",
+     "hrā·di·nī",
+     "thunderbolt",
+     "హ్రాదినీ",
+     "ह्रादिनी",
+     "hraadinee"
+    ],
+    [
+     "गदा",
+     "ga·dā",
+     "mace",
+     "గదా",
+     "गदा",
+     "gadaa"
+    ],
+    [
+     "कुक्कुट",
+     "kuk·ku·ṭa",
+     "rooster",
+     "కుక్కుట",
+     "कुक्कुट",
+     "kukkuta"
+    ]
+   ],
+   "handsNote": "The book counts the hands from the bottom up, starting on the god's own right side. In the picture, his right side is on your left.",
+   "hands": [
+    [
+     "Right, 1st from bottom",
+     "Abhaya mudrā (fear not)",
+     "#d8452b",
+     "Open palm facing out"
+    ],
+    [
+     "Right, 2nd from bottom",
+     "Sword (khaḍga)",
+     "#aab7b8",
+     "Bright steel"
+    ],
+    [
+     "Right, 3rd from bottom",
+     "Trident (śūla)",
+     "#9aa3a8",
+     "Steel"
+    ],
+    [
+     "Right, 4th from bottom",
+     "Arrow (bāṇa)",
+     "#9c6b3c",
+     "Wood and steel"
+    ],
+    [
+     "Right, 5th from bottom",
+     "Spear (śakti / vel)",
+     "#9aa3a8",
+     "Steel leaf-shaped blade"
+    ],
+    [
+     "Right, 6th from bottom",
+     "Rooster (kukkuṭa)",
+     "#c0392b",
+     "Red and gold"
+    ],
+    [
+     "Left, 1st from bottom",
+     "Embraces his consort",
+     "#d8452b",
+     "Arm around her waist"
+    ],
+    [
+     "Left, 2nd from bottom",
+     "Shield (kheṭaka)",
+     "#8c6d46",
+     "Leather brown"
+    ],
+    [
+     "Left, 3rd from bottom",
+     "Bow (kārmuka)",
+     "#7a4b2a",
+     "Dark wood"
+    ],
+    [
+     "Left, 4th from bottom",
+     "Thunderbolt (vajra)",
+     "#d4a017",
+     "Gold"
+    ],
+    [
+     "Left, 5th from bottom",
+     "Mace (gadā)",
+     "#8c7853",
+     "Bronze"
+    ],
+    [
+     "Left, 6th from bottom",
+     "Lotus (padma)",
+     "#f4a3b5",
+     "Pink"
+    ]
+   ],
+   "steps": [
+    [
+     "Mark the frame",
+     "Draw a vertical centre line and a box for the whole figure. A seated figure is about 4 units wide and 6 tall. Keep the body symmetrical about the line, except for the hands."
+    ],
+    [
+     "Block the base",
+     "Use the bottom third for a stepped square pedestal of three or four tiers."
+    ],
+    [
+     "Rough in the body",
+     "Sketch a youthful, slender body seated upright: broad shoulders, narrow waist, one leg folded on the seat and the other resting down."
+    ],
+    [
+     "Face and crown",
+     "Draw six faces: three in front (centre and two turned sideways) and the other three implied behind, each with two eyes. Top it with a tall conical crown (karaṇḍa-mukuṭa) and long earrings."
+    ],
+    [
+     "Twelve arms",
+     "Fan the 12 arms evenly from the shoulders, the lowest near the knees and the highest above the shoulders. Counting from the bottom up on his right (your left): the fear-not gesture, a sword, a trident, an arrow, a spear and a rooster. On his left: embraces his consort, a shield, a bow, a thunderbolt, a mace and a lotus."
+    ],
+    [
+     "The goddess",
+     "Add his beloved, holding a lotus, seated on his left thigh. Draw her about two-thirds of his height, turned slightly towards him."
+    ],
+    [
+     "Crown and ornaments",
+     "Draw a tall, tapering crown in stacked rings, then the necklaces, armlets, bracelets, waist belt, anklets and the sacred thread across the chest."
+    ],
+    [
+     "Ink and colour",
+     "Ink the final lines, erase the guides and colour him using the guide below."
+    ]
+   ],
+   "details": [
+    [
+     "Posture",
+     "Seated on a stepped square pedestal (pīṭha), one leg folded and the other resting down."
+    ],
+    [
+     "Arms and faces",
+     "12 arms, 6 faces, 12 eyes."
+    ],
+    [
+     "Companion",
+     "His beloved, holding a lotus, seated on his left thigh."
+    ],
+    [
+     "Colour",
+     "The book gives the body colour as rakta (red)."
+    ]
+   ],
+   "palette": [
+    [
+     "Body (skin)",
+     "#d8452b",
+     "Red, like the rising sun",
+     "book"
+    ],
+    [
+     "Garments",
+     "#f0c419",
+     "Silk, with a woven border",
+     "custom"
+    ],
+    [
+     "Crown & jewellery",
+     "#d4a017",
+     "Gold, with red or green gem dots",
+     "custom"
+    ],
+    [
+     "Sword",
+     "#aab7b8",
+     "Bright steel",
+     "custom"
+    ],
+    [
+     "Trident",
+     "#9aa3a8",
+     "Steel",
+     "custom"
+    ],
+    [
+     "Arrow",
+     "#9c6b3c",
+     "Wood and steel",
+     "custom"
+    ],
+    [
+     "Spear",
+     "#9aa3a8",
+     "Steel leaf-shaped blade",
+     "custom"
+    ],
+    [
+     "Rooster",
+     "#c0392b",
+     "Red and gold",
+     "custom"
+    ],
+    [
+     "Shield",
+     "#8c6d46",
+     "Leather brown",
+     "custom"
+    ]
+   ],
+   "colourNote": "The book gives the body colour as rakta (red). Fill the large areas first, then the objects in the hands, and finish with the gold ornaments.",
+   "video": null,
+   "images": {
+    "drawing": "images/drawings/kumara-senapati.png",
+    "proportion": "kasyapa-dasa-tala",
+    "drawingRatio": [
+     760,
+     1038
+    ],
+    "coloured": "images/coloured/kumara-senapati.jpg"
+   }
   },
   {
    "id": "kumara-subrahmanya-svami",
    "no": 4,
    "section": "kumara",
-   "status": "soon",
+   "status": "complete",
    "name": {
     "iast": "Subrahmaṇya Svāmī",
     "te": "సుబ్రహ్మణ్య స్వామీ"
    },
-   "bookPage": 22
+   "tagline": "Subrahmaṇya, moon-faced, granting heaven's joys",
+   "bookPage": 22,
+   "verse": {
+    "te": [
+     "సిందూరారుణమిందుకాంతివదనం కేయూరహారాదిభిర్",
+     "దివ్యైరాభరణైర్విభూషితతనుం స్వర్గాదిసౌఖ్యప్రదమ్ ।",
+     "అంభోజాభయశక్తికుక్కుటధరం రక్తాంగరాగోజ్జ్వలం",
+     "సుబ్రహ్మణ్యముపాస్మహే ప్రణమతాం భీతిప్రణాశోద్యతమ్ ॥"
+    ],
+    "de": [
+     "सिंदूरारुणमिंदुकांतिवदनं केयूरहारादिभिर्",
+     "दिव्यैराभरणैर्विभूषिततनुं स्वर्गादिसौख्यप्रदम् ।",
+     "अंभोजाभयशक्तिकुक्कुटधरं रक्तांगरागोज्ज्वलं",
+     "सुब्रह्मण्यमुपास्महे प्रणमतां भीतिप्रणाशोद्यतम् ॥"
+    ],
+    "la": [
+     "sindūrāruṇam indu-kānti-vadanaṃ keyūra-hārādibhir",
+     "divyair ābharaṇair vibhūṣita-tanuṃ svargādi-saukhya-pradam |",
+     "ambhojābhaya-śakti-kukkuṭa-dharaṃ raktāṅgarāgojjvalaṃ",
+     "subrahmaṇyam upāsmahe praṇamatāṃ bhīti-praṇāśodyatam ||"
+    ]
+   },
+   "speech": [
+    {
+     "te": "సిందూరారుణమిందుకాంతివదనం కేయూరహారాదిభిర్",
+     "hi": "सिंदूरारुणमिंदुकांतिवदनं केयूरहारादिभिर्",
+     "en": "sindooraarunam indu kaanti vadanam keyoora haaraadibhir"
+    },
+    {
+     "te": "దివ్యైరాభరణైర్విభూషితతనుం స్వర్గాదిసౌఖ్యప్రదమ్",
+     "hi": "दिव्यैराभरणैर्विभूषिततनुं स्वर्गादिसौख्यप्रदम्",
+     "en": "divyair aabharanair vibhooshita tanum svargaadi saukhya pradam"
+    },
+    {
+     "te": "అంభోజాభయశక్తికుక్కుటధరం రక్తాంగరాగోజ్జ్వలం",
+     "hi": "अंभोजाभयशक्तिकुक्कुटधरं रक्तांगरागोज्ज्वलं",
+     "en": "ambhojaabhaya shakti kukkuta dharam raktaangaraagojjvalam"
+    },
+    {
+     "te": "సుబ్రహ్మణ్యముపాస్మహే ప్రణమతాం భీతిప్రణాశోద్యతమ్",
+     "hi": "सुब्रह्मण्यमुपास्महे प्रणमतां भीतिप्रणाशोद्यतम्",
+     "en": "subrahmanyam upaasmahe pranamataam bheeti pranaashodyatam"
+    }
+   ],
+   "meaning": "We worship Subrahmaṇya: vermilion red, his face bright as the moon, adorned with armlets, necklaces and divine ornaments, giver of heavenly joys, holding a lotus, a spear and a rooster and showing fearlessness, glowing with red unguent, ever ready to destroy the fear of those who bow.",
+   "words": [
+    [
+     "सिंदूर",
+     "sin·dū·ra",
+     "vermilion",
+     "సిందూర",
+     "सिंदूर",
+     "sindoora"
+    ],
+    [
+     "अरुण",
+     "a·ru·ṇa",
+     "red",
+     "అరుణ",
+     "अरुण",
+     "aruna"
+    ],
+    [
+     "इंदु",
+     "in·du",
+     "moon",
+     "ఇందు",
+     "इंदु",
+     "indu"
+    ],
+    [
+     "वदन",
+     "va·da·na",
+     "face",
+     "వదన",
+     "वदन",
+     "vadana"
+    ],
+    [
+     "केयूर",
+     "ke·yū·ra",
+     "armlet",
+     "కేయూర",
+     "केयूर",
+     "keyoora"
+    ],
+    [
+     "हार",
+     "hā·ra",
+     "necklace",
+     "హార",
+     "हार",
+     "haara"
+    ],
+    [
+     "आभरण",
+     "ā·bha·ra·ṇa",
+     "ornament",
+     "ఆభరణ",
+     "आभरण",
+     "aabharana"
+    ],
+    [
+     "सौख्य",
+     "saukh·ya",
+     "happiness",
+     "సౌఖ్య",
+     "सौख्य",
+     "saukhya"
+    ],
+    [
+     "अंभोज",
+     "am·bho·ja",
+     "lotus",
+     "అంభోజ",
+     "अंभोज",
+     "ambhoja"
+    ],
+    [
+     "अभय",
+     "a·bha·ya",
+     "fear not",
+     "అభయ",
+     "अभय",
+     "abhaya"
+    ],
+    [
+     "कुक्कुट",
+     "kuk·ku·ṭa",
+     "rooster",
+     "కుక్కుట",
+     "कुक्कुट",
+     "kukkuta"
+    ],
+    [
+     "उपास्महे",
+     "u·pās·ma·he",
+     "we worship",
+     "ఉపాస్మహే",
+     "उपास्महे",
+     "upaasmahe"
+    ],
+    [
+     "भीति",
+     "bhī·ti",
+     "fear",
+     "భీతి",
+     "भीति",
+     "bheeti"
+    ]
+   ],
+   "handsNote": "The book counts the hands from the bottom up, starting on the god's own right side. In the picture, his right side is on your left.",
+   "hands": [
+    [
+     "Right, lower",
+     "Abhaya mudrā (fear not)",
+     "#e2522a",
+     "Open palm facing out"
+    ],
+    [
+     "Right, upper",
+     "Spear (śakti / vel)",
+     "#9aa3a8",
+     "Steel leaf-shaped blade"
+    ],
+    [
+     "Left, lower",
+     "Lotus (padma)",
+     "#f4a3b5",
+     "Pink"
+    ],
+    [
+     "Left, upper",
+     "Rooster (kukkuṭa)",
+     "#c0392b",
+     "Red and gold"
+    ]
+   ],
+   "steps": [
+    [
+     "Mark the frame",
+     "Draw a vertical centre line and a box for the whole figure. A standing figure is about 2½ units wide and 7 tall. Keep the body symmetrical about the line, except for the hands."
+    ],
+    [
+     "Block the base",
+     "Use the bottom of the box for a round lotus base on a low stepped plinth."
+    ],
+    [
+     "Rough in the body",
+     "Sketch a youthful, slender body standing straight: broad shoulders, narrow waist and long legs, weight evenly on both feet."
+    ],
+    [
+     "Face and crown",
+     "Draw one oval face with two almond eyes and a gentle smile. Top it with a tall conical crown (karaṇḍa-mukuṭa) and long earrings."
+    ],
+    [
+     "Four arms",
+     "Fan the 4 arms evenly from the shoulders, the lowest near the knees and the highest above the shoulders. Counting from the bottom up on his right (your left): the fear-not gesture and a spear. On his left: a lotus and a rooster."
+    ],
+    [
+     "Crown and ornaments",
+     "Draw a tall, tapering crown in stacked rings with a crescent moon, then the necklaces, armlets, bracelets, waist belt, anklets and the sacred thread across the chest."
+    ],
+    [
+     "Ink and colour",
+     "Ink the final lines, erase the guides and colour him using the guide below."
+    ]
+   ],
+   "details": [
+    [
+     "Posture",
+     "Standing upright on a lotus base, weight slightly on one leg."
+    ],
+    [
+     "Arms and faces",
+     "4 arms, 1 face."
+    ],
+    [
+     "Colour",
+     "The book gives the body colour as sindūra (vermilion)."
+    ]
+   ],
+   "palette": [
+    [
+     "Body (skin)",
+     "#e2522a",
+     "Vermilion, like sindūra",
+     "book"
+    ],
+    [
+     "Garments",
+     "#f0c419",
+     "Silk, with a woven border",
+     "custom"
+    ],
+    [
+     "Crown & jewellery",
+     "#d4a017",
+     "Gold, with red or green gem dots",
+     "custom"
+    ],
+    [
+     "Spear",
+     "#9aa3a8",
+     "Steel leaf-shaped blade",
+     "custom"
+    ],
+    [
+     "Lotus",
+     "#f4a3b5",
+     "Pink",
+     "custom"
+    ],
+    [
+     "Rooster",
+     "#c0392b",
+     "Red and gold",
+     "custom"
+    ]
+   ],
+   "colourNote": "The book gives the body colour as sindūra (vermilion). Fill the large areas first, then the objects in the hands, and finish with the gold ornaments.",
+   "video": null,
+   "images": {
+    "drawing": "images/drawings/kumara-subrahmanya-svami.png",
+    "proportion": "kasyapa-dasa-tala",
+    "drawingRatio": [
+     526,
+     1163
+    ],
+    "coloured": "images/coloured/kumara-subrahmanya-svami.jpg"
+   }
   },
   {
    "id": "kumara-gajavahana-svami",
    "no": 5,
    "section": "kumara",
-   "status": "soon",
+   "status": "complete",
    "name": {
     "iast": "Gajavāhana Svāmī",
     "te": "గజవాహన స్వామీ"
    },
-   "bookPage": 23
+   "tagline": "Kumāra who rides the elephant",
+   "bookPage": 23,
+   "verse": {
+    "te": [
+     "ఏకాననం ద్వినయనం వరదకుక్కుటౌ చ వామద్వయే నిశితశక్త్యభయద్వయం చ ।",
+     "బిభ్రాణమీశ్వరసుతం తపనాయుతాభం నిత్యం నమామి గజవాహనమిష్టసిద్ధ్యై ॥"
+    ],
+    "de": [
+     "एकाननं द्विनयनं वरदकुक्कुटौ च वामद्वये निशितशक्त्यभयद्वयं च ।",
+     "बिभ्राणमीश्वरसुतं तपनायुताभं नित्यं नमामि गजवाहनमिष्टसिद्ध्यै ॥"
+    ],
+    "la": [
+     "ekānanaṃ dvinayanaṃ varada-kukkuṭau ca vāma-dvaye niśita-śakty-abhaya-dvayaṃ ca |",
+     "bibhrāṇam īśvara-sutaṃ tapanāyutābhaṃ nityaṃ namāmi gajavāhanam iṣṭa-siddhyai ||"
+    ]
+   },
+   "speech": [
+    {
+     "te": "ఏకాననం ద్వినయనం వరదకుక్కుటౌ చ వామద్వయే నిశితశక్త్యభయద్వయం చ",
+     "hi": "एकाननं द्विनयनं वरदकुक्कुटौ च वामद्वये निशितशक्त्यभयद्वयं च",
+     "en": "ekaananam dvinayanam varada kukkutau cha vaama dvaye nishita shakty abhaya dvayam cha"
+    },
+    {
+     "te": "బిభ్రాణమీశ్వరసుతం తపనాయుతాభం నిత్యం నమామి గజవాహనమిష్టసిద్ధ్యై",
+     "hi": "बिभ्राणमीश्वरसुतं तपनायुताभं नित्यं नमामि गजवाहनमिष्टसिद्ध्यै",
+     "en": "bibhraanam eeshvara sutam tapanaayutaabham nityam namaami gajavaahanam ishta siddhyai"
+    }
+   ],
+   "meaning": "For the fulfilment of my wishes I always bow to the son of Īśvara who rides the elephant: one face, two eyes, bright as ten thousand suns, granting boons and holding a rooster in his left hands, and holding a sharp spear and showing fearlessness with his right.",
+   "words": [
+    [
+     "एकानन",
+     "e·kā·na·na",
+     "one face",
+     "ఏకానన",
+     "एकानन",
+     "ekaanana"
+    ],
+    [
+     "द्विनयन",
+     "dvi·na·ya·na",
+     "two eyes",
+     "ద్వినయన",
+     "द्विनयन",
+     "dvinayana"
+    ],
+    [
+     "वरद",
+     "va·ra·da",
+     "granting boons",
+     "వరద",
+     "वरद",
+     "varada"
+    ],
+    [
+     "कुक्कुट",
+     "kuk·ku·ṭa",
+     "rooster",
+     "కుక్కుట",
+     "कुक्कुट",
+     "kukkuta"
+    ],
+    [
+     "निशित",
+     "ni·śi·ta",
+     "sharp",
+     "నిశిత",
+     "निशित",
+     "nishita"
+    ],
+    [
+     "शक्ति",
+     "śak·ti",
+     "spear",
+     "శక్తి",
+     "शक्ति",
+     "shakti"
+    ],
+    [
+     "अभय",
+     "a·bha·ya",
+     "fear not",
+     "అభయ",
+     "अभय",
+     "abhaya"
+    ],
+    [
+     "ईश्वरसुत",
+     "īś·va·ra·su·ta",
+     "son of Śiva",
+     "ఈశ్వరసుత",
+     "ईश्वरसुत",
+     "eeshvarasuta"
+    ],
+    [
+     "तपन",
+     "ta·pa·na",
+     "sun",
+     "తపన",
+     "तपन",
+     "tapana"
+    ],
+    [
+     "अयुत",
+     "a·yu·ta",
+     "ten thousand",
+     "అయుత",
+     "अयुत",
+     "ayuta"
+    ],
+    [
+     "गजवाहन",
+     "ga·ja·vā·ha·na",
+     "riding the elephant",
+     "గజవాహన",
+     "गजवाहन",
+     "gajavaahana"
+    ],
+    [
+     "इष्टसिद्धि",
+     "iṣ·ṭa·sid·dhi",
+     "fulfilment of wishes",
+     "ఇష్టసిద్ధి",
+     "इष्टसिद्धि",
+     "ishtasiddhi"
+    ]
+   ],
+   "handsNote": "The book counts the hands from the bottom up, starting on the god's own right side. In the picture, his right side is on your left.",
+   "hands": [
+    [
+     "Right, lower",
+     "Abhaya mudrā (fear not)",
+     "#d8452b",
+     "Open palm facing out"
+    ],
+    [
+     "Right, upper",
+     "Spear (śakti / vel)",
+     "#9aa3a8",
+     "Steel leaf-shaped blade"
+    ],
+    [
+     "Left, lower",
+     "Varada mudrā (granting boons)",
+     "#d8452b",
+     "Palm down, fingers to the ground"
+    ],
+    [
+     "Left, upper",
+     "Rooster (kukkuṭa)",
+     "#c0392b",
+     "Red and gold"
+    ]
+   ],
+   "steps": [
+    [
+     "Mark the frame",
+     "Draw a vertical centre line and a box for the whole figure. A seated figure is about 4 units wide and 6 tall. Keep the body symmetrical about the line, except for the hands."
+    ],
+    [
+     "Block the base",
+     "Use the bottom third for a stepped pedestal, wide enough for the elephant beside it."
+    ],
+    [
+     "Rough in the body",
+     "Sketch a youthful body seated upright on the pedestal, and the elephant standing beside the base, facing outwards."
+    ],
+    [
+     "Face and crown",
+     "Draw one oval face with two almond eyes and a gentle smile. Top it with a tall conical crown (karaṇḍa-mukuṭa) and long earrings."
+    ],
+    [
+     "Four arms",
+     "Fan the 4 arms evenly from the shoulders, the lowest near the knees and the highest above the shoulders. Counting from the bottom up on his right (your left): the fear-not gesture and a spear. On his left: the boon-giving gesture and a rooster."
+    ],
+    [
+     "Crown and ornaments",
+     "Draw a tall, tapering crown in stacked rings, then the necklaces, armlets, bracelets, waist belt, anklets and the sacred thread across the chest."
+    ],
+    [
+     "Ink and colour",
+     "Ink the final lines, erase the guides and colour him using the guide below."
+    ]
+   ],
+   "details": [
+    [
+     "Posture",
+     "Seated on a pedestal, with his elephant standing beside it."
+    ],
+    [
+     "Arms and faces",
+     "4 arms, 1 face."
+    ],
+    [
+     "Vāhana",
+     "An elephant (gaja)."
+    ],
+    [
+     "Colour",
+     "The book gives the body colour as rakta (red)."
+    ]
+   ],
+   "palette": [
+    [
+     "Body (skin)",
+     "#d8452b",
+     "Red, like the rising sun",
+     "book"
+    ],
+    [
+     "Garments",
+     "#f0c419",
+     "Silk, with a woven border",
+     "custom"
+    ],
+    [
+     "Crown & jewellery",
+     "#d4a017",
+     "Gold, with red or green gem dots",
+     "custom"
+    ],
+    [
+     "Spear",
+     "#9aa3a8",
+     "Steel leaf-shaped blade",
+     "custom"
+    ],
+    [
+     "Rooster",
+     "#c0392b",
+     "Red and gold",
+     "custom"
+    ]
+   ],
+   "colourNote": "The book gives the body colour as rakta (red). Fill the large areas first, then the objects in the hands, and finish with the gold ornaments.",
+   "video": null,
+   "images": {
+    "drawing": "images/drawings/kumara-gajavahana-svami.png",
+    "proportion": "kasyapa-dasa-tala",
+    "drawingRatio": [
+     760,
+     1030
+    ],
+    "coloured": "images/coloured/kumara-gajavahana-svami.jpg"
+   }
   },
   {
    "id": "kumara-saravanabhava-svami",
    "no": 6,
    "section": "kumara",
-   "status": "soon",
+   "status": "complete",
    "name": {
     "iast": "Śaravaṇabhava Svāmī",
     "te": "శరవణభవ స్వామీ"
    },
-   "bookPage": 24
+   "tagline": "Born in the reed forest, six-faced and golden",
+   "bookPage": 24,
+   "verse": {
+    "te": [
+     "శక్తిం ఘంటాం ధ్వజసరసిజే కుక్కుటం పాశదండౌ",
+     "టంకం బాణం వరదమభయం కార్ముకం చోద్వహంతమ్ ।",
+     "పీతం సౌమ్యం ద్విదశనయనం దేవసంఘైరుపాస్యం",
+     "సద్భిః పూజ్యం శరవణభవం షణ్ముఖం భావయామి ॥"
+    ],
+    "de": [
+     "शक्तिं घंटां ध्वजसरसिजे कुक्कुटं पाशदंडौ",
+     "टंकं बाणं वरदमभयं कार्मुकं चोद्वहंतम् ।",
+     "पीतं सौम्यं द्विदशनयनं देवसंघैरुपास्यं",
+     "सद्भिः पूज्यं शरवणभवं षण्मुखं भावयामि ॥"
+    ],
+    "la": [
+     "śaktiṃ ghaṇṭāṃ dhvaja-sarasije kukkuṭaṃ pāśa-daṇḍau",
+     "ṭaṅkaṃ bāṇaṃ varadam abhayaṃ kārmukaṃ codvahantam |",
+     "pītaṃ saumyaṃ dvidaśa-nayanaṃ deva-saṅghair upāsyaṃ",
+     "sadbhiḥ pūjyaṃ śaravaṇa-bhavaṃ ṣaṇmukhaṃ bhāvayāmi ||"
+    ]
+   },
+   "speech": [
+    {
+     "te": "శక్తిం ఘంటాం ధ్వజసరసిజే కుక్కుటం పాశదండౌ",
+     "hi": "शक्तिं घंटां ध्वजसरसिजे कुक्कुटं पाशदंडौ",
+     "en": "shaktim ghantaam dhvaja sarasije kukkutam paasha dandau"
+    },
+    {
+     "te": "టంకం బాణం వరదమభయం కార్ముకం చోద్వహంతమ్",
+     "hi": "टंकं बाणं वरदमभयं कार्मुकं चोद्वहंतम्",
+     "en": "tankam baanam varadam abhayam kaarmukam chodvahantam"
+    },
+    {
+     "te": "పీతం సౌమ్యం ద్విదశనయనం దేవసంఘైరుపాస్యం",
+     "hi": "पीतं सौम्यं द्विदशनयनं देवसंघैरुपास्यं",
+     "en": "peetam saumyam dvidasha nayanam deva sanghair upaasyam"
+    },
+    {
+     "te": "సద్భిః పూజ్యం శరవణభవం షణ్ముఖం భావయామి",
+     "hi": "सद्भिः पूज्यं शरवणभवं षण्मुखं भावयामि",
+     "en": "sadbhih poojyam sharavana bhavam shanmukham bhaavayaami"
+    }
+   ],
+   "meaning": "I meditate on six-faced Śaravaṇabhava, born in the reed forest: golden-yellow and gentle, twelve-eyed, worshipped by the gods and honoured by the good, holding a spear, a bell, a banner, a lotus, a rooster, a noose, a staff, a chisel, an arrow and a bow, and granting boons and fearlessness.",
+   "words": [
+    [
+     "शक्ति",
+     "śak·ti",
+     "spear",
+     "శక్తి",
+     "शक्ति",
+     "shakti"
+    ],
+    [
+     "घंटा",
+     "ghaṇ·ṭā",
+     "bell",
+     "ఘంటా",
+     "घंटा",
+     "ghantaa"
+    ],
+    [
+     "ध्वज",
+     "dhva·ja",
+     "banner",
+     "ధ్వజ",
+     "ध्वज",
+     "dhvaja"
+    ],
+    [
+     "सरसिज",
+     "sa·ra·si·ja",
+     "lotus",
+     "సరసిజ",
+     "सरसिज",
+     "sarasija"
+    ],
+    [
+     "कुक्कुट",
+     "kuk·ku·ṭa",
+     "rooster",
+     "కుక్కుట",
+     "कुक्कुट",
+     "kukkuta"
+    ],
+    [
+     "पाश",
+     "pā·śa",
+     "noose",
+     "పాశ",
+     "पाश",
+     "paasha"
+    ],
+    [
+     "दंड",
+     "daṇ·ḍa",
+     "staff",
+     "దండ",
+     "दंड",
+     "danda"
+    ],
+    [
+     "टंक",
+     "ṭaṅ·ka",
+     "chisel",
+     "టంక",
+     "टंक",
+     "tanka"
+    ],
+    [
+     "बाण",
+     "bā·ṇa",
+     "arrow",
+     "బాణ",
+     "बाण",
+     "baana"
+    ],
+    [
+     "कार्मुक",
+     "kār·mu·ka",
+     "bow",
+     "కార్ముక",
+     "कार्मुक",
+     "kaarmuka"
+    ],
+    [
+     "पीत",
+     "pī·ta",
+     "yellow",
+     "పీత",
+     "पीत",
+     "peeta"
+    ],
+    [
+     "सौम्य",
+     "saum·ya",
+     "gentle",
+     "సౌమ్య",
+     "सौम्य",
+     "saumya"
+    ],
+    [
+     "शरवण",
+     "śa·ra·va·ṇa",
+     "reed forest",
+     "శరవణ",
+     "शरवण",
+     "sharavana"
+    ],
+    [
+     "भावयामि",
+     "bhā·va·yā·mi",
+     "I meditate",
+     "భావయామి",
+     "भावयामि",
+     "bhaavayaami"
+    ]
+   ],
+   "handsNote": "The book counts the hands from the bottom up, starting on the god's own right side. In the picture, his right side is on your left.",
+   "hands": [
+    [
+     "Right, 1st from bottom",
+     "Abhaya mudrā (fear not)",
+     "#d4a017",
+     "Open palm facing out"
+    ],
+    [
+     "Right, 2nd from bottom",
+     "Spear (śakti / vel)",
+     "#9aa3a8",
+     "Steel leaf-shaped blade"
+    ],
+    [
+     "Right, 3rd from bottom",
+     "Noose (pāśa)",
+     "#c9a227",
+     "Golden rope loop"
+    ],
+    [
+     "Right, 4th from bottom",
+     "Arrow (bāṇa)",
+     "#9c6b3c",
+     "Wood and steel"
+    ],
+    [
+     "Right, 5th from bottom",
+     "Chisel (ṭaṅka)",
+     "#9aa3a8",
+     "Steel"
+    ],
+    [
+     "Right, 6th from bottom",
+     "Banner (dhvaja)",
+     "#d35400",
+     "Saffron"
+    ],
+    [
+     "Left, 1st from bottom",
+     "Varada mudrā (granting boons)",
+     "#d4a017",
+     "Palm down, fingers to the ground"
+    ],
+    [
+     "Left, 2nd from bottom",
+     "Bell (ghaṇṭā)",
+     "#d4a017",
+     "Bronze"
+    ],
+    [
+     "Left, 3rd from bottom",
+     "Staff (daṇḍa)",
+     "#8a5a2b",
+     "Wooden brown"
+    ],
+    [
+     "Left, 4th from bottom",
+     "Bow (kārmuka)",
+     "#7a4b2a",
+     "Dark wood"
+    ],
+    [
+     "Left, 5th from bottom",
+     "Rooster (kukkuṭa)",
+     "#c0392b",
+     "Red and gold"
+    ],
+    [
+     "Left, 6th from bottom",
+     "Lotus (padma)",
+     "#f4a3b5",
+     "Pink"
+    ]
+   ],
+   "steps": [
+    [
+     "Mark the frame",
+     "Draw a vertical centre line and a box for the whole figure. A standing figure is about 2½ units wide and 7 tall. Keep the body symmetrical about the line, except for the hands."
+    ],
+    [
+     "Block the base",
+     "Use the bottom of the box for a round lotus base on a low stepped plinth."
+    ],
+    [
+     "Rough in the body",
+     "Sketch a youthful, slender body standing straight: broad shoulders, narrow waist and long legs, weight evenly on both feet."
+    ],
+    [
+     "Face and crown",
+     "Draw six faces: three in front (centre and two turned sideways) and the other three implied behind, each with two eyes. Top it with a tall conical crown (karaṇḍa-mukuṭa) and long earrings."
+    ],
+    [
+     "Twelve arms",
+     "Fan the 12 arms evenly from the shoulders, the lowest near the knees and the highest above the shoulders. Counting from the bottom up on his right (your left): the fear-not gesture, a spear, a noose, an arrow, a chisel and a banner. On his left: the boon-giving gesture, a bell, a staff, a bow, a rooster and a lotus."
+    ],
+    [
+     "Crown and ornaments",
+     "Draw a tall, tapering crown in stacked rings, then the necklaces, armlets, bracelets, waist belt, anklets and the sacred thread across the chest."
+    ],
+    [
+     "Ink and colour",
+     "Ink the final lines, erase the guides and colour him using the guide below."
+    ]
+   ],
+   "details": [
+    [
+     "Posture",
+     "Standing upright on a lotus base, weight slightly on one leg."
+    ],
+    [
+     "Arms and faces",
+     "12 arms, 6 faces, 12 eyes."
+    ],
+    [
+     "Colour",
+     "The book gives the body colour as svarṇa (gold)."
+    ]
+   ],
+   "palette": [
+    [
+     "Body (skin)",
+     "#d4a017",
+     "Gold",
+     "book"
+    ],
+    [
+     "Garments",
+     "#b22d1e",
+     "Silk, with a woven border",
+     "custom"
+    ],
+    [
+     "Crown & jewellery",
+     "#d4a017",
+     "Gold, with red or green gem dots",
+     "custom"
+    ],
+    [
+     "Spear",
+     "#9aa3a8",
+     "Steel leaf-shaped blade",
+     "custom"
+    ],
+    [
+     "Noose",
+     "#c9a227",
+     "Golden rope loop",
+     "custom"
+    ],
+    [
+     "Arrow",
+     "#9c6b3c",
+     "Wood and steel",
+     "custom"
+    ],
+    [
+     "Chisel",
+     "#9aa3a8",
+     "Steel",
+     "custom"
+    ],
+    [
+     "Banner",
+     "#d35400",
+     "Saffron",
+     "custom"
+    ],
+    [
+     "Bell",
+     "#d4a017",
+     "Bronze",
+     "custom"
+    ]
+   ],
+   "colourNote": "The book gives the body colour as svarṇa (gold). Fill the large areas first, then the objects in the hands, and finish with the gold ornaments.",
+   "video": null,
+   "images": {
+    "drawing": "images/drawings/kumara-saravanabhava-svami.png",
+    "proportion": "kasyapa-dasa-tala",
+    "drawingRatio": [
+     692,
+     1140
+    ],
+    "coloured": "images/coloured/kumara-saravanabhava-svami.jpg"
+   }
   },
   {
    "id": "kumara-karttikeya-svami",
    "no": 7,
    "section": "kumara",
-   "status": "soon",
+   "status": "complete",
    "name": {
     "iast": "Kārttikeya Svāmī",
     "te": "కార్త్తికేయ స్వామీ"
    },
-   "bookPage": 24
+   "tagline": "Kārttikeya, bright as the young sun",
+   "bookPage": 24,
+   "verse": {
+    "te": [
+     "వరదకులిశఖేటం వామహస్తత్రయే చ",
+     "దధతమభయశక్తిం ఖడ్గమన్యత్రయే చ ।",
+     "తరుణరవిసమాభం సాధుభిః పూజ్యమానం",
+     "కమలవదనషట్కం కార్త్తికేయం నమామి ॥"
+    ],
+    "de": [
+     "वरदकुलिशखेटं वामहस्तत्रये च",
+     "दधतमभयशक्तिं खड्गमन्यत्रये च ।",
+     "तरुणरविसमाभं साधुभिः पूज्यमानं",
+     "कमलवदनषट्कं कार्त्तिकेयं नमामि ॥"
+    ],
+    "la": [
+     "varada-kuliśa-kheṭaṃ vāma-hasta-traye ca",
+     "dadhatam abhaya-śaktiṃ khaḍgam anya-traye ca |",
+     "taruṇa-ravi-samābhaṃ sādhubhiḥ pūjyamānaṃ",
+     "kamala-vadana-ṣaṭkaṃ kārttikeyaṃ namāmi ||"
+    ]
+   },
+   "speech": [
+    {
+     "te": "వరదకులిశఖేటం వామహస్తత్రయే చ",
+     "hi": "वरदकुलिशखेटं वामहस्तत्रये च",
+     "en": "varada kulisha khetam vaama hasta traye cha"
+    },
+    {
+     "te": "దధతమభయశక్తిం ఖడ్గమన్యత్రయే చ",
+     "hi": "दधतमभयशक्तिं खड्गमन्यत्रये च",
+     "en": "dadhatam abhaya shaktim khadgam anya traye cha"
+    },
+    {
+     "te": "తరుణరవిసమాభం సాధుభిః పూజ్యమానం",
+     "hi": "तरुणरविसमाभं साधुभिः पूज्यमानं",
+     "en": "taruna ravi samaabham saadhubhih poojyamaanam"
+    },
+    {
+     "te": "కమలవదనషట్కం కార్త్తికేయం నమామి",
+     "hi": "कमलवदनषट्कं कार्त्तिकेयं नमामि",
+     "en": "kamala vadana shatkam kaarttikeyam namaami"
+    }
+   ],
+   "meaning": "I bow to Kārttikeya with six lotus faces, bright as the young sun and worshipped by the good: his three left hands grant boons and hold a thunderbolt and a shield, his three right hands show fearlessness and hold a spear and a sword.",
+   "words": [
+    [
+     "वरद",
+     "va·ra·da",
+     "granting boons",
+     "వరద",
+     "वरद",
+     "varada"
+    ],
+    [
+     "कुलिश",
+     "ku·li·śa",
+     "thunderbolt",
+     "కులిశ",
+     "कुलिश",
+     "kulisha"
+    ],
+    [
+     "खेट",
+     "khe·ṭa",
+     "shield",
+     "ఖేట",
+     "खेट",
+     "kheta"
+    ],
+    [
+     "वाम",
+     "vā·ma",
+     "left",
+     "వామ",
+     "वाम",
+     "vaama"
+    ],
+    [
+     "त्रय",
+     "tra·ya",
+     "three",
+     "త్రయ",
+     "त्रय",
+     "traya"
+    ],
+    [
+     "अभय",
+     "a·bha·ya",
+     "fear not",
+     "అభయ",
+     "अभय",
+     "abhaya"
+    ],
+    [
+     "खड्ग",
+     "khaḍ·ga",
+     "sword",
+     "ఖడ్గ",
+     "खड्ग",
+     "khadga"
+    ],
+    [
+     "तरुण",
+     "ta·ru·ṇa",
+     "young",
+     "తరుణ",
+     "तरुण",
+     "taruna"
+    ],
+    [
+     "रवि",
+     "ra·vi",
+     "sun",
+     "రవి",
+     "रवि",
+     "ravi"
+    ],
+    [
+     "पूज्यमान",
+     "pūj·ya·mā·na",
+     "being worshipped",
+     "పూజ్యమాన",
+     "पूज्यमान",
+     "poojyamaana"
+    ],
+    [
+     "कमल",
+     "ka·ma·la",
+     "lotus",
+     "కమల",
+     "कमल",
+     "kamala"
+    ],
+    [
+     "वदन",
+     "va·da·na",
+     "face",
+     "వదన",
+     "वदन",
+     "vadana"
+    ],
+    [
+     "षट्क",
+     "ṣaṭ·ka",
+     "six",
+     "షట్క",
+     "षट्क",
+     "shatka"
+    ],
+    [
+     "नमामि",
+     "na·mā·mi",
+     "I bow",
+     "నమామి",
+     "नमामि",
+     "namaami"
+    ]
+   ],
+   "handsNote": "The book counts the hands from the bottom up, starting on the god's own right side. In the picture, his right side is on your left.",
+   "hands": [
+    [
+     "Right, lower",
+     "Abhaya mudrā (fear not)",
+     "#d8452b",
+     "Open palm facing out"
+    ],
+    [
+     "Right, middle",
+     "Sword (khaḍga)",
+     "#aab7b8",
+     "Bright steel"
+    ],
+    [
+     "Right, upper",
+     "Spear (śakti / vel)",
+     "#9aa3a8",
+     "Steel leaf-shaped blade"
+    ],
+    [
+     "Left, lower",
+     "Varada mudrā (granting boons)",
+     "#d8452b",
+     "Palm down, fingers to the ground"
+    ],
+    [
+     "Left, middle",
+     "Shield (kheṭaka)",
+     "#8c6d46",
+     "Leather brown"
+    ],
+    [
+     "Left, upper",
+     "Thunderbolt (vajra)",
+     "#d4a017",
+     "Gold"
+    ]
+   ],
+   "steps": [
+    [
+     "Mark the frame",
+     "Draw a vertical centre line and a box for the whole figure. A standing figure is about 2½ units wide and 7 tall. Keep the body symmetrical about the line, except for the hands."
+    ],
+    [
+     "Block the base",
+     "Use the bottom of the box for a round lotus base on a low stepped plinth."
+    ],
+    [
+     "Rough in the body",
+     "Sketch a youthful, slender body standing straight: broad shoulders, narrow waist and long legs, weight evenly on both feet."
+    ],
+    [
+     "Face and crown",
+     "Draw six faces: three in front (centre and two turned sideways) and the other three implied behind, each with two eyes. Top it with a tall conical crown (karaṇḍa-mukuṭa) and long earrings."
+    ],
+    [
+     "Six arms",
+     "Fan the 6 arms evenly from the shoulders, the lowest near the knees and the highest above the shoulders. Counting from the bottom up on his right (your left): the fear-not gesture, a sword and a spear. On his left: the boon-giving gesture, a shield and a thunderbolt."
+    ],
+    [
+     "Crown and ornaments",
+     "Draw a tall, tapering crown in stacked rings, then the necklaces, armlets, bracelets, waist belt, anklets and the sacred thread across the chest."
+    ],
+    [
+     "Ink and colour",
+     "Ink the final lines, erase the guides and colour him using the guide below."
+    ]
+   ],
+   "details": [
+    [
+     "Posture",
+     "Standing upright on a lotus base, weight slightly on one leg."
+    ],
+    [
+     "Arms and faces",
+     "6 arms, 6 faces, 12 eyes."
+    ],
+    [
+     "Colour",
+     "The book gives the body colour as rakta (red)."
+    ]
+   ],
+   "palette": [
+    [
+     "Body (skin)",
+     "#d8452b",
+     "Red, like the rising sun",
+     "book"
+    ],
+    [
+     "Garments",
+     "#f0c419",
+     "Silk, with a woven border",
+     "custom"
+    ],
+    [
+     "Crown & jewellery",
+     "#d4a017",
+     "Gold, with red or green gem dots",
+     "custom"
+    ],
+    [
+     "Sword",
+     "#aab7b8",
+     "Bright steel",
+     "custom"
+    ],
+    [
+     "Spear",
+     "#9aa3a8",
+     "Steel leaf-shaped blade",
+     "custom"
+    ],
+    [
+     "Shield",
+     "#8c6d46",
+     "Leather brown",
+     "custom"
+    ],
+    [
+     "Thunderbolt",
+     "#d4a017",
+     "Gold",
+     "custom"
+    ]
+   ],
+   "colourNote": "The book gives the body colour as rakta (red). Fill the large areas first, then the objects in the hands, and finish with the gold ornaments.",
+   "video": null,
+   "images": {
+    "drawing": "images/drawings/kumara-karttikeya-svami.png",
+    "proportion": "kasyapa-dasa-tala",
+    "drawingRatio": [
+     628,
+     1144
+    ],
+    "coloured": "images/coloured/kumara-karttikeya-svami.jpg"
+   }
   },
   {
    "id": "kumara-kumara-svami",
    "no": 8,
    "section": "kumara",
-   "status": "soon",
+   "status": "complete",
    "name": {
     "iast": "Kumāra Svāmī",
     "te": "కుమార స్వామీ"
    },
-   "bookPage": 25
+   "tagline": "Kumāra, beloved of Vallī",
+   "bookPage": 25,
+   "verse": {
+    "te": [
+     "సవ్యద్వయే నిశితశక్త్యసిమాదధానం",
+     "వామద్వయే ఽభిమతకుక్కుటఖేటకం తమ్ ।",
+     "వల్లీపతిం విబుధలోచనపూర్ణచంద్రం",
+     "కల్యాణదాననిరతం కలయే కుమారమ్ ॥"
+    ],
+    "de": [
+     "सव्यद्वये निशितशक्त्यसिमादधानं",
+     "वामद्वये ऽभिमतकुक्कुटखेटकं तम् ।",
+     "वल्लीपतिं विबुधलोचनपूर्णचंद्रं",
+     "कल्याणदाननिरतं कलये कुमारम् ॥"
+    ],
+    "la": [
+     "savya-dvaye niśita-śakty-asim ādadhānaṃ",
+     "vāma-dvaye 'bhimata-kukkuṭa-kheṭakaṃ tam |",
+     "vallī-patiṃ vibudha-locana-pūrṇa-candraṃ",
+     "kalyāṇa-dāna-nirataṃ kalaye kumāram ||"
+    ]
+   },
+   "speech": [
+    {
+     "te": "సవ్యద్వయే నిశితశక్త్యసిమాదధానం",
+     "hi": "सव्यद्वये निशितशक्त्यसिमादधानं",
+     "en": "savya dvaye nishita shakty asim aadadhaanam"
+    },
+    {
+     "te": "వామద్వయే ఽభిమతకుక్కుటఖేటకం తమ్",
+     "hi": "वामद्वये ऽभिमतकुक्कुटखेटकं तम्",
+     "en": "vaama dvaye bhimata kukkuta khetakam tam"
+    },
+    {
+     "te": "వల్లీపతిం విబుధలోచనపూర్ణచంద్రం",
+     "hi": "वल्लीपतिं विबुधलोचनपूर्णचंद्रं",
+     "en": "vallee patim vibudha lochana poorna chandram"
+    },
+    {
+     "te": "కల్యాణదాననిరతం కలయే కుమారమ్",
+     "hi": "कल्याणदाननिरतं कलये कुमारम्",
+     "en": "kalyaana daana niratam kalaye kumaaram"
+    }
+   ],
+   "meaning": "I meditate on Kumāra, the husband of Vallī: in his right hands a sharp spear and a sword, in his left the rooster banner and a shield, a full moon to the eyes of the gods, always intent on granting what is auspicious.",
+   "words": [
+    [
+     "सव्य",
+     "sav·ya",
+     "right",
+     "సవ్య",
+     "सव्य",
+     "savya"
+    ],
+    [
+     "द्वय",
+     "dva·ya",
+     "two",
+     "ద్వయ",
+     "द्वय",
+     "dvaya"
+    ],
+    [
+     "निशित",
+     "ni·śi·ta",
+     "sharp",
+     "నిశిత",
+     "निशित",
+     "nishita"
+    ],
+    [
+     "शक्ति",
+     "śak·ti",
+     "spear",
+     "శక్తి",
+     "शक्ति",
+     "shakti"
+    ],
+    [
+     "असि",
+     "a·si",
+     "sword",
+     "అసి",
+     "असि",
+     "asi"
+    ],
+    [
+     "वाम",
+     "vā·ma",
+     "left",
+     "వామ",
+     "वाम",
+     "vaama"
+    ],
+    [
+     "कुक्कुट",
+     "kuk·ku·ṭa",
+     "rooster",
+     "కుక్కుట",
+     "कुक्कुट",
+     "kukkuta"
+    ],
+    [
+     "खेटक",
+     "khe·ṭa·ka",
+     "shield",
+     "ఖేటక",
+     "खेटक",
+     "khetaka"
+    ],
+    [
+     "वल्लीपति",
+     "val·lī·pa·ti",
+     "husband of Vallī",
+     "వల్లీపతి",
+     "वल्लीपति",
+     "valleepati"
+    ],
+    [
+     "विबुध",
+     "vi·bu·dha",
+     "the gods",
+     "విబుధ",
+     "विबुध",
+     "vibudha"
+    ],
+    [
+     "पूर्णचंद्र",
+     "pūr·ṇa·can·dra",
+     "full moon",
+     "పూర్ణచంద్ర",
+     "पूर्णचंद्र",
+     "poornachandra"
+    ],
+    [
+     "कल्याण",
+     "kal·yā·ṇa",
+     "auspicious",
+     "కల్యాణ",
+     "कल्याण",
+     "kalyaana"
+    ],
+    [
+     "कलये",
+     "ka·la·ye",
+     "I meditate",
+     "కలయే",
+     "कलये",
+     "kalaye"
+    ]
+   ],
+   "handsNote": "The book counts the hands from the bottom up, starting on the god's own right side. In the picture, his right side is on your left.",
+   "hands": [
+    [
+     "Right, lower",
+     "Spear (śakti / vel)",
+     "#9aa3a8",
+     "Steel leaf-shaped blade"
+    ],
+    [
+     "Right, upper",
+     "Sword (khaḍga)",
+     "#aab7b8",
+     "Bright steel"
+    ],
+    [
+     "Left, lower",
+     "Rooster banner (kukkuṭa-dhvaja)",
+     "#c0392b",
+     "Red pennant"
+    ],
+    [
+     "Left, upper",
+     "Shield (kheṭaka)",
+     "#8c6d46",
+     "Leather brown"
+    ]
+   ],
+   "steps": [
+    [
+     "Mark the frame",
+     "Draw a vertical centre line and a box for the whole figure. A standing figure is about 2½ units wide and 7 tall. Keep the body symmetrical about the line, except for the hands."
+    ],
+    [
+     "Block the base",
+     "Use the bottom of the box for a round lotus base on a low stepped plinth."
+    ],
+    [
+     "Rough in the body",
+     "Sketch a youthful, slender body standing straight: broad shoulders, narrow waist and long legs, weight evenly on both feet."
+    ],
+    [
+     "Face and crown",
+     "Draw one oval face with two almond eyes and a gentle smile. Top it with a tall conical crown (karaṇḍa-mukuṭa) and long earrings."
+    ],
+    [
+     "Four arms",
+     "Fan the 4 arms evenly from the shoulders, the lowest near the knees and the highest above the shoulders. Counting from the bottom up on his right (your left): a spear and a sword. On his left: a rooster banner and a shield."
+    ],
+    [
+     "Crown and ornaments",
+     "Draw a tall, tapering crown in stacked rings with a crescent moon, then the necklaces, armlets, bracelets, waist belt, anklets and the sacred thread across the chest."
+    ],
+    [
+     "Ink and colour",
+     "Ink the final lines, erase the guides and colour him using the guide below."
+    ]
+   ],
+   "details": [
+    [
+     "Posture",
+     "Standing upright on a lotus base, weight slightly on one leg."
+    ],
+    [
+     "Arms and faces",
+     "4 arms, 1 face."
+    ],
+    [
+     "Colour",
+     "The book does not name a body colour; rakta (red) is the traditional choice."
+    ]
+   ],
+   "palette": [
+    [
+     "Body (skin)",
+     "#d8452b",
+     "Red, like the rising sun",
+     "custom"
+    ],
+    [
+     "Garments",
+     "#f0c419",
+     "Silk, with a woven border",
+     "custom"
+    ],
+    [
+     "Crown & jewellery",
+     "#d4a017",
+     "Gold, with red or green gem dots",
+     "custom"
+    ],
+    [
+     "Spear",
+     "#9aa3a8",
+     "Steel leaf-shaped blade",
+     "custom"
+    ],
+    [
+     "Sword",
+     "#aab7b8",
+     "Bright steel",
+     "custom"
+    ],
+    [
+     "Rooster banner",
+     "#c0392b",
+     "Red pennant",
+     "custom"
+    ],
+    [
+     "Shield",
+     "#8c6d46",
+     "Leather brown",
+     "custom"
+    ]
+   ],
+   "colourNote": "The book does not name a body colour for this form; rakta (red) is the traditional choice. Fill the large areas first, then the objects in the hands, and finish with the gold ornaments.",
+   "video": null,
+   "images": {
+    "drawing": "images/drawings/kumara-kumara-svami.png",
+    "proportion": "kasyapa-dasa-tala",
+    "drawingRatio": [
+     518,
+     1153
+    ],
+    "coloured": "images/coloured/kumara-kumara-svami.jpg"
+   }
   },
   {
    "id": "kumara-sanmukha-svami",
    "no": 9,
    "section": "kumara",
-   "status": "soon",
+   "status": "complete",
    "name": {
     "iast": "Ṣaṇmukha Svāmī",
     "te": "షణ్ముఖ స్వామీ"
    },
-   "bookPage": 25
+   "tagline": "Six-faced Ṣaṇmukha on his peacock",
+   "bookPage": 25,
+   "verse": {
+    "te": [
+     "వందే సిందూరకాంతిం శరవణభవం శ్రీమయూరాధిరూఢం",
+     "షడ్వక్త్రం దేవసైన్యం మధురిపుతనయావల్లభం ద్వాదశాక్షమ్ ।",
+     "శక్తిం బాణం కృపాణం ధ్వజమపి చ గదాం చాభయం సవ్యహస్తే",
+     "చాపం వజ్రం సరోజకటకమపి వరం శూలమన్యైర్దధానమ్ ॥"
+    ],
+    "de": [
+     "वंदे सिंदूरकांतिं शरवणभवं श्रीमयूराधिरूढं",
+     "षड्वक्त्रं देवसैन्यं मधुरिपुतनयावल्लभं द्वादशाक्षम् ।",
+     "शक्तिं बाणं कृपाणं ध्वजमपि च गदां चाभयं सव्यहस्ते",
+     "चापं वज्रं सरोजकटकमपि वरं शूलमन्यैर्दधानम् ॥"
+    ],
+    "la": [
+     "vande sindūra-kāntiṃ śaravaṇa-bhavaṃ śrī-mayūrādhirūḍhaṃ",
+     "ṣaḍ-vaktraṃ deva-sainyaṃ madhuripu-tanayā-vallabhaṃ dvādaśākṣam |",
+     "śaktiṃ bāṇaṃ kṛpāṇaṃ dhvajam api ca gadāṃ cābhayaṃ savya-haste",
+     "cāpaṃ vajraṃ saroja-kaṭakam api varaṃ śūlam anyair dadhānam ||"
+    ]
+   },
+   "speech": [
+    {
+     "te": "వందే సిందూరకాంతిం శరవణభవం శ్రీమయూరాధిరూఢం",
+     "hi": "वंदे सिंदूरकांतिं शरवणभवं श्रीमयूराधिरूढं",
+     "en": "vande sindoora kaantim sharavana bhavam shree mayooraadhiroodham"
+    },
+    {
+     "te": "షడ్వక్త్రం దేవసైన్యం మధురిపుతనయావల్లభం ద్వాదశాక్షమ్",
+     "hi": "षड्वक्त्रं देवसैन्यं मधुरिपुतनयावल्लभं द्वादशाक्षम्",
+     "en": "shad vaktram deva sainyam madhuripu tanayaa vallabham dvaadashaaksham"
+    },
+    {
+     "te": "శక్తిం బాణం కృపాణం ధ్వజమపి చ గదాం చాభయం సవ్యహస్తే",
+     "hi": "शक्तिं बाणं कृपाणं ध्वजमपि च गदां चाभयं सव्यहस्ते",
+     "en": "shaktim baanam kripaanam dhvajam api cha gadaam chaabhayam savya haste"
+    },
+    {
+     "te": "చాపం వజ్రం సరోజకటకమపి వరం శూలమన్యైర్దధానమ్",
+     "hi": "चापं वज्रं सरोजकटकमपि वरं शूलमन्यैर्दधानम्",
+     "en": "chaapam vajram saroja katakam api varam shoolam anyair dadhaanam"
+    }
+   ],
+   "meaning": "I salute Śaravaṇabhava: vermilion, riding the splendid peacock, six-faced and twelve-eyed, beloved of the daughter of Viṣṇu, holding in his right hands a spear, an arrow, a sword, a banner and a mace and showing fearlessness, and in his left a bow, a thunderbolt, a lotus and a shield, granting boons and holding a trident.",
+   "words": [
+    [
+     "वंदे",
+     "van·de",
+     "I salute",
+     "వందే",
+     "वंदे",
+     "vande"
+    ],
+    [
+     "सिंदूर",
+     "sin·dū·ra",
+     "vermilion",
+     "సిందూర",
+     "सिंदूर",
+     "sindoora"
+    ],
+    [
+     "मयूर",
+     "ma·yū·ra",
+     "peacock",
+     "మయూర",
+     "मयूर",
+     "mayoora"
+    ],
+    [
+     "अधिरूढ",
+     "a·dhi·rū·ḍha",
+     "riding",
+     "అధిరూఢ",
+     "अधिरूढ",
+     "adhiroodha"
+    ],
+    [
+     "षड्वक्त्र",
+     "ṣaḍ·vak·tra",
+     "six-faced",
+     "షడ్వక్త్ర",
+     "षड्वक्त्र",
+     "shadvaktra"
+    ],
+    [
+     "द्वादशाक्ष",
+     "dvā·da·śāk·ṣa",
+     "twelve-eyed",
+     "ద్వాదశాక్ష",
+     "द्वादशाक्ष",
+     "dvaadashaaksha"
+    ],
+    [
+     "बाण",
+     "bā·ṇa",
+     "arrow",
+     "బాణ",
+     "बाण",
+     "baana"
+    ],
+    [
+     "कृपाण",
+     "kṛ·pā·ṇa",
+     "sword",
+     "కృపాణ",
+     "कृपाण",
+     "kripaana"
+    ],
+    [
+     "ध्वज",
+     "dhva·ja",
+     "banner",
+     "ధ్వజ",
+     "ध्वज",
+     "dhvaja"
+    ],
+    [
+     "गदा",
+     "ga·dā",
+     "mace",
+     "గదా",
+     "गदा",
+     "gadaa"
+    ],
+    [
+     "चाप",
+     "cā·pa",
+     "bow",
+     "చాప",
+     "चाप",
+     "chaapa"
+    ],
+    [
+     "वज्र",
+     "vaj·ra",
+     "thunderbolt",
+     "వజ్ర",
+     "वज्र",
+     "vajra"
+    ],
+    [
+     "सरोज",
+     "sa·ro·ja",
+     "lotus",
+     "సరోజ",
+     "सरोज",
+     "saroja"
+    ],
+    [
+     "कटक",
+     "ka·ṭa·ka",
+     "shield",
+     "కటక",
+     "कटक",
+     "kataka"
+    ],
+    [
+     "शूल",
+     "śū·la",
+     "trident",
+     "శూల",
+     "शूल",
+     "shoola"
+    ]
+   ],
+   "handsNote": "The book counts the hands from the bottom up, starting on the god's own right side. In the picture, his right side is on your left.",
+   "hands": [
+    [
+     "Right, 1st from bottom",
+     "Abhaya mudrā (fear not)",
+     "#e2522a",
+     "Open palm facing out"
+    ],
+    [
+     "Right, 2nd from bottom",
+     "Mace (gadā)",
+     "#8c7853",
+     "Bronze"
+    ],
+    [
+     "Right, 3rd from bottom",
+     "Banner (dhvaja)",
+     "#d35400",
+     "Saffron"
+    ],
+    [
+     "Right, 4th from bottom",
+     "Sword (khaḍga)",
+     "#aab7b8",
+     "Bright steel"
+    ],
+    [
+     "Right, 5th from bottom",
+     "Arrow (bāṇa)",
+     "#9c6b3c",
+     "Wood and steel"
+    ],
+    [
+     "Right, 6th from bottom",
+     "Spear (śakti / vel)",
+     "#9aa3a8",
+     "Steel leaf-shaped blade"
+    ],
+    [
+     "Left, 1st from bottom",
+     "Varada mudrā (granting boons)",
+     "#e2522a",
+     "Palm down, fingers to the ground"
+    ],
+    [
+     "Left, 2nd from bottom",
+     "Trident (śūla)",
+     "#9aa3a8",
+     "Steel"
+    ],
+    [
+     "Left, 3rd from bottom",
+     "Lotus (padma)",
+     "#f4a3b5",
+     "Pink"
+    ],
+    [
+     "Left, 4th from bottom",
+     "Shield (kheṭaka)",
+     "#8c6d46",
+     "Leather brown"
+    ],
+    [
+     "Left, 5th from bottom",
+     "Bow (kārmuka)",
+     "#7a4b2a",
+     "Dark wood"
+    ],
+    [
+     "Left, 6th from bottom",
+     "Thunderbolt (vajra)",
+     "#d4a017",
+     "Gold"
+    ]
+   ],
+   "steps": [
+    [
+     "Mark the frame",
+     "Draw a vertical centre line and a box for the whole figure. A seated figure is about 4 units wide and 6 tall. Keep the body symmetrical about the line, except for the hands."
+    ],
+    [
+     "Block the base",
+     "Use the bottom third for a low, wide base for the peacock."
+    ],
+    [
+     "Rough in the body",
+     "Draw the peacock first, side-on with its fanned tail as a large arc behind; then seat the god upright on its back, one leg folded and one hanging."
+    ],
+    [
+     "Face and crown",
+     "Draw six faces: three in front (centre and two turned sideways) and the other three implied behind, each with two eyes. Top it with a tall conical crown (karaṇḍa-mukuṭa) and long earrings."
+    ],
+    [
+     "Twelve arms",
+     "Fan the 12 arms evenly from the shoulders, the lowest near the knees and the highest above the shoulders. Counting from the bottom up on his right (your left): the fear-not gesture, a mace, a banner, a sword, an arrow and a spear. On his left: the boon-giving gesture, a trident, a lotus, a shield, a bow and a thunderbolt."
+    ],
+    [
+     "The goddess",
+     "Add his consorts Vallī and Devasenā, standing on either side. Draw her about two-thirds of his height, turned slightly towards him."
+    ],
+    [
+     "Crown and ornaments",
+     "Draw a tall, tapering crown in stacked rings, then the necklaces, armlets, bracelets, waist belt, anklets and the sacred thread across the chest."
+    ],
+    [
+     "Ink and colour",
+     "Ink the final lines, erase the guides and colour him using the guide below."
+    ]
+   ],
+   "details": [
+    [
+     "Posture",
+     "Seated on his peacock, its tail fanned out behind."
+    ],
+    [
+     "Arms and faces",
+     "12 arms, 6 faces, 12 eyes."
+    ],
+    [
+     "Vāhana",
+     "A peacock (mayūra)."
+    ],
+    [
+     "Companion",
+     "His consorts Vallī and Devasenā, standing on either side."
+    ],
+    [
+     "Colour",
+     "The book gives the body colour as sindūra (vermilion)."
+    ]
+   ],
+   "palette": [
+    [
+     "Body (skin)",
+     "#e2522a",
+     "Vermilion, like sindūra",
+     "book"
+    ],
+    [
+     "Garments",
+     "#f0c419",
+     "Silk, with a woven border",
+     "custom"
+    ],
+    [
+     "Crown & jewellery",
+     "#d4a017",
+     "Gold, with red or green gem dots",
+     "custom"
+    ],
+    [
+     "Mace",
+     "#8c7853",
+     "Bronze",
+     "custom"
+    ],
+    [
+     "Banner",
+     "#d35400",
+     "Saffron",
+     "custom"
+    ],
+    [
+     "Sword",
+     "#aab7b8",
+     "Bright steel",
+     "custom"
+    ],
+    [
+     "Arrow",
+     "#9c6b3c",
+     "Wood and steel",
+     "custom"
+    ],
+    [
+     "Spear",
+     "#9aa3a8",
+     "Steel leaf-shaped blade",
+     "custom"
+    ],
+    [
+     "Trident",
+     "#9aa3a8",
+     "Steel",
+     "custom"
+    ]
+   ],
+   "colourNote": "The book gives the body colour as sindūra (vermilion). Fill the large areas first, then the objects in the hands, and finish with the gold ornaments.",
+   "video": null,
+   "images": {
+    "drawing": "images/drawings/kumara-sanmukha-svami.png",
+    "proportion": "kasyapa-dasa-tala",
+    "drawingRatio": [
+     760,
+     738
+    ],
+    "coloured": "images/coloured/kumara-sanmukha-svami.jpg"
+   }
   },
   {
    "id": "kumara-taraka-svami",
    "no": 10,
    "section": "kumara",
-   "status": "soon",
+   "status": "complete",
    "name": {
-    "iast": "Tāraka Svāmī",
-    "te": "తారక స్వామీ"
+    "iast": "Tārakāri",
+    "te": "తారకారి",
+    "en": "The slayer of Tāraka"
    },
+   "tagline": "Tārakāri, the slayer of Tāraka",
    "bookPage": 26,
-   "checkName": true
+   "verse": {
+    "te": [
+     "వరదమంకుశధ్వజే చ కటకచాపవజ్రమప్య్",
+     "అభయపాశచక్రఖడ్గముసలశక్తిముద్వహమ్ ।",
+     "ద్విదశపాణిభిర్దధానమరుణకోటిసన్నిభం",
+     "భజత తారకారిమృతభవవినాశకారణమ్ ॥"
+    ],
+    "de": [
+     "वरदमंकुशध्वजे च कटकचापवज्रमप्य्",
+     "अभयपाशचक्रखड्गमुसलशक्तिमुद्वहम् ।",
+     "द्विदशपाणिभिर्दधानमरुणकोटिसन्निभं",
+     "भजत तारकारिमृतभवविनाशकारणम् ॥"
+    ],
+    "la": [
+     "varadam aṅkuśa-dhvaje ca kaṭaka-cāpa-vajram apy",
+     "abhaya-pāśa-cakra-khaḍga-musala-śaktim udvaham |",
+     "dvidaśa-pāṇibhir dadhānam aruṇa-koṭi-sannibhaṃ",
+     "bhajata tārakārim ṛta-bhava-vināśa-kāraṇam ||"
+    ]
+   },
+   "speech": [
+    {
+     "te": "వరదమంకుశధ్వజే చ కటకచాపవజ్రమప్య్",
+     "hi": "वरदमंकुशध्वजे च कटकचापवज्रमप्य्",
+     "en": "varadam ankusha dhvaje cha kataka chaapa vajram apy"
+    },
+    {
+     "te": "అభయపాశచక్రఖడ్గముసలశక్తిముద్వహమ్",
+     "hi": "अभयपाशचक्रखड्गमुसलशक्तिमुद्वहम्",
+     "en": "abhaya paasha chakra khadga musala shaktim udvaham"
+    },
+    {
+     "te": "ద్విదశపాణిభిర్దధానమరుణకోటిసన్నిభం",
+     "hi": "द्विदशपाणिभिर्दधानमरुणकोटिसन्निभं",
+     "en": "dvidasha paanibhir dadhaanam aruna koti sannibham"
+    },
+    {
+     "te": "భజత తారకారిమృతభవవినాశకారణమ్",
+     "hi": "भजत तारकारिमृतभवविनाशकारणम्",
+     "en": "bhajata taarakaarim rita bhava vinaasha kaaranam"
+    }
+   ],
+   "meaning": "Worship Tārakāri, the slayer of Tāraka, red as ten million dawns, who destroys the round of birth and death: with twelve hands he grants boons and fearlessness and holds a goad, a banner, a shield, a bow, a thunderbolt, a noose, a discus, a sword, a pestle and a spear.",
+   "words": [
+    [
+     "वरद",
+     "va·ra·da",
+     "granting boons",
+     "వరద",
+     "वरद",
+     "varada"
+    ],
+    [
+     "अंकुश",
+     "aṅ·ku·śa",
+     "goad",
+     "అంకుశ",
+     "अंकुश",
+     "ankusha"
+    ],
+    [
+     "ध्वज",
+     "dhva·ja",
+     "banner",
+     "ధ్వజ",
+     "ध्वज",
+     "dhvaja"
+    ],
+    [
+     "कटक",
+     "ka·ṭa·ka",
+     "shield",
+     "కటక",
+     "कटक",
+     "kataka"
+    ],
+    [
+     "चाप",
+     "cā·pa",
+     "bow",
+     "చాప",
+     "चाप",
+     "chaapa"
+    ],
+    [
+     "वज्र",
+     "vaj·ra",
+     "thunderbolt",
+     "వజ్ర",
+     "वज्र",
+     "vajra"
+    ],
+    [
+     "अभय",
+     "a·bha·ya",
+     "fear not",
+     "అభయ",
+     "अभय",
+     "abhaya"
+    ],
+    [
+     "पाश",
+     "pā·śa",
+     "noose",
+     "పాశ",
+     "पाश",
+     "paasha"
+    ],
+    [
+     "चक्र",
+     "cak·ra",
+     "discus",
+     "చక్ర",
+     "चक्र",
+     "chakra"
+    ],
+    [
+     "खड्ग",
+     "khaḍ·ga",
+     "sword",
+     "ఖడ్గ",
+     "खड्ग",
+     "khadga"
+    ],
+    [
+     "मुसल",
+     "mu·sa·la",
+     "pestle",
+     "ముసల",
+     "मुसल",
+     "musala"
+    ],
+    [
+     "द्विदश",
+     "dvi·da·śa",
+     "twelve",
+     "ద్విదశ",
+     "द्विदश",
+     "dvidasha"
+    ],
+    [
+     "पाणि",
+     "pā·ṇi",
+     "hand",
+     "పాణి",
+     "पाणि",
+     "paani"
+    ],
+    [
+     "कोटि",
+     "ko·ṭi",
+     "ten million",
+     "కోటి",
+     "कोटि",
+     "koti"
+    ],
+    [
+     "तारकारि",
+     "tā·ra·kā·ri",
+     "enemy of Tāraka",
+     "తారకారి",
+     "तारकारि",
+     "taarakaari"
+    ]
+   ],
+   "handsNote": "The book counts the hands from the bottom up, starting on the god's own right side. In the picture, his right side is on your left.",
+   "hands": [
+    [
+     "Right, 1st from bottom",
+     "Abhaya mudrā (fear not)",
+     "#d8452b",
+     "Open palm facing out"
+    ],
+    [
+     "Right, 2nd from bottom",
+     "Noose (pāśa)",
+     "#c9a227",
+     "Golden rope loop"
+    ],
+    [
+     "Right, 3rd from bottom",
+     "Discus (cakra)",
+     "#d4a017",
+     "Gold"
+    ],
+    [
+     "Right, 4th from bottom",
+     "Sword (khaḍga)",
+     "#aab7b8",
+     "Bright steel"
+    ],
+    [
+     "Right, 5th from bottom",
+     "Pestle (musala)",
+     "#8a5a2b",
+     "Wood"
+    ],
+    [
+     "Right, 6th from bottom",
+     "Spear (śakti / vel)",
+     "#9aa3a8",
+     "Steel leaf-shaped blade"
+    ],
+    [
+     "Left, 1st from bottom",
+     "Varada mudrā (granting boons)",
+     "#d8452b",
+     "Palm down, fingers to the ground"
+    ],
+    [
+     "Left, 2nd from bottom",
+     "Goad (aṅkuśa)",
+     "#b9bcc0",
+     "Steel grey hook"
+    ],
+    [
+     "Left, 3rd from bottom",
+     "Banner (dhvaja)",
+     "#d35400",
+     "Saffron"
+    ],
+    [
+     "Left, 4th from bottom",
+     "Shield (kheṭaka)",
+     "#8c6d46",
+     "Leather brown"
+    ],
+    [
+     "Left, 5th from bottom",
+     "Bow (kārmuka)",
+     "#7a4b2a",
+     "Dark wood"
+    ],
+    [
+     "Left, 6th from bottom",
+     "Thunderbolt (vajra)",
+     "#d4a017",
+     "Gold"
+    ]
+   ],
+   "steps": [
+    [
+     "Mark the frame",
+     "Draw a vertical centre line and a box for the whole figure. A standing figure is about 2½ units wide and 7 tall. Keep the body symmetrical about the line, except for the hands."
+    ],
+    [
+     "Block the base",
+     "Use the bottom of the box for a round lotus base on a low stepped plinth."
+    ],
+    [
+     "Rough in the body",
+     "Sketch a youthful, slender body standing straight: broad shoulders, narrow waist and long legs, weight evenly on both feet."
+    ],
+    [
+     "Face and crown",
+     "Draw six faces: three in front (centre and two turned sideways) and the other three implied behind, each with two eyes. Top it with a tall conical crown (karaṇḍa-mukuṭa) and long earrings."
+    ],
+    [
+     "Twelve arms",
+     "Fan the 12 arms evenly from the shoulders, the lowest near the knees and the highest above the shoulders. Counting from the bottom up on his right (your left): the fear-not gesture, a noose, a discus, a sword, a pestle and a spear. On his left: the boon-giving gesture, a goad, a banner, a shield, a bow and a thunderbolt."
+    ],
+    [
+     "Crown and ornaments",
+     "Draw a tall, tapering crown in stacked rings, then the necklaces, armlets, bracelets, waist belt, anklets and the sacred thread across the chest."
+    ],
+    [
+     "Ink and colour",
+     "Ink the final lines, erase the guides and colour him using the guide below."
+    ]
+   ],
+   "details": [
+    [
+     "Posture",
+     "Standing upright on a lotus base, weight slightly on one leg."
+    ],
+    [
+     "Arms and faces",
+     "12 arms, 6 faces, 12 eyes."
+    ],
+    [
+     "Colour",
+     "The book gives the body colour as rakta (red)."
+    ]
+   ],
+   "palette": [
+    [
+     "Body (skin)",
+     "#d8452b",
+     "Red, like the rising sun",
+     "book"
+    ],
+    [
+     "Garments",
+     "#f0c419",
+     "Silk, with a woven border",
+     "custom"
+    ],
+    [
+     "Crown & jewellery",
+     "#d4a017",
+     "Gold, with red or green gem dots",
+     "custom"
+    ],
+    [
+     "Noose",
+     "#c9a227",
+     "Golden rope loop",
+     "custom"
+    ],
+    [
+     "Discus",
+     "#d4a017",
+     "Gold",
+     "custom"
+    ],
+    [
+     "Sword",
+     "#aab7b8",
+     "Bright steel",
+     "custom"
+    ],
+    [
+     "Pestle",
+     "#8a5a2b",
+     "Wood",
+     "custom"
+    ],
+    [
+     "Spear",
+     "#9aa3a8",
+     "Steel leaf-shaped blade",
+     "custom"
+    ],
+    [
+     "Goad",
+     "#b9bcc0",
+     "Steel grey hook",
+     "custom"
+    ]
+   ],
+   "colourNote": "The book gives the body colour as rakta (red). Fill the large areas first, then the objects in the hands, and finish with the gold ornaments.",
+   "video": null,
+   "images": {
+    "drawing": "images/drawings/kumara-taraka-svami.png",
+    "proportion": "kasyapa-dasa-tala",
+    "drawingRatio": [
+     622,
+     1143
+    ],
+    "coloured": "images/coloured/kumara-taraka-svami.jpg"
+   }
   },
   {
    "id": "kumara-senani-svami",
    "no": 11,
    "section": "kumara",
-   "status": "soon",
+   "status": "complete",
    "name": {
     "iast": "Senānī Svāmī",
     "te": "సేనానీ స్వామీ"
    },
-   "bookPage": 27
+   "tagline": "Senānī, leader of the divine army",
+   "bookPage": 27,
+   "verse": {
+    "te": [
+     "అభయమసిరథాంగం చాంకుశం శక్తిశూలం",
+     "వరదకులిశపాశం పద్మదండౌ గదాం చ ।",
+     "దధతముభయపక్షద్వాదశాయామహస్తైర్",
+     "ద్విదశకమలనేత్రం దేవసేనాన్యమీడే ॥"
+    ],
+    "de": [
+     "अभयमसिरथांगं चांकुशं शक्तिशूलं",
+     "वरदकुलिशपाशं पद्मदंडौ गदां च ।",
+     "दधतमुभयपक्षद्वादशायामहस्तैर्",
+     "द्विदशकमलनेत्रं देवसेनान्यमीडे ॥"
+    ],
+    "la": [
+     "abhayam asi-rathāṅgaṃ cāṅkuśaṃ śakti-śūlaṃ",
+     "varada-kuliśa-pāśaṃ padma-daṇḍau gadāṃ ca |",
+     "dadhatam ubhaya-pakṣa-dvādaśāyāma-hastair",
+     "dvidaśa-kamala-netraṃ deva-senānyam īḍe ||"
+    ]
+   },
+   "speech": [
+    {
+     "te": "అభయమసిరథాంగం చాంకుశం శక్తిశూలం",
+     "hi": "अभयमसिरथांगं चांकुशं शक्तिशूलं",
+     "en": "abhayam asi rathaangam chaankusham shakti shoolam"
+    },
+    {
+     "te": "వరదకులిశపాశం పద్మదండౌ గదాం చ",
+     "hi": "वरदकुलिशपाशं पद्मदंडौ गदां च",
+     "en": "varada kulisha paasham padma dandau gadaam cha"
+    },
+    {
+     "te": "దధతముభయపక్షద్వాదశాయామహస్తైర్",
+     "hi": "दधतमुभयपक्षद्वादशायामहस्तैर्",
+     "en": "dadhatam ubhaya paksha dvaadashaayaama hastair"
+    },
+    {
+     "te": "ద్విదశకమలనేత్రం దేవసేనాన్యమీడే",
+     "hi": "द्विदशकमलनेत्रं देवसेनान्यमीडे",
+     "en": "dvidasha kamala netram deva senaanyam eede"
+    }
+   ],
+   "meaning": "I praise the leader of the divine army, with twelve lotus eyes, whose twelve long arms on both sides show fearlessness and boons and hold a sword, a discus, a goad, a spear, a trident, a thunderbolt, a noose, a lotus, a staff and a mace.",
+   "words": [
+    [
+     "अभय",
+     "a·bha·ya",
+     "fear not",
+     "అభయ",
+     "अभय",
+     "abhaya"
+    ],
+    [
+     "असि",
+     "a·si",
+     "sword",
+     "అసి",
+     "असि",
+     "asi"
+    ],
+    [
+     "रथांग",
+     "ra·thāṅ·ga",
+     "discus",
+     "రథాంగ",
+     "रथांग",
+     "rathaanga"
+    ],
+    [
+     "अंकुश",
+     "aṅ·ku·śa",
+     "goad",
+     "అంకుశ",
+     "अंकुश",
+     "ankusha"
+    ],
+    [
+     "शूल",
+     "śū·la",
+     "trident",
+     "శూల",
+     "शूल",
+     "shoola"
+    ],
+    [
+     "वरद",
+     "va·ra·da",
+     "granting boons",
+     "వరద",
+     "वरद",
+     "varada"
+    ],
+    [
+     "कुलिश",
+     "ku·li·śa",
+     "thunderbolt",
+     "కులిశ",
+     "कुलिश",
+     "kulisha"
+    ],
+    [
+     "पद्म",
+     "pad·ma",
+     "lotus",
+     "పద్మ",
+     "पद्म",
+     "padma"
+    ],
+    [
+     "दंड",
+     "daṇ·ḍa",
+     "staff",
+     "దండ",
+     "दंड",
+     "danda"
+    ],
+    [
+     "गदा",
+     "ga·dā",
+     "mace",
+     "గదా",
+     "गदा",
+     "gadaa"
+    ],
+    [
+     "आयाम",
+     "ā·yā·ma",
+     "long",
+     "ఆయామ",
+     "आयाम",
+     "aayaama"
+    ],
+    [
+     "नेत्र",
+     "net·ra",
+     "eye",
+     "నేత్ర",
+     "नेत्र",
+     "netra"
+    ],
+    [
+     "सेनानी",
+     "se·nā·nī",
+     "army leader",
+     "సేనానీ",
+     "सेनानी",
+     "senaanee"
+    ],
+    [
+     "ईडे",
+     "ī·ḍe",
+     "I praise",
+     "ఈడే",
+     "ईडे",
+     "eede"
+    ]
+   ],
+   "handsNote": "The book counts the hands from the bottom up, starting on the god's own right side. In the picture, his right side is on your left.",
+   "hands": [
+    [
+     "Right, 1st from bottom",
+     "Abhaya mudrā (fear not)",
+     "#d8452b",
+     "Open palm facing out"
+    ],
+    [
+     "Right, 2nd from bottom",
+     "Sword (khaḍga)",
+     "#aab7b8",
+     "Bright steel"
+    ],
+    [
+     "Right, 3rd from bottom",
+     "Discus (cakra)",
+     "#d4a017",
+     "Gold"
+    ],
+    [
+     "Right, 4th from bottom",
+     "Goad (aṅkuśa)",
+     "#b9bcc0",
+     "Steel grey hook"
+    ],
+    [
+     "Right, 5th from bottom",
+     "Spear (śakti / vel)",
+     "#9aa3a8",
+     "Steel leaf-shaped blade"
+    ],
+    [
+     "Right, 6th from bottom",
+     "Trident (śūla)",
+     "#9aa3a8",
+     "Steel"
+    ],
+    [
+     "Left, 1st from bottom",
+     "Varada mudrā (granting boons)",
+     "#d8452b",
+     "Palm down, fingers to the ground"
+    ],
+    [
+     "Left, 2nd from bottom",
+     "Staff (daṇḍa)",
+     "#8a5a2b",
+     "Wooden brown"
+    ],
+    [
+     "Left, 3rd from bottom",
+     "Lotus (padma)",
+     "#f4a3b5",
+     "Pink"
+    ],
+    [
+     "Left, 4th from bottom",
+     "Noose (pāśa)",
+     "#c9a227",
+     "Golden rope loop"
+    ],
+    [
+     "Left, 5th from bottom",
+     "Thunderbolt (vajra)",
+     "#d4a017",
+     "Gold"
+    ],
+    [
+     "Left, 6th from bottom",
+     "Mace (gadā)",
+     "#8c7853",
+     "Bronze"
+    ]
+   ],
+   "steps": [
+    [
+     "Mark the frame",
+     "Draw a vertical centre line and a box for the whole figure. A seated figure is about 4 units wide and 6 tall. Keep the body symmetrical about the line, except for the hands."
+    ],
+    [
+     "Block the base",
+     "Use the bottom third for a stepped square pedestal of three or four tiers."
+    ],
+    [
+     "Rough in the body",
+     "Sketch a youthful, slender body seated upright: broad shoulders, narrow waist, one leg folded on the seat and the other resting down."
+    ],
+    [
+     "Face and crown",
+     "Draw six faces: three in front (centre and two turned sideways) and the other three implied behind, each with two eyes. Top it with a tall conical crown (karaṇḍa-mukuṭa) and long earrings."
+    ],
+    [
+     "Twelve arms",
+     "Fan the 12 arms evenly from the shoulders, the lowest near the knees and the highest above the shoulders. Counting from the bottom up on his right (your left): the fear-not gesture, a sword, a discus, a goad, a spear and a trident. On his left: the boon-giving gesture, a staff, a lotus, a noose, a thunderbolt and a mace."
+    ],
+    [
+     "Crown and ornaments",
+     "Draw a tall, tapering crown in stacked rings, then the necklaces, armlets, bracelets, waist belt, anklets and the sacred thread across the chest."
+    ],
+    [
+     "Ink and colour",
+     "Ink the final lines, erase the guides and colour him using the guide below."
+    ]
+   ],
+   "details": [
+    [
+     "Posture",
+     "Seated on a stepped square pedestal (pīṭha), one leg folded and the other resting down."
+    ],
+    [
+     "Arms and faces",
+     "12 arms, 6 faces, 12 eyes."
+    ],
+    [
+     "Colour",
+     "The book does not name a body colour; rakta (red) is the traditional choice."
+    ]
+   ],
+   "palette": [
+    [
+     "Body (skin)",
+     "#d8452b",
+     "Red, like the rising sun",
+     "custom"
+    ],
+    [
+     "Garments",
+     "#f0c419",
+     "Silk, with a woven border",
+     "custom"
+    ],
+    [
+     "Crown & jewellery",
+     "#d4a017",
+     "Gold, with red or green gem dots",
+     "custom"
+    ],
+    [
+     "Sword",
+     "#aab7b8",
+     "Bright steel",
+     "custom"
+    ],
+    [
+     "Discus",
+     "#d4a017",
+     "Gold",
+     "custom"
+    ],
+    [
+     "Goad",
+     "#b9bcc0",
+     "Steel grey hook",
+     "custom"
+    ],
+    [
+     "Spear",
+     "#9aa3a8",
+     "Steel leaf-shaped blade",
+     "custom"
+    ],
+    [
+     "Trident",
+     "#9aa3a8",
+     "Steel",
+     "custom"
+    ],
+    [
+     "Staff",
+     "#8a5a2b",
+     "Wooden brown",
+     "custom"
+    ]
+   ],
+   "colourNote": "The book does not name a body colour for this form; rakta (red) is the traditional choice. Fill the large areas first, then the objects in the hands, and finish with the gold ornaments.",
+   "video": null,
+   "images": {
+    "drawing": "images/drawings/kumara-senani-svami.png",
+    "proportion": "kasyapa-dasa-tala",
+    "drawingRatio": [
+     760,
+     1018
+    ],
+    "coloured": "images/coloured/kumara-senani-svami.jpg"
+   }
   },
   {
    "id": "kumara-brahmasasta",
    "no": 12,
    "section": "kumara",
-   "status": "soon",
+   "status": "complete",
    "name": {
     "iast": "Brahmaśāstā",
     "te": "బ్రహ్మశాస్తా"
    },
-   "bookPage": 27
+   "tagline": "Brahmaśāstā, who instructs Brahmā",
+   "bookPage": 27,
+   "verse": {
+    "te": [
+     "వామే కరే చ యుగలే వరకుండికే చ",
+     "సవ్యే ఽక్షసూత్రమభయం దధతం విశాఖమ్ ।",
+     "వల్ల్యా యుతం వనజలోచనమేకవక్త్రం",
+     "వందామహే వనజసంభవశాసితారమ్ ॥"
+    ],
+    "de": [
+     "वामे करे च युगले वरकुंडिके च",
+     "सव्ये ऽक्षसूत्रमभयं दधतं विशाखम् ।",
+     "वल्ल्या युतं वनजलोचनमेकवक्त्रं",
+     "वंदामहे वनजसंभवशासितारम् ॥"
+    ],
+    "la": [
+     "vāme kare ca yugale vara-kuṇḍike ca",
+     "savye 'kṣa-sūtram abhayaṃ dadhataṃ viśākham |",
+     "vallyā yutaṃ vanaja-locanam eka-vaktraṃ",
+     "vandāmahe vanaja-sambhava-śāsitāram ||"
+    ]
+   },
+   "speech": [
+    {
+     "te": "వామే కరే చ యుగలే వరకుండికే చ",
+     "hi": "वामे करे च युगले वरकुंडिके च",
+     "en": "vaame kare cha yugale vara kundike cha"
+    },
+    {
+     "te": "సవ్యే ఽక్షసూత్రమభయం దధతం విశాఖమ్",
+     "hi": "सव्ये ऽक्षसूत्रमभयं दधतं विशाखम्",
+     "en": "savye ksha sootram abhayam dadhatam vishaakham"
+    },
+    {
+     "te": "వల్ల్యా యుతం వనజలోచనమేకవక్త్రం",
+     "hi": "वल्ल्या युतं वनजलोचनमेकवक्त्रं",
+     "en": "vallyaa yutam vanaja lochanam eka vaktram"
+    },
+    {
+     "te": "వందామహే వనజసంభవశాసితారమ్",
+     "hi": "वंदामहे वनजसंभवशासितारम्",
+     "en": "vandaamahe vanaja sambhava shaasitaaram"
+    }
+   ],
+   "meaning": "We salute Viśākha, the teacher of lotus-born Brahmā: one face, lotus eyes, with Vallī beside him, his two left hands granting boons and holding a water pot, his two right hands holding a rosary and showing fearlessness.",
+   "words": [
+    [
+     "वाम",
+     "vā·ma",
+     "left",
+     "వామ",
+     "वाम",
+     "vaama"
+    ],
+    [
+     "कर",
+     "ka·ra",
+     "hand",
+     "కర",
+     "कर",
+     "kara"
+    ],
+    [
+     "युगल",
+     "yu·ga·la",
+     "pair",
+     "యుగల",
+     "युगल",
+     "yugala"
+    ],
+    [
+     "वर",
+     "va·ra",
+     "boon",
+     "వర",
+     "वर",
+     "vara"
+    ],
+    [
+     "कुंडिका",
+     "kuṇ·ḍi·kā",
+     "water pot",
+     "కుండికా",
+     "कुंडिका",
+     "kundikaa"
+    ],
+    [
+     "सव्य",
+     "sav·ya",
+     "right",
+     "సవ్య",
+     "सव्य",
+     "savya"
+    ],
+    [
+     "अक्षसूत्र",
+     "ak·ṣa·sūt·ra",
+     "rosary",
+     "అక్షసూత్ర",
+     "अक्षसूत्र",
+     "akshasootra"
+    ],
+    [
+     "अभय",
+     "a·bha·ya",
+     "fear not",
+     "అభయ",
+     "अभय",
+     "abhaya"
+    ],
+    [
+     "विशाख",
+     "vi·śā·kha",
+     "Skanda",
+     "విశాఖ",
+     "विशाख",
+     "vishaakha"
+    ],
+    [
+     "वनज",
+     "va·na·ja",
+     "lotus",
+     "వనజ",
+     "वनज",
+     "vanaja"
+    ],
+    [
+     "लोचन",
+     "lo·ca·na",
+     "eye",
+     "లోచన",
+     "लोचन",
+     "lochana"
+    ],
+    [
+     "वनजसंभव",
+     "va·na·ja·sam·bha·va",
+     "lotus-born Brahmā",
+     "వనజసంభవ",
+     "वनजसंभव",
+     "vanajasambhava"
+    ],
+    [
+     "शासिता",
+     "śā·si·tā",
+     "teacher",
+     "శాసితా",
+     "शासिता",
+     "shaasitaa"
+    ]
+   ],
+   "handsNote": "The book counts the hands from the bottom up, starting on the god's own right side. In the picture, his right side is on your left.",
+   "hands": [
+    [
+     "Right, lower",
+     "Abhaya mudrā (fear not)",
+     "#d8452b",
+     "Open palm facing out"
+    ],
+    [
+     "Right, upper",
+     "Rosary (akṣamālā)",
+     "#7b3f2a",
+     "Brown beads"
+    ],
+    [
+     "Left, lower",
+     "Varada mudrā (granting boons)",
+     "#d8452b",
+     "Palm down, fingers to the ground"
+    ],
+    [
+     "Left, upper",
+     "Water pot (kamaṇḍalu)",
+     "#b87333",
+     "Copper"
+    ]
+   ],
+   "steps": [
+    [
+     "Mark the frame",
+     "Draw a vertical centre line and a box for the whole figure. A seated figure is about 4 units wide and 6 tall. Keep the body symmetrical about the line, except for the hands."
+    ],
+    [
+     "Block the base",
+     "Use the bottom third for a stepped square pedestal of three or four tiers."
+    ],
+    [
+     "Rough in the body",
+     "Sketch a youthful, slender body seated upright: broad shoulders, narrow waist, one leg folded on the seat and the other resting down."
+    ],
+    [
+     "Face and crown",
+     "Draw one oval face with two almond eyes and a gentle smile. Top it with a tall conical crown (karaṇḍa-mukuṭa) and long earrings."
+    ],
+    [
+     "Four arms",
+     "Fan the 4 arms evenly from the shoulders, the lowest near the knees and the highest above the shoulders. Counting from the bottom up on his right (your left): the fear-not gesture and a rosary. On his left: the boon-giving gesture and a water pot."
+    ],
+    [
+     "The goddess",
+     "Add Vallī, seated beside him. Draw her about two-thirds of his height, turned slightly towards him."
+    ],
+    [
+     "Crown and ornaments",
+     "Draw a tall, tapering crown in stacked rings, then the necklaces, armlets, bracelets, waist belt, anklets and the sacred thread across the chest."
+    ],
+    [
+     "Ink and colour",
+     "Ink the final lines, erase the guides and colour him using the guide below."
+    ]
+   ],
+   "details": [
+    [
+     "Posture",
+     "Seated on a stepped square pedestal (pīṭha), one leg folded and the other resting down."
+    ],
+    [
+     "Arms and faces",
+     "4 arms, 1 face."
+    ],
+    [
+     "Companion",
+     "Vallī, seated beside him."
+    ],
+    [
+     "Colour",
+     "The book does not name a body colour; rakta (red) is the traditional choice."
+    ]
+   ],
+   "palette": [
+    [
+     "Body (skin)",
+     "#d8452b",
+     "Red, like the rising sun",
+     "custom"
+    ],
+    [
+     "Garments",
+     "#f0c419",
+     "Silk, with a woven border",
+     "custom"
+    ],
+    [
+     "Crown & jewellery",
+     "#d4a017",
+     "Gold, with red or green gem dots",
+     "custom"
+    ],
+    [
+     "Rosary",
+     "#7b3f2a",
+     "Brown beads",
+     "custom"
+    ],
+    [
+     "Water pot",
+     "#b87333",
+     "Copper",
+     "custom"
+    ]
+   ],
+   "colourNote": "The book does not name a body colour for this form; rakta (red) is the traditional choice. Fill the large areas first, then the objects in the hands, and finish with the gold ornaments.",
+   "video": null,
+   "images": {
+    "drawing": "images/drawings/kumara-brahmasasta.png",
+    "proportion": "kasyapa-dasa-tala",
+    "drawingRatio": [
+     760,
+     734
+    ],
+    "coloured": "images/coloured/kumara-brahmasasta.jpg"
+   }
   },
   {
    "id": "kumara-vallikalyanasundara-svami",
    "no": 13,
    "section": "kumara",
-   "status": "soon",
+   "status": "complete",
    "name": {
     "iast": "Vallīkalyāṇasundara Svāmī",
     "te": "వల్లీకల్యాణసుందర స్వామీ"
    },
-   "bookPage": 28
+   "tagline": "The wedding of Vallī",
+   "bookPage": 28,
+   "verse": {
+    "te": [
+     "హస్తద్వంద్వే ఽక్షమాలామభయమపి ధృతం కుండికాం శ్రోణిబంధం",
+     "సవ్యే వామే నిషణ్ణసువయుతవిధినా జుహ్వతా సంప్రయుక్తమ్ ।",
+     "సర్వాలంకారయుక్తం జలకలశధృతా విష్ణునా చారుణాభం",
+     "వల్లీకల్యాణమూర్తిం సకలసురగణైః స్తూయమానం ప్రపద్యే ॥"
+    ],
+    "de": [
+     "हस्तद्वंद्वे ऽक्षमालामभयमपि धृतं कुंडिकां श्रोणिबंधं",
+     "सव्ये वामे निषण्णसुवयुतविधिना जुह्वता संप्रयुक्तम् ।",
+     "सर्वालंकारयुक्तं जलकलशधृता विष्णुना चारुणाभं",
+     "वल्लीकल्याणमूर्तिं सकलसुरगणैः स्तूयमानं प्रपद्ये ॥"
+    ],
+    "la": [
+     "hasta-dvandve 'kṣamālām abhayam api dhṛtaṃ kuṇḍikāṃ śroṇi-bandhaṃ",
+     "savye vāme niṣaṇṇa-suvayuta-vidhinā juhvatā samprayuktam |",
+     "sarvālaṅkāra-yuktaṃ jala-kalaśa-dhṛtā viṣṇunā cāruṇābhaṃ",
+     "vallī-kalyāṇa-mūrtiṃ sakala-sura-gaṇaiḥ stūyamānaṃ prapadye ||"
+    ]
+   },
+   "speech": [
+    {
+     "te": "హస్తద్వంద్వే ఽక్షమాలామభయమపి ధృతం కుండికాం శ్రోణిబంధం",
+     "hi": "हस्तद्वंद्वे ऽक्षमालामभयमपि धृतं कुंडिकां श्रोणिबंधं",
+     "en": "hasta dvandve kshamaalaam abhayam api dhritam kundikaam shroni bandham"
+    },
+    {
+     "te": "సవ్యే వామే నిషణ్ణసువయుతవిధినా జుహ్వతా సంప్రయుక్తమ్",
+     "hi": "सव्ये वामे निषण्णसुवयुतविधिना जुह्वता संप्रयुक्तम्",
+     "en": "savye vaame nishanna suvayuta vidhinaa juhvataa samprayuktam"
+    },
+    {
+     "te": "సర్వాలంకారయుక్తం జలకలశధృతా విష్ణునా చారుణాభం",
+     "hi": "सर्वालंकारयुक्तं जलकलशधृता विष्णुना चारुणाभं",
+     "en": "sarvaalankaara yuktam jala kalasha dhritaa vishnunaa chaarunaabham"
+    },
+    {
+     "te": "వల్లీకల్యాణమూర్తిం సకలసురగణైః స్తూయమానం ప్రపద్యే",
+     "hi": "वल्लीकल्याणमूर्तिं सकलसुरगणैः स्तूयमानं प्रपद्ये",
+     "en": "vallee kalyaana moortim sakala sura ganaih stooyamaanam prapadye"
+    }
+   ],
+   "meaning": "I take refuge in the bridegroom of Vallī: red as the sun and wearing every ornament, holding a rosary and showing fearlessness with his right hands, a water pot and a hand on his hip with his left, attended by Brahmā offering into the fire and by Viṣṇu holding the water pot, praised by all the gods.",
+   "words": [
+    [
+     "हस्तद्वंद्व",
+     "has·tad·van·dva",
+     "pair of hands",
+     "హస్తద్వంద్వ",
+     "हस्तद्वंद्व",
+     "hastadvandva"
+    ],
+    [
+     "अक्षमाला",
+     "ak·ṣa·mā·lā",
+     "rosary",
+     "అక్షమాలా",
+     "अक्षमाला",
+     "akshamaalaa"
+    ],
+    [
+     "अभय",
+     "a·bha·ya",
+     "fear not",
+     "అభయ",
+     "अभय",
+     "abhaya"
+    ],
+    [
+     "कुंडिका",
+     "kuṇ·ḍi·kā",
+     "water pot",
+     "కుండికా",
+     "कुंडिका",
+     "kundikaa"
+    ],
+    [
+     "श्रोणि",
+     "śro·ṇi",
+     "hip",
+     "శ్రోణి",
+     "श्रोणि",
+     "shroni"
+    ],
+    [
+     "सव्य",
+     "sav·ya",
+     "right",
+     "సవ్య",
+     "सव्य",
+     "savya"
+    ],
+    [
+     "विधि",
+     "vi·dhi",
+     "Brahmā",
+     "విధి",
+     "विधि",
+     "vidhi"
+    ],
+    [
+     "जुह्वता",
+     "juh·va·tā",
+     "offering",
+     "జుహ్వతా",
+     "जुह्वता",
+     "juhvataa"
+    ],
+    [
+     "अलंकार",
+     "a·laṅ·kā·ra",
+     "ornament",
+     "అలంకార",
+     "अलंकार",
+     "alankaara"
+    ],
+    [
+     "जलकलश",
+     "ja·la·ka·la·śa",
+     "water pot",
+     "జలకలశ",
+     "जलकलश",
+     "jalakalasha"
+    ],
+    [
+     "कल्याण",
+     "kal·yā·ṇa",
+     "wedding",
+     "కల్యాణ",
+     "कल्याण",
+     "kalyaana"
+    ],
+    [
+     "सुर",
+     "su·ra",
+     "gods",
+     "సుర",
+     "सुर",
+     "sura"
+    ],
+    [
+     "प्रपद्ये",
+     "pra·pad·ye",
+     "I take refuge",
+     "ప్రపద్యే",
+     "प्रपद्ये",
+     "prapadye"
+    ]
+   ],
+   "handsNote": "The book counts the hands from the bottom up, starting on the god's own right side. In the picture, his right side is on your left.",
+   "hands": [
+    [
+     "Right, lower",
+     "Abhaya mudrā (fear not)",
+     "#d8452b",
+     "Open palm facing out"
+    ],
+    [
+     "Right, upper",
+     "Rosary (akṣamālā)",
+     "#7b3f2a",
+     "Brown beads"
+    ],
+    [
+     "Left, lower",
+     "Rests on the hip (kaṭi-hasta)",
+     "#d8452b",
+     "Hand on the waist"
+    ],
+    [
+     "Left, upper",
+     "Water pot (kamaṇḍalu)",
+     "#b87333",
+     "Copper"
+    ]
+   ],
+   "steps": [
+    [
+     "Mark the frame",
+     "Draw a vertical centre line and a box for the whole figure. A seated figure is about 4 units wide and 6 tall. Keep the body symmetrical about the line, except for the hands."
+    ],
+    [
+     "Block the base",
+     "Use the bottom third for one long, low plinth for the whole group."
+    ],
+    [
+     "Rough in the body",
+     "Lay out the three standing figures first: the god at the centre, the bride beside him and the attendant gods on either side, all on one base line."
+    ],
+    [
+     "Face and crown",
+     "Draw one oval face with two almond eyes and a gentle smile. Top it with a tall conical crown (karaṇḍa-mukuṭa) and long earrings."
+    ],
+    [
+     "Four arms",
+     "Fan the 4 arms evenly from the shoulders, the lowest near the knees and the highest above the shoulders. Counting from the bottom up on his right (your left): the fear-not gesture and a rosary. On his left: a rests on the hip and a water pot."
+    ],
+    [
+     "The goddess",
+     "Add Vallī, whose hand Viṣṇu gives him while Brahmā offers into the fire. Draw her about two-thirds of his height, turned slightly towards him."
+    ],
+    [
+     "Crown and ornaments",
+     "Draw a tall, tapering crown in stacked rings, then the necklaces, armlets, bracelets, waist belt, anklets and the sacred thread across the chest."
+    ],
+    [
+     "Ink and colour",
+     "Ink the final lines, erase the guides and colour him using the guide below."
+    ]
+   ],
+   "details": [
+    [
+     "Posture",
+     "Standing at the centre of a group: the wedding of Vallī, with Brahmā and Viṣṇu attending."
+    ],
+    [
+     "Arms and faces",
+     "4 arms, 1 face."
+    ],
+    [
+     "Companion",
+     "Vallī, whose hand Viṣṇu gives him while Brahmā offers into the fire."
+    ],
+    [
+     "Colour",
+     "The book gives the body colour as rakta (red)."
+    ]
+   ],
+   "palette": [
+    [
+     "Body (skin)",
+     "#d8452b",
+     "Red, like the rising sun",
+     "book"
+    ],
+    [
+     "Garments",
+     "#f0c419",
+     "Silk, with a woven border",
+     "custom"
+    ],
+    [
+     "Crown & jewellery",
+     "#d4a017",
+     "Gold, with red or green gem dots",
+     "custom"
+    ],
+    [
+     "Rosary",
+     "#7b3f2a",
+     "Brown beads",
+     "custom"
+    ],
+    [
+     "Water pot",
+     "#b87333",
+     "Copper",
+     "custom"
+    ]
+   ],
+   "colourNote": "The book gives the body colour as rakta (red). Fill the large areas first, then the objects in the hands, and finish with the gold ornaments.",
+   "video": null,
+   "images": {
+    "drawing": "images/drawings/kumara-vallikalyanasundara-svami.png",
+    "proportion": "kasyapa-dasa-tala",
+    "drawingRatio": [
+     760,
+     846
+    ],
+    "coloured": "images/coloured/kumara-vallikalyanasundara-svami.jpg"
+   }
   },
   {
    "id": "kumara-bala-svami",
    "no": 14,
    "section": "kumara",
-   "status": "soon",
+   "status": "complete",
    "name": {
     "iast": "Bāla Svāmī",
     "te": "బాల స్వామీ"
    },
-   "bookPage": 29
+   "tagline": "The child Svāmī with a lotus",
+   "bookPage": 29,
+   "verse": {
+    "te": [
+     "పద్మం సవ్యకటిసంయుతవామం",
+     "పద్మకాంతినిభమేకముఖం చ ।",
+     "బాలవృద్ధికరమీశ్వరసూనుం",
+     "బాలమున్నతభుజం ప్రణతో ఽస్మి ॥"
+    ],
+    "de": [
+     "पद्मं सव्यकटिसंयुतवामं",
+     "पद्मकांतिनिभमेकमुखं च ।",
+     "बालवृद्धिकरमीश्वरसूनुं",
+     "बालमुन्नतभुजं प्रणतो ऽस्मि ॥"
+    ],
+    "la": [
+     "padmaṃ savya-kaṭi-saṃyuta-vāmaṃ",
+     "padma-kānti-nibham eka-mukhaṃ ca |",
+     "bāla-vṛddhi-karam īśvara-sūnuṃ",
+     "bālam unnata-bhujaṃ praṇato 'smi ||"
+    ]
+   },
+   "speech": [
+    {
+     "te": "పద్మం సవ్యకటిసంయుతవామం",
+     "hi": "पद्मं सव्यकटिसंयुतवामं",
+     "en": "padmam savya kati samyuta vaamam"
+    },
+    {
+     "te": "పద్మకాంతినిభమేకముఖం చ",
+     "hi": "पद्मकांतिनिभमेकमुखं च",
+     "en": "padma kaanti nibham eka mukham cha"
+    },
+    {
+     "te": "బాలవృద్ధికరమీశ్వరసూనుం",
+     "hi": "बालवृद्धिकरमीश्वरसूनुं",
+     "en": "baala vriddhi karam eeshvara soonum"
+    },
+    {
+     "te": "బాలమున్నతభుజం ప్రణతో ఽస్మి",
+     "hi": "बालमुन्नतभुजं प्रणतो ऽस्मि",
+     "en": "baalam unnata bhujam pranato smi"
+    }
+   ],
+   "meaning": "I bow to the child, son of Īśvara, who makes children grow: red as a red lotus, one-faced, a lotus in his right hand and his left hand on his hip.",
+   "words": [
+    [
+     "पद्म",
+     "pad·ma",
+     "lotus",
+     "పద్మ",
+     "पद्म",
+     "padma"
+    ],
+    [
+     "सव्य",
+     "sav·ya",
+     "right",
+     "సవ్య",
+     "सव्य",
+     "savya"
+    ],
+    [
+     "कटि",
+     "ka·ṭi",
+     "hip",
+     "కటి",
+     "कटि",
+     "kati"
+    ],
+    [
+     "वाम",
+     "vā·ma",
+     "left",
+     "వామ",
+     "वाम",
+     "vaama"
+    ],
+    [
+     "कांति",
+     "kān·ti",
+     "glow",
+     "కాంతి",
+     "कांति",
+     "kaanti"
+    ],
+    [
+     "एकमुख",
+     "e·ka·mu·kha",
+     "one face",
+     "ఏకముఖ",
+     "एकमुख",
+     "ekamukha"
+    ],
+    [
+     "बाल",
+     "bā·la",
+     "child",
+     "బాల",
+     "बाल",
+     "baala"
+    ],
+    [
+     "वृद्धि",
+     "vṛd·dhi",
+     "growth",
+     "వృద్ధి",
+     "वृद्धि",
+     "vriddhi"
+    ],
+    [
+     "ईश्वरसूनु",
+     "īś·va·ra·sū·nu",
+     "son of Śiva",
+     "ఈశ్వరసూను",
+     "ईश्वरसूनु",
+     "eeshvarasoonu"
+    ],
+    [
+     "उन्नत",
+     "un·na·ta",
+     "raised",
+     "ఉన్నత",
+     "उन्नत",
+     "unnata"
+    ],
+    [
+     "भुज",
+     "bhu·ja",
+     "arm",
+     "భుజ",
+     "भुज",
+     "bhuja"
+    ],
+    [
+     "ऽप्रणतोस्मि",
+     "pra·ṇa·to'·smi",
+     "I bow",
+     "ఽప్రణతోస్మి",
+     "ऽप्रणतोस्मि",
+     "pranatosmi"
+    ]
+   ],
+   "handsNote": "The book counts the hands from the bottom up, starting on the god's own right side. In the picture, his right side is on your left.",
+   "hands": [
+    [
+     "Right, 1st from bottom",
+     "Lotus (padma)",
+     "#f4a3b5",
+     "Pink"
+    ],
+    [
+     "Left, 1st from bottom",
+     "Rests on the hip (kaṭi-hasta)",
+     "#e0604a",
+     "Hand on the waist"
+    ]
+   ],
+   "steps": [
+    [
+     "Mark the frame",
+     "Draw a vertical centre line and a box for the whole figure. A standing figure is about 2½ units wide and 7 tall. Keep the body symmetrical about the line, except for the hands."
+    ],
+    [
+     "Block the base",
+     "Use the bottom of the box for a round lotus base on a low stepped plinth."
+    ],
+    [
+     "Rough in the body",
+     "Sketch a youthful, slender body standing straight: broad shoulders, narrow waist and long legs, weight evenly on both feet."
+    ],
+    [
+     "Face and crown",
+     "Draw one oval face with two almond eyes and a gentle smile. Top it with a tall conical crown (karaṇḍa-mukuṭa) and long earrings."
+    ],
+    [
+     "Two arms",
+     "Draw two arms: in the right, a lotus; in the left, a rests on the hip."
+    ],
+    [
+     "Crown and ornaments",
+     "Draw a tall, tapering crown in stacked rings, then the necklaces, armlets, bracelets, waist belt, anklets and the sacred thread across the chest."
+    ],
+    [
+     "Ink and colour",
+     "Ink the final lines, erase the guides and colour him using the guide below."
+    ]
+   ],
+   "details": [
+    [
+     "Posture",
+     "Standing upright on a lotus base, weight slightly on one leg."
+    ],
+    [
+     "Arms and faces",
+     "2 arms, 1 face."
+    ],
+    [
+     "Colour",
+     "The book gives the body colour as padma (red-lotus pink)."
+    ]
+   ],
+   "palette": [
+    [
+     "Body (skin)",
+     "#e0604a",
+     "Red like a red lotus",
+     "book"
+    ],
+    [
+     "Garments",
+     "#f0c419",
+     "Silk, with a woven border",
+     "custom"
+    ],
+    [
+     "Crown & jewellery",
+     "#d4a017",
+     "Gold, with red or green gem dots",
+     "custom"
+    ],
+    [
+     "Lotus",
+     "#f4a3b5",
+     "Pink",
+     "custom"
+    ]
+   ],
+   "colourNote": "The book gives the body colour as padma (red-lotus pink). Fill the large areas first, then the objects in the hands, and finish with the gold ornaments.",
+   "video": null,
+   "images": {
+    "drawing": "images/drawings/kumara-bala-svami.png",
+    "proportion": "kasyapa-dasa-tala",
+    "drawingRatio": [
+     432,
+     1141
+    ],
+    "coloured": "images/coloured/kumara-bala-svami.jpg"
+   }
   },
   {
    "id": "kumara-bala-svami-another-form",
    "no": 15,
    "section": "kumara",
-   "status": "soon",
+   "status": "complete",
    "name": {
     "iast": "Bāla Svāmī, another form",
     "te": "బాల స్వామీ"
    },
-   "bookPage": 29
+   "tagline": "The child Svāmī, holding two lotuses",
+   "bookPage": 29,
+   "verse": {
+    "te": [
+     "ఏకవక్త్రం ద్వినయనం పద్మద్వయకరద్వయమ్ ।",
+     "విప్రప్రియకరం వందే బాలరూపం రవిప్రభమ్ ॥"
+    ],
+    "de": [
+     "एकवक्त्रं द्विनयनं पद्मद्वयकरद्वयम् ।",
+     "विप्रप्रियकरं वंदे बालरूपं रविप्रभम् ॥"
+    ],
+    "la": [
+     "eka-vaktraṃ dvinayanaṃ padma-dvaya-kara-dvayam |",
+     "vipra-priya-karaṃ vande bāla-rūpaṃ ravi-prabham ||"
+    ]
+   },
+   "speech": [
+    {
+     "te": "ఏకవక్త్రం ద్వినయనం పద్మద్వయకరద్వయమ్",
+     "hi": "एकवक्त्रं द्विनयनं पद्मद्वयकरद्वयम्",
+     "en": "eka vaktram dvinayanam padma dvaya kara dvayam"
+    },
+    {
+     "te": "విప్రప్రియకరం వందే బాలరూపం రవిప్రభమ్",
+     "hi": "विप्रप्रियकरं वंदे बालरूपं रविप्रभम्",
+     "en": "vipra priya karam vande baala roopam ravi prabham"
+    }
+   ],
+   "meaning": "I salute the child form, bright as the sun, dear to the learned: one face, two eyes, and a lotus in each of his two hands.",
+   "words": [
+    [
+     "एकवक्त्र",
+     "e·ka·vak·tra",
+     "one face",
+     "ఏకవక్త్ర",
+     "एकवक्त्र",
+     "ekavaktra"
+    ],
+    [
+     "द्विनयन",
+     "dvi·na·ya·na",
+     "two eyes",
+     "ద్వినయన",
+     "द्विनयन",
+     "dvinayana"
+    ],
+    [
+     "पद्म",
+     "pad·ma",
+     "lotus",
+     "పద్మ",
+     "पद्म",
+     "padma"
+    ],
+    [
+     "द्वय",
+     "dva·ya",
+     "two",
+     "ద్వయ",
+     "द्वय",
+     "dvaya"
+    ],
+    [
+     "कर",
+     "ka·ra",
+     "hand",
+     "కర",
+     "कर",
+     "kara"
+    ],
+    [
+     "विप्र",
+     "vip·ra",
+     "the learned",
+     "విప్ర",
+     "विप्र",
+     "vipra"
+    ],
+    [
+     "प्रियकर",
+     "pri·ya·ka·ra",
+     "dear to",
+     "ప్రియకర",
+     "प्रियकर",
+     "priyakara"
+    ],
+    [
+     "वंदे",
+     "van·de",
+     "I salute",
+     "వందే",
+     "वंदे",
+     "vande"
+    ],
+    [
+     "बालरूप",
+     "bā·la·rū·pa",
+     "child form",
+     "బాలరూప",
+     "बालरूप",
+     "baalaroopa"
+    ],
+    [
+     "रवि",
+     "ra·vi",
+     "sun",
+     "రవి",
+     "रवि",
+     "ravi"
+    ],
+    [
+     "प्रभ",
+     "pra·bha",
+     "radiance",
+     "ప్రభ",
+     "प्रभ",
+     "prabha"
+    ]
+   ],
+   "handsNote": "The book counts the hands from the bottom up, starting on the god's own right side. In the picture, his right side is on your left.",
+   "hands": [
+    [
+     "Right, 1st from bottom",
+     "Lotus (padma)",
+     "#f4a3b5",
+     "Pink"
+    ],
+    [
+     "Left, 1st from bottom",
+     "Lotus (padma)",
+     "#f4a3b5",
+     "Pink"
+    ]
+   ],
+   "steps": [
+    [
+     "Mark the frame",
+     "Draw a vertical centre line and a box for the whole figure. A standing figure is about 2½ units wide and 7 tall. Keep the body symmetrical about the line, except for the hands."
+    ],
+    [
+     "Block the base",
+     "Use the bottom of the box for a round lotus base on a low stepped plinth."
+    ],
+    [
+     "Rough in the body",
+     "Sketch a youthful, slender body standing straight: broad shoulders, narrow waist and long legs, weight evenly on both feet."
+    ],
+    [
+     "Face and crown",
+     "Draw one oval face with two almond eyes and a gentle smile. Top it with a tall conical crown (karaṇḍa-mukuṭa) and long earrings."
+    ],
+    [
+     "Two arms",
+     "Draw two arms: in the right, a lotus; in the left, a lotus."
+    ],
+    [
+     "Crown and ornaments",
+     "Draw a tall, tapering crown in stacked rings, then the necklaces, armlets, bracelets, waist belt, anklets and the sacred thread across the chest."
+    ],
+    [
+     "Ink and colour",
+     "Ink the final lines, erase the guides and colour him using the guide below."
+    ]
+   ],
+   "details": [
+    [
+     "Posture",
+     "Standing upright on a lotus base, weight slightly on one leg."
+    ],
+    [
+     "Arms and faces",
+     "2 arms, 1 face."
+    ],
+    [
+     "Colour",
+     "The book gives the body colour as rakta (red)."
+    ]
+   ],
+   "palette": [
+    [
+     "Body (skin)",
+     "#d8452b",
+     "Red, like the rising sun",
+     "book"
+    ],
+    [
+     "Garments",
+     "#f0c419",
+     "Silk, with a woven border",
+     "custom"
+    ],
+    [
+     "Crown & jewellery",
+     "#d4a017",
+     "Gold, with red or green gem dots",
+     "custom"
+    ],
+    [
+     "Lotus",
+     "#f4a3b5",
+     "Pink",
+     "custom"
+    ]
+   ],
+   "colourNote": "The book gives the body colour as rakta (red). Fill the large areas first, then the objects in the hands, and finish with the gold ornaments.",
+   "video": null,
+   "images": {
+    "drawing": "images/drawings/kumara-bala-svami-another-form.png",
+    "proportion": "kasyapa-dasa-tala",
+    "drawingRatio": [
+     366,
+     1151
+    ],
+    "coloured": "images/coloured/kumara-bala-svami-another-form.jpg"
+   }
   },
   {
    "id": "kumara-krauncabhetta-svami",
    "no": 16,
    "section": "kumara",
-   "status": "soon",
+   "status": "complete",
    "name": {
     "iast": "Krauñcabhetta Svāmī",
     "te": "క్రౌంచభేత్త స్వామీ"
    },
-   "bookPage": 29
+   "tagline": "The piercer of Mount Krauñca",
+   "bookPage": 29,
+   "verse": {
+    "te": [
+     "అభయశక్తికృపాణౌ శక్తిబాణౌ చ సవ్యే",
+     "వరదకులిశచాపం ఖేటకం చాన్యహస్తే ।",
+     "దధతమమరసేనానాయకం చాష్టబాహుం",
+     "కమలవదనషట్కం క్రౌంచభేత్తారమీడే ॥"
+    ],
+    "de": [
+     "अभयशक्तिकृपाणौ शक्तिबाणौ च सव्ये",
+     "वरदकुलिशचापं खेटकं चान्यहस्ते ।",
+     "दधतममरसेनानायकं चाष्टबाहुं",
+     "कमलवदनषट्कं क्रौंचभेत्तारमीडे ॥"
+    ],
+    "la": [
+     "abhaya-śakti-kṛpāṇau śakti-bāṇau ca savye",
+     "varada-kuliśa-cāpaṃ kheṭakaṃ cānya-haste |",
+     "dadhatam amara-senā-nāyakaṃ cāṣṭa-bāhuṃ",
+     "kamala-vadana-ṣaṭkaṃ krauñca-bhettāram īḍe ||"
+    ]
+   },
+   "speech": [
+    {
+     "te": "అభయశక్తికృపాణౌ శక్తిబాణౌ చ సవ్యే",
+     "hi": "अभयशक्तिकृपाणौ शक्तिबाणौ च सव्ये",
+     "en": "abhaya shakti kripaanau shakti baanau cha savye"
+    },
+    {
+     "te": "వరదకులిశచాపం ఖేటకం చాన్యహస్తే",
+     "hi": "वरदकुलिशचापं खेटकं चान्यहस्ते",
+     "en": "varada kulisha chaapam khetakam chaanya haste"
+    },
+    {
+     "te": "దధతమమరసేనానాయకం చాష్టబాహుం",
+     "hi": "दधतममरसेनानायकं चाष्टबाहुं",
+     "en": "dadhatam amara senaa naayakam chaashta baahum"
+    },
+    {
+     "te": "కమలవదనషట్కం క్రౌంచభేత్తారమీడే",
+     "hi": "कमलवदनषट्कं क्रौंचभेत्तारमीडे",
+     "en": "kamala vadana shatkam krauncha bhettaaram eede"
+    }
+   ],
+   "meaning": "I praise the piercer of Mount Krauñca, leader of the divine army, eight-armed with six lotus faces: in his right hands he shows fearlessness and holds a sharp sword, a spear and an arrow; in his left he grants boons and holds a thunderbolt, a bow and a shield.",
+   "words": [
+    [
+     "अभय",
+     "a·bha·ya",
+     "fear not",
+     "అభయ",
+     "अभय",
+     "abhaya"
+    ],
+    [
+     "कृपाण",
+     "kṛ·pā·ṇa",
+     "sword",
+     "కృపాణ",
+     "कृपाण",
+     "kripaana"
+    ],
+    [
+     "शक्ति",
+     "śak·ti",
+     "spear",
+     "శక్తి",
+     "शक्ति",
+     "shakti"
+    ],
+    [
+     "बाण",
+     "bā·ṇa",
+     "arrow",
+     "బాణ",
+     "बाण",
+     "baana"
+    ],
+    [
+     "सव्य",
+     "sav·ya",
+     "right",
+     "సవ్య",
+     "सव्य",
+     "savya"
+    ],
+    [
+     "वरद",
+     "va·ra·da",
+     "granting boons",
+     "వరద",
+     "वरद",
+     "varada"
+    ],
+    [
+     "कुलिश",
+     "ku·li·śa",
+     "thunderbolt",
+     "కులిశ",
+     "कुलिश",
+     "kulisha"
+    ],
+    [
+     "चाप",
+     "cā·pa",
+     "bow",
+     "చాప",
+     "चाप",
+     "chaapa"
+    ],
+    [
+     "खेटक",
+     "khe·ṭa·ka",
+     "shield",
+     "ఖేటక",
+     "खेटक",
+     "khetaka"
+    ],
+    [
+     "अमर",
+     "a·ma·ra",
+     "the gods",
+     "అమర",
+     "अमर",
+     "amara"
+    ],
+    [
+     "सेनानायक",
+     "se·nā·nā·ya·ka",
+     "army leader",
+     "సేనానాయక",
+     "सेनानायक",
+     "senaanaayaka"
+    ],
+    [
+     "अष्टबाहु",
+     "aṣ·ṭa·bā·hu",
+     "eight-armed",
+     "అష్టబాహు",
+     "अष्टबाहु",
+     "ashtabaahu"
+    ],
+    [
+     "क्रौंचभेत्ता",
+     "krauñ·ca·bhet·tā",
+     "piercer of Krauñca",
+     "క్రౌంచభేత్తా",
+     "क्रौंचभेत्ता",
+     "kraunchabhettaa"
+    ]
+   ],
+   "handsNote": "The book counts the hands from the bottom up, starting on the god's own right side. In the picture, his right side is on your left.",
+   "hands": [
+    [
+     "Right, 1st from bottom",
+     "Abhaya mudrā (fear not)",
+     "#d8452b",
+     "Open palm facing out"
+    ],
+    [
+     "Right, 2nd from bottom",
+     "Arrow (bāṇa)",
+     "#9c6b3c",
+     "Wood and steel"
+    ],
+    [
+     "Right, 3rd from bottom",
+     "Sword (khaḍga)",
+     "#aab7b8",
+     "Bright steel"
+    ],
+    [
+     "Right, 4th from bottom",
+     "Spear (śakti / vel)",
+     "#9aa3a8",
+     "Steel leaf-shaped blade"
+    ],
+    [
+     "Left, 1st from bottom",
+     "Varada mudrā (granting boons)",
+     "#d8452b",
+     "Palm down, fingers to the ground"
+    ],
+    [
+     "Left, 2nd from bottom",
+     "Bow (kārmuka)",
+     "#7a4b2a",
+     "Dark wood"
+    ],
+    [
+     "Left, 3rd from bottom",
+     "Shield (kheṭaka)",
+     "#8c6d46",
+     "Leather brown"
+    ],
+    [
+     "Left, 4th from bottom",
+     "Thunderbolt (vajra)",
+     "#d4a017",
+     "Gold"
+    ]
+   ],
+   "steps": [
+    [
+     "Mark the frame",
+     "Draw a vertical centre line and a box for the whole figure. A standing figure is about 2½ units wide and 7 tall. Keep the body symmetrical about the line, except for the hands."
+    ],
+    [
+     "Block the base",
+     "Use the bottom of the box for a round lotus base on a low stepped plinth."
+    ],
+    [
+     "Rough in the body",
+     "Sketch a youthful, slender body standing straight: broad shoulders, narrow waist and long legs, weight evenly on both feet."
+    ],
+    [
+     "Face and crown",
+     "Draw six faces: three in front (centre and two turned sideways) and the other three implied behind, each with two eyes. Top it with a tall conical crown (karaṇḍa-mukuṭa) and long earrings."
+    ],
+    [
+     "Eight arms",
+     "Fan the 8 arms evenly from the shoulders, the lowest near the knees and the highest above the shoulders. Counting from the bottom up on his right (your left): the fear-not gesture, an arrow, a sword and a spear. On his left: the boon-giving gesture, a bow, a shield and a thunderbolt."
+    ],
+    [
+     "Crown and ornaments",
+     "Draw a tall, tapering crown in stacked rings, then the necklaces, armlets, bracelets, waist belt, anklets and the sacred thread across the chest."
+    ],
+    [
+     "Ink and colour",
+     "Ink the final lines, erase the guides and colour him using the guide below."
+    ]
+   ],
+   "details": [
+    [
+     "Posture",
+     "Standing upright on a lotus base, weight slightly on one leg."
+    ],
+    [
+     "Arms and faces",
+     "8 arms, 6 faces, 12 eyes."
+    ],
+    [
+     "Colour",
+     "The book does not name a body colour; rakta (red) is the traditional choice."
+    ]
+   ],
+   "palette": [
+    [
+     "Body (skin)",
+     "#d8452b",
+     "Red, like the rising sun",
+     "custom"
+    ],
+    [
+     "Garments",
+     "#f0c419",
+     "Silk, with a woven border",
+     "custom"
+    ],
+    [
+     "Crown & jewellery",
+     "#d4a017",
+     "Gold, with red or green gem dots",
+     "custom"
+    ],
+    [
+     "Arrow",
+     "#9c6b3c",
+     "Wood and steel",
+     "custom"
+    ],
+    [
+     "Sword",
+     "#aab7b8",
+     "Bright steel",
+     "custom"
+    ],
+    [
+     "Spear",
+     "#9aa3a8",
+     "Steel leaf-shaped blade",
+     "custom"
+    ],
+    [
+     "Bow",
+     "#7a4b2a",
+     "Dark wood",
+     "custom"
+    ],
+    [
+     "Shield",
+     "#8c6d46",
+     "Leather brown",
+     "custom"
+    ],
+    [
+     "Thunderbolt",
+     "#d4a017",
+     "Gold",
+     "custom"
+    ]
+   ],
+   "colourNote": "The book does not name a body colour for this form; rakta (red) is the traditional choice. Fill the large areas first, then the objects in the hands, and finish with the gold ornaments.",
+   "video": null,
+   "images": {
+    "drawing": "images/drawings/kumara-krauncabhetta-svami.png",
+    "proportion": "kasyapa-dasa-tala",
+    "drawingRatio": [
+     643,
+     1138
+    ],
+    "coloured": "images/coloured/kumara-krauncabhetta-svami.jpg"
+   }
   },
   {
    "id": "kumara-sikhivahana-svami",
    "no": 17,
    "section": "kumara",
-   "status": "soon",
+   "status": "complete",
    "name": {
     "iast": "Śikhivāhana Svāmī",
     "te": "శిఖివాహన స్వామీ"
    },
-   "bookPage": 30
+   "tagline": "The rider of the peacock",
+   "bookPage": 30,
+   "verse": {
+    "te": [
+     "విద్రుమఆభతనుమేకముఖాఢ్యం",
+     "వజ్రశక్తివరదాభయపాణిమ్ ।",
+     "దేవలోకవిభువిఘ్నవిఘ్నం",
+     "నౌమి రుద్రతనయం శిఖివాహమ్ ॥"
+    ],
+    "de": [
+     "विद्रुमआभतनुमेकमुखाढ्यं",
+     "वज्रशक्तिवरदाभयपाणिम् ।",
+     "देवलोकविभुविघ्नविघ्नं",
+     "नौमि रुद्रतनयं शिखिवाहम् ॥"
+    ],
+    "la": [
+     "vidruma-ābha-tanum eka-mukhāḍhyaṃ",
+     "vajra-śakti-varadābhaya-pāṇim |",
+     "deva-loka-vibhu-vighna-vighnaṃ",
+     "naumi rudra-tanayaṃ śikhi-vāham ||"
+    ]
+   },
+   "speech": [
+    {
+     "te": "విద్రుమఆభతనుమేకముఖాఢ్యం",
+     "hi": "विद्रुमआभतनुमेकमुखाढ्यं",
+     "en": "vidruma aabha tanum eka mukhaadhyam"
+    },
+    {
+     "te": "వజ్రశక్తివరదాభయపాణిమ్",
+     "hi": "वज्रशक्तिवरदाभयपाणिम्",
+     "en": "vajra shakti varadaabhaya paanim"
+    },
+    {
+     "te": "దేవలోకవిభువిఘ్నవిఘ్నం",
+     "hi": "देवलोकविभुविघ्नविघ्नं",
+     "en": "deva loka vibhu vighna vighnam"
+    },
+    {
+     "te": "నౌమి రుద్రతనయం శిఖివాహమ్",
+     "hi": "नौमि रुद्रतनयं शिखिवाहम्",
+     "en": "naumi rudra tanayam shikhi vaaham"
+    }
+   ],
+   "meaning": "I bow to the son of Rudra who rides the peacock: coral red, one-faced, his hands holding a thunderbolt and a spear and granting boons and fearlessness, lord of the world of the gods and the obstacle to all obstacles.",
+   "words": [
+    [
+     "विद्रुम",
+     "vid·ru·ma",
+     "coral",
+     "విద్రుమ",
+     "विद्रुम",
+     "vidruma"
+    ],
+    [
+     "आभ",
+     "ā·bha",
+     "glow",
+     "ఆభ",
+     "आभ",
+     "aabha"
+    ],
+    [
+     "तनु",
+     "ta·nu",
+     "body",
+     "తను",
+     "तनु",
+     "tanu"
+    ],
+    [
+     "एकमुख",
+     "e·ka·mu·kha",
+     "one face",
+     "ఏకముఖ",
+     "एकमुख",
+     "ekamukha"
+    ],
+    [
+     "वज्र",
+     "vaj·ra",
+     "thunderbolt",
+     "వజ్ర",
+     "वज्र",
+     "vajra"
+    ],
+    [
+     "शक्ति",
+     "śak·ti",
+     "spear",
+     "శక్తి",
+     "शक्ति",
+     "shakti"
+    ],
+    [
+     "वरद",
+     "va·ra·da",
+     "granting boons",
+     "వరద",
+     "वरद",
+     "varada"
+    ],
+    [
+     "अभय",
+     "a·bha·ya",
+     "fear not",
+     "అభయ",
+     "अभय",
+     "abhaya"
+    ],
+    [
+     "पाणि",
+     "pā·ṇi",
+     "hand",
+     "పాణి",
+     "पाणि",
+     "paani"
+    ],
+    [
+     "देवलोक",
+     "de·va·lo·ka",
+     "world of the gods",
+     "దేవలోక",
+     "देवलोक",
+     "devaloka"
+    ],
+    [
+     "विघ्न",
+     "vigh·na",
+     "obstacle",
+     "విఘ్న",
+     "विघ्न",
+     "vighna"
+    ],
+    [
+     "रुद्रतनय",
+     "rud·ra·ta·na·ya",
+     "son of Rudra",
+     "రుద్రతనయ",
+     "रुद्रतनय",
+     "rudratanaya"
+    ],
+    [
+     "शिखि",
+     "śi·khi",
+     "peacock",
+     "శిఖి",
+     "शिखि",
+     "shikhi"
+    ]
+   ],
+   "handsNote": "The book counts the hands from the bottom up, starting on the god's own right side. In the picture, his right side is on your left.",
+   "hands": [
+    [
+     "Right, lower",
+     "Abhaya mudrā (fear not)",
+     "#d9483b",
+     "Open palm facing out"
+    ],
+    [
+     "Right, upper",
+     "Spear (śakti / vel)",
+     "#9aa3a8",
+     "Steel leaf-shaped blade"
+    ],
+    [
+     "Left, lower",
+     "Varada mudrā (granting boons)",
+     "#d9483b",
+     "Palm down, fingers to the ground"
+    ],
+    [
+     "Left, upper",
+     "Thunderbolt (vajra)",
+     "#d4a017",
+     "Gold"
+    ]
+   ],
+   "steps": [
+    [
+     "Mark the frame",
+     "Draw a vertical centre line and a box for the whole figure. A seated figure is about 4 units wide and 6 tall. Keep the body symmetrical about the line, except for the hands."
+    ],
+    [
+     "Block the base",
+     "Use the bottom third for a low, wide base for the peacock."
+    ],
+    [
+     "Rough in the body",
+     "Draw the peacock first, side-on with its fanned tail as a large arc behind; then seat the god upright on its back, one leg folded and one hanging."
+    ],
+    [
+     "Face and crown",
+     "Draw one oval face with two almond eyes and a gentle smile. Top it with a tall conical crown (karaṇḍa-mukuṭa) and long earrings."
+    ],
+    [
+     "Four arms",
+     "Fan the 4 arms evenly from the shoulders, the lowest near the knees and the highest above the shoulders. Counting from the bottom up on his right (your left): the fear-not gesture and a spear. On his left: the boon-giving gesture and a thunderbolt."
+    ],
+    [
+     "Crown and ornaments",
+     "Draw a tall, tapering crown in stacked rings, then the necklaces, armlets, bracelets, waist belt, anklets and the sacred thread across the chest."
+    ],
+    [
+     "Ink and colour",
+     "Ink the final lines, erase the guides and colour him using the guide below."
+    ]
+   ],
+   "details": [
+    [
+     "Posture",
+     "Seated on his peacock, its tail fanned out behind."
+    ],
+    [
+     "Arms and faces",
+     "4 arms, 1 face."
+    ],
+    [
+     "Vāhana",
+     "A peacock (mayūra)."
+    ],
+    [
+     "Colour",
+     "The book gives the body colour as pravāla (coral red)."
+    ]
+   ],
+   "palette": [
+    [
+     "Body (skin)",
+     "#d9483b",
+     "Coral red",
+     "book"
+    ],
+    [
+     "Garments",
+     "#f0c419",
+     "Silk, with a woven border",
+     "custom"
+    ],
+    [
+     "Crown & jewellery",
+     "#d4a017",
+     "Gold, with red or green gem dots",
+     "custom"
+    ],
+    [
+     "Spear",
+     "#9aa3a8",
+     "Steel leaf-shaped blade",
+     "custom"
+    ],
+    [
+     "Thunderbolt",
+     "#d4a017",
+     "Gold",
+     "custom"
+    ]
+   ],
+   "colourNote": "The book gives the body colour as pravāla (coral red). Fill the large areas first, then the objects in the hands, and finish with the gold ornaments.",
+   "video": null,
+   "images": {
+    "drawing": "images/drawings/kumara-sikhivahana-svami.png",
+    "proportion": "kasyapa-dasa-tala",
+    "drawingRatio": [
+     760,
+     836
+    ],
+    "coloured": "images/coloured/kumara-sikhivahana-svami.jpg"
+   }
   },
   {
    "id": "shakti-rajarajesvari",
@@ -14758,6 +19626,30 @@
     [
      "For seated forms,",
      "keep the head-and-chest measures from the chart, and fold the legs into roughly the height of one tāla."
+    ]
+   ]
+  },
+  "kasyapa-dasa-tala": {
+   "image": "images/proportions/kasyapa-dasa-tala.png",
+   "title": "Daśa-tāla figure per the Kāśyapa Śilpa Śāstra: 116 parts in all",
+   "bookPage": 31,
+   "intro": "The book gives this chart for the standing male deities. It follows the daśa-tāla canon of the Kāśyapa Śilpa Śāstra, in which the whole figure measures ten face-lengths and is divided into 116 parts. That tall canon gives Kumāra his slender, youthful build.",
+   "tips": [
+    [
+     "Use the face as your unit.",
+     "Measure the face height and step it down the centre line about ten times from the crown to the soles."
+    ],
+    [
+     "The scale at the right",
+     "divides the figure into 116 parts: the crown, face, neck, chest, waist, thighs, knees, shins and feet each take a set number."
+    ],
+    [
+     "The left half",
+     "shows the dressed, crowned figure; the right half shows the bare body with its measurement marks, so you can check proportions under the clothes."
+    ],
+    [
+     "For seated forms,",
+     "keep the head and torso measures, and fold the legs into about two tālas of height."
     ]
    ]
   }
