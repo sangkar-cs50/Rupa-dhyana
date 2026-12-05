@@ -630,7 +630,8 @@
      760,
      972
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/taruna-ganapati.jpg"
    }
   },
   {
@@ -883,7 +884,8 @@
      720,
      1158
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/bhakta-ganapati.jpg"
    }
   },
   {
@@ -1288,7 +1290,8 @@
      760,
      1115
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/vira-ganapati.jpg"
    }
   },
   {
@@ -1556,7 +1559,8 @@
      760,
      1112
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/sakti-ganapati.jpg"
    }
   },
   {
@@ -1833,7 +1837,8 @@
      717,
      1145
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/dvija-ganapati.jpg"
    }
   },
   {
@@ -2130,7 +2135,8 @@
      760,
      665
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/siddhi-ganapati.jpg"
    }
   },
   {
@@ -2394,7 +2400,8 @@
      716,
      1154
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/ucchista-ganapati.jpg"
    }
   },
   {
@@ -2711,7 +2718,8 @@
      760,
      771
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/vighna-ganapati.jpg"
    }
   },
   {
@@ -2967,7 +2975,8 @@
      760,
      942
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/ksipra-ganapati.jpg"
    }
   },
   {
@@ -3312,7 +3321,8 @@
      760,
      1125
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/heramba-ganapati.jpg"
    }
   },
   {
@@ -3639,7 +3649,8 @@
      760,
      907
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/laksmi-ganapati.jpg"
    }
   },
   {
@@ -3933,7 +3944,7 @@
     ],
     [
      "Note",
-     "The book has no drawing for this form."
+     "The book has no drawing for this form, so the drawing shown is the book's drawing of Vallabha Gaṇapati (no. 33), whose verse describes the same ten objects."
     ]
    ],
    "colourNote": "The book gives the body colour as rakta (red). Fill the large areas first, then the objects in the hands, and finish with the gold ornaments.",
@@ -4001,8 +4012,13 @@
     "shared": true
    },
    "images": {
-    "drawing": null,
-    "proportion": "ganapati-panca-tala"
+    "drawing": "images/drawings/vallabha-ganapati.png",
+    "drawingRatio": [
+     760,
+     866
+    ],
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/maha-ganapati.jpg"
    }
   },
   {
@@ -4194,7 +4210,7 @@
     ],
     [
      "Note",
-     "The book has no drawing for this form."
+     "The book has no drawing for this form, so the drawing shown is the book's drawing of Sṛṣṭi Gaṇapati (no. 23), whose verse describes the same four objects and mouse."
     ]
    ],
    "colourNote": "The book gives the body colour as rakta (red). Fill the large areas first, then the objects in the hands, and finish with the gold ornaments.",
@@ -4250,8 +4266,13 @@
     "shared": true
    },
    "images": {
-    "drawing": null,
-    "proportion": "ganapati-panca-tala"
+    "drawing": "images/drawings/srsti-ganapati.png",
+    "drawingRatio": [
+     714,
+     1154
+    ],
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/vijaya-ganapati.jpg"
    }
   },
   {
@@ -4531,7 +4552,8 @@
      721,
      1124
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/nrtta-ganapati.jpg"
    }
   },
   {
@@ -4852,7 +4874,8 @@
      760,
      942
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/urdhva-ganapati.jpg"
    }
   },
   {
@@ -5142,7 +5165,8 @@
      735,
      1151
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/ekaksara-ganapati.jpg"
    }
   },
   {
@@ -5441,7 +5465,8 @@
      722,
      1147
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/vara-ganapati.jpg"
    }
   },
   {
@@ -5737,7 +5762,8 @@
      719,
      1150
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/tryaksara-ganapati.jpg"
    }
   },
   {
@@ -6033,7 +6059,8 @@
      760,
      959
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/ksipraprasada-ganapati.jpg"
    }
   },
   {
@@ -6294,7 +6321,8 @@
      721,
      1162
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/haridra-ganapati.jpg"
    }
   },
   {
@@ -6563,7 +6591,8 @@
      760,
      1081
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/ekadanta-ganapati.jpg"
    }
   },
   {
@@ -6819,7 +6848,8 @@
      714,
      1154
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/srsti-ganapati.jpg"
    }
   },
   {
@@ -7180,7 +7210,8 @@
      760,
      711
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/uddanda-ganapati.jpg"
    }
   },
   {
@@ -7440,7 +7471,8 @@
      716,
      1160
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/rnavimocaka-ganapati.jpg"
    }
   },
   {
@@ -7677,7 +7709,8 @@
      715,
      1163
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/dhundhi-ganapati.jpg"
    }
   },
   {
@@ -7922,7 +7955,8 @@
      751,
      1159
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/dvimukha-ganapati.jpg"
    }
   },
   {
@@ -8219,7 +8253,8 @@
      760,
      936
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/trimukha-ganapati.jpg"
    }
   },
   {
@@ -8548,7 +8583,8 @@
      760,
      850
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/simha-ganapati.jpg"
    }
   },
   {
@@ -8801,7 +8837,8 @@
      760,
      908
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/yoga-ganapati.jpg"
    }
   },
   {
@@ -9122,7 +9159,8 @@
      760,
      939
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/durga-ganapati.jpg"
    }
   },
   {
@@ -9417,7 +9455,8 @@
      760,
      1005
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/sankatahara-ganapati.jpg"
    }
   },
   {
@@ -9773,7 +9812,8 @@
      760,
      866
     ],
-    "proportion": "ganapati-panca-tala"
+    "proportion": "ganapati-panca-tala",
+    "coloured": "images/coloured/vallabha-ganapati.jpg"
    }
   },
   {
@@ -10040,7 +10080,8 @@
      760,
      683
     ],
-    "proportion": null
+    "proportion": null,
+    "coloured": "images/coloured/siddhi-devi.jpg"
    }
   },
   {
@@ -10315,7 +10356,8 @@
      760,
      683
     ],
-    "proportion": null
+    "proportion": null,
+    "coloured": "images/coloured/buddhi-devi.jpg"
    }
   },
   {

@@ -161,3 +161,7 @@ h1.tel{font-size:clamp(30px,6vw,42px)}
 .soonpage .iast{font-size:22px;margin-top:2px}
 .colour.solo{grid-template-columns:1fr}
 .verse .seg{overflow-wrap:anywhere}
+.times{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+.times summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+.tbtns{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.tval{font-size:15px;font-variant-numeric:tabular-nums;color:var(--ink)}

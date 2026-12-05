@@ -59,10 +59,13 @@ function renderForm(f) {
   }
 
   const im = f.images || {}, [aw, ah] = im.drawingRatio || [3, 4], prop = DATA.proportions[im.proportion];
-  const vnote = f.video.shared
-    ? `This form doesn't have its own video yet, so this is the <a href="https://www.youtube.com/watch?v=${esc(f.video.youtube)}" target="_blank" rel="noopener">recording of all 32 verses</a>. Find ${esc(f.name.iast)} in it.`
-    : f.video.end
-      ? `Chanting video: <a href="https://www.youtube.com/watch?v=${esc(f.video.youtube)}" target="_blank" rel="noopener">${esc(f.video.title)} on YouTube</a>. Each repeat plays one recitation.`
+  const saved = store.get("rd-times-" + f.id, null);
+  const vStart = saved ? saved[0] : (f.video.start || 0), vEnd = saved ? saved[1] : (f.video.end || 0);
+  const fmt = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, "0")}`;
+  const vnote = vEnd
+    ? `Chanting video: <a href="https://www.youtube.com/watch?v=${esc(f.video.youtube)}" target="_blank" rel="noopener">${esc(f.video.title)} on YouTube</a>. Each repeat plays one recitation (${fmt(vStart)}–${fmt(vEnd)}).`
+    : f.video.shared
+      ? `This form doesn't have its own video yet, so this is the <a href="https://www.youtube.com/watch?v=${esc(f.video.youtube)}" target="_blank" rel="noopener">recording of all 32 verses</a>. Use “Set the recitation times” below to mark where ${esc(f.name.iast)} starts and ends.`
       : `Chanting video: <a href="https://www.youtube.com/watch?v=${esc(f.video.youtube)}" target="_blank" rel="noopener">${esc(f.video.title)} on YouTube</a>. Times for one recitation aren't set yet, so each repeat plays the whole video.`;
   app.innerHTML = `${im.drawing ? `
   <section class="page" aria-label="Drawing">
@@ -85,7 +88,7 @@ function renderForm(f) {
         <p class="mean"><b>Meaning:</b> ${esc(f.meaning)}</p>
       </div>
       <div id="ctrlBox">
-        <div class="player"><iframe id="yt" src="https://www.youtube.com/embed/${esc(f.video.youtube)}?enablejsapi=1&playsinline=1&rel=0${f.video.start ? "&start=" + (+f.video.start) : ""}&origin=${encodeURIComponent(location.origin)}" title="${esc(f.video.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+        <div class="player"><iframe id="yt" src="https://www.youtube.com/embed/${esc(f.video.youtube)}?enablejsapi=1&playsinline=1&rel=0${vStart ? "&start=" + Math.floor(vStart) : ""}&origin=${encodeURIComponent(location.origin)}" title="${esc(f.video.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
         <div class="ctrl">
           <div class="play"><button class="big" id="playBtn">▶ Chant</button><button class="stop" id="resetBtn">Reset</button></div>
           <label for="reps">Repeat</label>
@@ -94,6 +97,18 @@ function renderForm(f) {
           <div class="count"><b id="cnt">0</b><span id="cntTxt"></span></div>
         </div>
         <p class="note" id="pnote">${vnote}</p>
+        <details class="times"><summary>Set the recitation times</summary>
+          <p class="note" style="margin-top:6px">Play the video. Tap <b>Mark start</b> when the verse begins and <b>Mark end</b> when it finishes, then <b>Save</b>. The Chant repeats will use your times straight away on this phone. Tap <b>Copy</b> to send them to be added for everyone.</p>
+          <div class="tbtns">
+            <button class="chip" id="tStart">Mark start</button><button class="chip" id="tEnd">Mark end</button>
+            <span class="tval" id="tVal"></span>
+          </div>
+          <div class="tbtns">
+            <button class="chip" id="tSave">Save</button><button class="chip" id="tClear">Clear</button>
+            <button class="chip" id="tCopy">Copy</button><button class="chip" id="tCopyAll">Copy all saved</button>
+          </div>
+          <p class="note" id="tMsg"></p>
+        </details>
       </div>
     </div></section>
 
@@ -195,7 +210,7 @@ function renderForm(f) {
 
   /* chant: YouTube video on repeat, device voice as fallback */
   let yt = null, ytReady = false, mode = "yt", run = false, reps = store.get("rd-reps", 3), n = 0;
-  const st = f.video.start || 0, en = f.video.end || 0;
+  let st = vStart, en = vEnd;
   const setCount = () => { $("cnt").textContent = n; $("cntTxt").textContent = `of ${reps} recitation${reps > 1 ? "s" : ""}`; };
   setCount();
   $("reps").addEventListener("change", e => { reps = +e.target.value; store.set("rd-reps", reps); setCount(); });
@@ -258,6 +273,28 @@ function renderForm(f) {
     else if (synth) { synth.cancel(); speakLine(0); } else stop();
   });
   $("resetBtn").addEventListener("click", () => { stop(); n = 0; setCount(); });
+
+  /* recitation times: mark them while the video plays */
+  let mS = saved ? saved[0] : null, mE = saved ? saved[1] : null;
+  const showT = () => { $("tVal").textContent = `Start ${mS == null ? "–" : fmt(mS)} · End ${mE == null ? "–" : fmt(mE)}`; };
+  showT();
+  const now = () => { try { return ytReady ? Math.round(yt.getCurrentTime() * 10) / 10 : null; } catch (e) { return null; } };
+  const need = () => { $("tMsg").textContent = "Start the video playing first, then mark the time."; };
+  $("tStart").addEventListener("click", () => { const t = now(); if (t == null) return need(); mS = t; showT(); $("tMsg").textContent = ""; });
+  $("tEnd").addEventListener("click", () => { const t = now(); if (t == null) return need(); mE = t; showT(); $("tMsg").textContent = ""; });
+  $("tSave").addEventListener("click", () => {
+    if (mS == null || mE == null || mE <= mS + 2) { $("tMsg").textContent = "Mark a start and an end at least 2 seconds apart."; return; }
+    store.set("rd-times-" + f.id, [mS, mE]); st = mS; en = mE;
+    $("tMsg").textContent = `Saved. Each repeat now plays ${fmt(mS)}–${fmt(mE)}.`;
+  });
+  $("tClear").addEventListener("click", () => { try { localStorage.removeItem("rd-times-" + f.id); } catch (e) {} mS = mE = null; st = f.video.start || 0; en = f.video.end || 0; showT(); $("tMsg").textContent = "Cleared."; });
+  const copy = (txt, done) => { (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(() => { $("tMsg").textContent = done; }, () => { $("tMsg").textContent = txt; }); };
+  $("tCopy").addEventListener("click", () => { if (mS == null || mE == null) { $("tMsg").textContent = "Mark and save the times first."; return; } copy(`${f.name.iast}: ${fmt(mS)} to ${fmt(mE)} (${f.video.youtube})`, "Copied. Paste it into your message to Claude."); });
+  $("tCopyAll").addEventListener("click", () => {
+    const lines = DATA.forms.map(x => [x, store.get("rd-times-" + x.id, null)]).filter(x => x[1]).map(([x, t]) => `${x.name.iast}: ${fmt(t[0])} to ${fmt(t[1])} (${x.video ? x.video.youtube : ""})`);
+    if (!lines.length) { $("tMsg").textContent = "No times saved yet."; return; }
+    copy(lines.join("\n"), `Copied ${lines.length} form${lines.length > 1 ? "s" : ""}. Paste them into your message to Claude.`);
+  });
   cleanup.push(() => { stop(); try { yt && yt.destroy(); } catch (e) {} });
 }
 
