@@ -42,14 +42,14 @@ const loadYT = () => ytPromise || (ytPromise = new Promise((res, rej) => {
 /* ---------- detail ---------- */
 function renderForm(f) {
   document.title = `${f.name.iast} · Rūpa Dhyāna`;
-  const title = `<div class="titlebar"><div><h1>${esc(f.name.iast)}</h1><p>${esc(f.tagline || f.name.en)} · book page ${f.bookPage}</p></div></div>`;
+  const title = `<div class="titlebar"><div><h1 class="tel">${esc(f.name.te)}</h1><p class="iast">${esc(f.name.iast)}</p><p>${esc(f.tagline || f.name.en)} · book page ${f.bookPage}</p></div></div>`;
 
   if (f.status !== "complete") {
     const v = f.video || (DATA.sections.find(x => x.id === f.section) || {}).video;
     app.innerHTML = `<section class="soonpage">
       <span class="no">${f.no}</span>
-      <h1>${esc(f.name.iast)}</h1>
-      <span class="te">${esc(f.name.te)}</span>
+      <h1 class="tel">${esc(f.name.te)}</h1>
+      <span class="iast">${esc(f.name.iast)}</span>
       ${f.checkName ? `<span class="check">Name read from a faint scan; to be checked against the book.</span>` : ""}
       <p>${f.name.en ? esc(f.name.en) + ". " : ""}Coming soon: the verse, drawing and colour guide are on page ${f.bookPage} of the book.</p>
       ${v ? `<a class="chip" href="https://www.youtube.com/watch?v=${esc(v.youtube)}" target="_blank" rel="noopener">▶ Hear it chanted</a>` : ""}
@@ -261,14 +261,15 @@ function renderHome() {
   document.title = "Rūpa Dhyāna";
   $("bar").classList.add("onhome");
   app.innerHTML = `<section class="land">
-    <h1>Rūpa Dhyāna</h1>
+    <h1 class="tel">రూపధ్యాన రత్నావళి</h1>
+    <p class="iast">Rūpa Dhyāna Ratnāvaḷi</p>
     <p class="sub">Choose a deity, then swipe through its forms.</p>
     <div class="secs">${DATA.sections.map(s => {
       const list = DATA.forms.filter(f => f.section === s.id), ready = list.filter(f => f.status === "complete");
       const pic = ready.find(f => f.images && f.images.drawing);
       return `<a class="panel sec-card" href="#${esc(lastIn(s.id) || list[0].id)}">
         <span class="ic">${pic ? `<img src="${esc(pic.images.drawing)}" alt="">` : esc(s.te.slice(0, 1))}</span>
-        <span><b>${esc(s.name)}</b><span class="te">${esc(s.te)}</span><small>${esc(s.en)}</small></span>
+        <span><b class="tel">${esc(s.te)}</b><span class="iast">${esc(s.name)}</span><small>${esc(s.en)}</small></span>
         <span class="ct"><strong>${list.length}</strong>forms${ready.length ? `<br><span class="ready">${ready.length} ready</span>` : ""}</span>
       </a>`; }).join("")}</div>
   </section>`;
@@ -286,8 +287,8 @@ function route() {
   const list = DATA.forms.filter(x => x.section === f.section), i = list.indexOf(f), sec = DATA.sections.find(s => s.id === f.section);
   const prev = list[i - 1], next = list[i + 1];
   store.set("rd-last-" + f.section, f.id);
-  $("barName").textContent = f.name.iast;
-  $("barPos").textContent = `${sec.name} · ${i + 1} / ${list.length}`;
+  $("barName").textContent = f.name.te;
+  $("barPos").textContent = `${f.name.iast} · ${i + 1} / ${list.length}`;
   [["prevBtn", prev], ["nextBtn", next]].forEach(([bid, g]) => { const a = $(bid); a.href = "#" + (g ? g.id : f.id); a.setAttribute("aria-disabled", !g); });
   app.classList.remove("in-next", "in-prev"); void app.offsetWidth;
   if (curList === list || (curList.length && curList[0].section === f.section)) { if (curIdx >= 0 && curIdx !== i) app.classList.add(i > curIdx ? "in-next" : "in-prev"); }
