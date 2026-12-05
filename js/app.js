@@ -270,6 +270,10 @@ fetch("data/forms.json").then(r => r.json()).then(d => {
 }).catch(() => { app.innerHTML = `<p class="wrap loading">The list of forms couldn't load. Check your connection and reload the page.</p>`; });
 
 if ("serviceWorker" in navigator && location.protocol === "https:") {
-  try { navigator.serviceWorker.register("sw.js").catch(() => {}); } catch (e) {}
+  try {
+    navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(r => r.update()).catch(() => {});
+    let reloaded = false;
+    navigator.serviceWorker.addEventListener("controllerchange", () => { if (!reloaded) { reloaded = true; location.reload(); } });
+  } catch (e) {}
 }
 }
