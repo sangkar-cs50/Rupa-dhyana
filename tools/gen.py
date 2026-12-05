@@ -16,6 +16,7 @@ OBJ.update({
  'hip': ('Rests on the hip (kaṭi-hasta)', None, 'Hand on the waist'),
  'spear': ('Spear (śakti / vel)', '#9aa3a8', 'Steel leaf-shaped blade'),
 })
+OBJ.update({'mirror': ('Mirror (ādarśa)', '#c0c7cc', 'Polished silver'), 'oar': ('Jewelled oar (aritra)', '#d4a017', 'Gold'), 'tongue': ("An enemy's tongue (jihvā)", '#c0392b', 'Red'), 'ladle': ('Ladle (darvī)', '#d4a017', 'Gold'), 'deer': ('Deer (hariṇa)', '#b98a55', 'Fawn'), 'vessel': ('Vessel (kalaśa)', '#b87333', 'Copper')})
 OBJ.update({
  'flowerarrows': ('Five flower arrows (puṣpa-bāṇa)', '#e86a8f', 'Pink-tipped'), 'plough': ('Plough (hala)', '#8a5a2b', 'Wood and iron'),
  'head': ('Severed head (śiras)', '#8c6d5a', 'Dark'), 'bhushundi': ('Bhuśuṇḍī (sling-weapon)', '#7d6b5d', 'Iron'), 'parigha': ('Iron club (parigha)', '#6d6d6d', 'Iron'),
