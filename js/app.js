@@ -216,20 +216,32 @@ function renderForm(f) {
       events: {
         onReady: () => { ytReady = true; },
         onError: e => { $("pnote").innerHTML = `YouTube reported a problem playing this video (code ${+e.data}). Try the play button on the video itself, or <a href="https://www.youtube.com/watch?v=${esc(f.video.youtube)}" target="_blank" rel="noopener">open it on YouTube</a>.`; },
-        onStateChange: e => { if (e.data === 0 && run) loopNext(); }
+        onStateChange: e => {
+          if (e.data === 1 && !run) {           // started from the video's own play button: count it as a chant
+            run = true; n = 0; setCount(); $("playBtn").textContent = "■ Stop";
+            try { const t = yt.getCurrentTime(); if (t < st - 0.5 || (en && t >= en - 0.2)) yt.seekTo(st, true); } catch (x) {}
+          }
+          if (e.data === 0 && run) loopNext();
+        }
       }
     });
   }).catch(() => toTTS("The video player couldn't load."));
   /* one recitation = start..end of the video; loop it the chosen number of times */
   let looping = false;
   const loopNext = () => { if (looping) return; looping = true; if (finishOne()) { yt.seekTo(st, true); yt.playVideo(); } setTimeout(() => { looping = false; }, 600); };
-  const tick = setInterval(() => { if (run && ytReady && en && mode === "yt") { try { if (yt.getCurrentTime() >= en - 0.15) loopNext(); } catch (e) {} } }, 200);
+  const tick = setInterval(() => {
+    if (!ytReady || !en || mode !== "yt") return;
+    try { if (yt.getPlayerState() === 1 && yt.getCurrentTime() >= en - 0.15) { if (run) loopNext(); else { yt.pauseVideo(); yt.seekTo(st, true); } } } catch (e) {}
+  }, 150);
   cleanup.push(() => clearInterval(tick));
   $("playBtn").addEventListener("click", () => {
     if (run) { stop(); return; }
     run = true; n = 0; setCount(); $("playBtn").textContent = "■ Stop";
     if (mode === "yt") {
-      if (ytReady) { yt.seekTo(st, true); yt.playVideo(); }
+      if (ytReady) {
+        yt.seekTo(st, true); yt.playVideo();
+        setTimeout(() => { try { if (run && yt.getPlayerState() !== 1 && yt.getPlayerState() !== 3) $("pnote").textContent = "Your phone needs the first play to come from the video itself. Tap ▶ on the video: it will still stop at the end of each recitation and repeat the chosen number of times."; } catch (e) {} }, 1800);
+      }
       else { try { $("yt").contentWindow.postMessage(JSON.stringify({ event: "command", func: "playVideo", args: [] }), "*"); } catch (e) {} stop(); $("pnote").textContent = "The video controls are still loading, so it will play once without repeating. Tap Chant again in a moment to use the repeat count."; }
     }
     else if (synth) { synth.cancel(); speakLine(0); } else stop();
