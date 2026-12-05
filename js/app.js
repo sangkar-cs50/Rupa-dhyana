@@ -216,10 +216,15 @@ function renderForm(f) {
       events: {
         onReady: () => { ytReady = true; },
         onError: e => { $("pnote").innerHTML = `YouTube reported a problem playing this video (code ${+e.data}). Try the play button on the video itself, or <a href="https://www.youtube.com/watch?v=${esc(f.video.youtube)}" target="_blank" rel="noopener">open it on YouTube</a>.`; },
-        onStateChange: e => { if (e.data === 0 && run && finishOne()) { yt.seekTo(st, true); yt.playVideo(); } }
+        onStateChange: e => { if (e.data === 0 && run) loopNext(); }
       }
     });
   }).catch(() => toTTS("The video player couldn't load."));
+  /* one recitation = start..end of the video; loop it the chosen number of times */
+  let looping = false;
+  const loopNext = () => { if (looping) return; looping = true; if (finishOne()) { yt.seekTo(st, true); yt.playVideo(); } setTimeout(() => { looping = false; }, 600); };
+  const tick = setInterval(() => { if (run && ytReady && en && mode === "yt") { try { if (yt.getCurrentTime() >= en - 0.15) loopNext(); } catch (e) {} } }, 200);
+  cleanup.push(() => clearInterval(tick));
   $("playBtn").addEventListener("click", () => {
     if (run) { stop(); return; }
     run = true; n = 0; setCount(); $("playBtn").textContent = "■ Stop";
