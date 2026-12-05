@@ -272,7 +272,7 @@ fetch("data/forms.json").then(r => r.json()).then(d => {
 if ("serviceWorker" in navigator && location.protocol === "https:") {
   try {
     navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(r => r.update()).catch(() => {});
-    let reloaded = false;
+    let reloaded = !navigator.serviceWorker.controller;
     navigator.serviceWorker.addEventListener("controllerchange", () => { if (!reloaded) { reloaded = true; location.reload(); } });
   } catch (e) {}
 }
