@@ -12,8 +12,9 @@ cur = {f['no']: f for f in d['forms'] if f['section'] == sec}
 for f in F:
     e = cur[f['no']]
     entry = gen.make_entry(f, e, sec, prop or None)
-    src = f"/home/claude/gp/{pfx}{f.get('d', f['no']):02d}.png"
-    if f.get('d', f['no']) is not None:
+    dn = f.get('d', f['no'])
+    if dn is not None:
+        src = f"/home/claude/gp/{pfx}{dn:02d}.png"
         try:
             img = f"images/drawings/{e['id']}.png"; shutil.copy(src, f"/home/claude/repo/{img}")
             w, h = Image.open(f"/home/claude/repo/{img}").size

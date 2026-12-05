@@ -16,7 +16,20 @@ OBJ.update({
  'hip': ('Rests on the hip (kaṭi-hasta)', None, 'Hand on the waist'),
  'spear': ('Spear (śakti / vel)', '#9aa3a8', 'Steel leaf-shaped blade'),
 })
-BODY.update({'coral': ('Pravāla (coral red)', '#d9483b', 'coral red'), 'lotusred': ('Padma (red-lotus pink)', '#e0604a', 'red like a red lotus')})
+OBJ.update({
+ 'flowerarrows': ('Five flower arrows (puṣpa-bāṇa)', '#e86a8f', 'Pink-tipped'), 'plough': ('Plough (hala)', '#8a5a2b', 'Wood and iron'),
+ 'head': ('Severed head (śiras)', '#8c6d5a', 'Dark'), 'bhushundi': ('Bhuśuṇḍī (sling-weapon)', '#7d6b5d', 'Iron'), 'parigha': ('Iron club (parigha)', '#6d6d6d', 'Iron'),
+ 'sruk': ('Sacrificial ladle (sruk)', '#a0522d', 'Wood'), 'sruva': ('Small ladle (sruva)', '#a0522d', 'Wood'), 'deerskin': ('Black-buck skin (kṛṣṇājina)', '#6b5a4a', 'Speckled brown'),
+ 'fire': ('Fire (agni)', '#f07c1b', 'Flame orange'), 'damaru': ('Drum (ḍamaru)', '#8a5a2b', 'Wood and hide'), 'skull': ('Skull-cup (kapāla)', '#e8e0cf', 'Bone white'),
+ 'mudra': ('A hand gesture (mudrā)', None, 'Fingers in a mudrā'), 'cintamani': ('Wish-fulfilling gem (cintāmaṇi)', '#3fa7d6', 'Glowing blue'), 'kajjala': ('Siddhāñjana (magic collyrium)', '#2b2b33', 'Black in a small pot'),
+ 'tomara': ('Javelin (tomara)', '#9aa3a8', 'Steel'), 'flowerball': ('Flower ball (puṣpa-kanduka)', '#e86a8f', 'Pink'), 'firearrow': ('Fire arrow', '#f07c1b', 'Flaming'),
+ 'firesword': ('Fire sword', '#f07c1b', 'Flaming'), 'firebow': ('Fire bow', '#f07c1b', 'Flaming'), 'firedisc': ('Fire-disc shield', '#f07c1b', 'Flaming'),
+ 'drinkvessel': ('Drinking vessel (pāna-pātra)', '#c8a46a', 'Gold cup'), 'honeyvessel': ('Vessel of honey (madhu-pātra)', '#c8a46a', 'Gold cup'), 'redlily': ('Red water-lily (kalhāra)', '#d94a5a', 'Red'),
+ 'goldhorn': ('Golden horn (hema-śṛṅga)', '#d4a017', 'Gold'), 'moon': ('The moon (hima-kiraṇa)', '#f4f1e6', 'Silver white'), 'chowrie': ('Fly-whisk (cāmara)', '#f3efe3', 'White'),
+ 'knife': ('Knife (kartrikā)', '#9aa3a8', 'Steel'), 'darbha': ('Darbha grass', '#a3b18a', 'Pale green'), 'weapons': ('Her weapons (āyudha)', '#9aa3a8', 'As the verse says'),
+ 'jnana': ('Jñāna mudrā (gesture of knowledge)', None, 'Thumb and forefinger joined'), 'wealth': ('Wealth (dhana)', '#d4a017', 'Gold coins'),
+})
+BODY.update({'patala': ('Pāṭala (rose-pink)', '#e07a6a', 'rose-pink'), 'black': ('Kṛṣṇa (black)', '#2b2b33', 'black'), 'multi': ('Citra (many-coloured)', '#b48ac0', 'many-coloured'),'coral': ('Pravāla (coral red)', '#d9483b', 'coral red'), 'lotusred': ('Padma (red-lotus pink)', '#e0604a', 'red like a red lotus')})
 
 def te(line):
     line = line.replace("||", "॥").replace("|", "।")
@@ -66,7 +79,7 @@ def roman(s):
         s = s.replace(a, b)
     return re.sub(r'[|-]+', ' ', s).strip()
 
-NUM = {4: 'Four', 6: 'Six', 8: 'Eight', 10: 'Ten', 12: 'Twelve', 16: 'Sixteen'}
+NUM = {2: 'Two', 3: 'Three', 4: 'Four', 5: 'Five', 6: 'Six', 8: 'Eight', 10: 'Ten', 12: 'Twelve', 14: 'Fourteen', 16: 'Sixteen', 18: 'Eighteen', 20: 'Twenty'}
 POST = {'seated': 'Seated on a stepped square pedestal (pīṭha), one leg folded and the other resting down.',
         'lotus': 'Seated on a lotus throne, one leg folded and the other resting down.',
         'standing': 'Standing upright on a lotus base, weight slightly on one leg.',
@@ -75,13 +88,15 @@ POST = {'seated': 'Seated on a stepped square pedestal (pīṭha), one leg folde
         'tribhanga': 'Standing gracefully in the threefold bend (tribhaṅga) on a lotus base.',
         'peacock': 'Seated on his peacock, its tail fanned out behind.',
         'elephant': 'Seated on a pedestal, with his elephant standing beside it.',
+        'vehicle': 'Seated on her vehicle, one leg folded and one hanging.',
+        'fierce': 'Seated on her mount in a fierce, upright pose.',
         'group': 'Standing at the centre of a group: the wedding of Vallī, with Brahmā and Viṣṇu attending.'}
 
 def hands(f):
     out = []
     side = {'R': "Right", 'L': "Left"}
-    ORD = ['1st', '2nd', '3rd', '4th', '5th', '6th', '7th', '8th']
-    pos = lambda n, k: ['lower', 'upper'][k] if n == 2 else (['lower', 'middle', 'upper'][k] if n == 3 else f'{ORD[k]} from bottom')
+    ORD = ['1st', '2nd', '3rd', '4th', '5th', '6th', '7th', '8th', '9th', '10th']
+    pos = lambda n, k: 'hand' if n == 1 else ['lower', 'upper'][k] if n == 2 else (['lower', 'middle', 'upper'][k] if n == 3 else f'{ORD[k]} from bottom')
     if f.get('goddess'):
         for s in 'RL':
             o = OBJ[f[s][0]]; out.append([f"{side[s]} hand", o[0], o[1] or BODY[f['body']][1], o[2]])
@@ -90,7 +105,7 @@ def hands(f):
         lst = f[s]; n = len(lst)
         for k, key in enumerate(lst):
             o = OBJ[key]
-            out.append([f"{side[s]}, {pos(n, k)}", o[0], o[1] or BODY[f['body']][1], o[2]])
+            out.append([f"{side[s]} {pos(n, k)}" if n == 1 else f"{side[s]}, {pos(n, k)}", o[0], o[1] or BODY[f['body']][1], o[2]])
     if f.get('T'):
         o = OBJ[f['T']]; out.append(['Trunk', o[0], o[1], o[2]])
     return out
@@ -107,23 +122,28 @@ def listing(keys):
     return ', '.join(names[:-1]) + (' and ' + names[-1] if len(names) > 1 else names[0])
 
 def steps(f):
-    who = 'her' if f.get('goddess') else 'him'
+    who = 'her' if f.get('goddess') or f.get('kind') == 'devi' else 'him'
     p = f['posture']; faces = f.get('faces', 1); n = f['arms']
     st = [["Mark the frame", "Draw a vertical centre line and a box for the whole figure. " + ("A standing figure is about 2½ units wide and 7 tall." if p in ('standing', 'dancing', 'tribhanga') else "A seated figure is about 4 units wide and 6 tall.") + " Keep the body symmetrical about the line, except for the hands" + (" and the dancing legs." if p == 'dancing' else ".")]]
     base = {'lotus': "a lotus throne: a flat seed-pod top with two rows of petals below, on a stepped base",
             'standing': "a round lotus base on a low stepped plinth", 'dancing': "a round lotus base on a low stepped plinth",
             'tribhanga': "a round lotus base", 'yoga': "a stepped square pedestal", 'seated': "a stepped square pedestal of three or four tiers",
-            'peacock': "a low, wide base for the peacock", 'elephant': "a stepped pedestal, wide enough for the elephant beside it", 'group': "one long, low plinth for the whole group"}[p]
+            'peacock': "a low, wide base for the peacock", 'vehicle': "a low, wide base for her vehicle", 'fierce': "a low, wide base for the corpse she sits on", 'elephant': "a stepped pedestal, wide enough for the elephant beside it", 'group': "one long, low plinth for the whole group"}[p]
     v = f.get('vehicle')
     st.append(["Block the base", f"Use the {'bottom of the box' if p in ('standing', 'dancing', 'tribhanga') else 'bottom third'} for {base}." + (" Leave room in front for the mouse." if v == 'mouse' else "") + (" Draw the lion beneath, walking to one side, with Gaṇeśa seated on its back." if v == 'lion' else "")])
-    if f.get('kind') == 'male':
+    if f.get('kind') in ('male', 'devi'):
         body = {'seated': "Sketch a youthful, slender body seated upright: broad shoulders, narrow waist, one leg folded on the seat and the other resting down.",
                 'peacock': "Draw the peacock first, side-on with its fanned tail as a large arc behind; then seat the god upright on its back, one leg folded and one hanging.",
                 'elephant': "Sketch a youthful body seated upright on the pedestal, and the elephant standing beside the base, facing outwards.",
                 'group': "Lay out the three standing figures first: the god at the centre, the bride beside him and the attendant gods on either side, all on one base line."}.get(p, "Sketch a youthful, slender body standing straight: broad shoulders, narrow waist and long legs, weight evenly on both feet.")
+        if f.get('kind') == 'devi':
+            body = {'standing': "Sketch a graceful standing figure: narrow waist, full hips and a gentle sway.",
+                    'vehicle': f"Draw her vehicle, {f.get('vehicleText', '')}, first, then seat her upright on it, one leg folded and one hanging.",
+                    'fierce': "Sketch a lean, fierce figure seated on her mount, limbs angular and strong."}.get(p, "Sketch a graceful seated figure on a lotus: narrow waist and full hips, one leg folded on the seat and the other resting down.")
         st.append(["Rough in the body", body])
         fc = faces
-        head = {1: "Draw one oval face with two almond eyes and a gentle smile.", 6: "Draw six faces: three in front (centre and two turned sideways) and the other three implied behind, each with two eyes."}.get(fc, f"Draw {fc} faces.")
+        eyes = 'three eyes' if f.get('trinetra') else 'two almond eyes'
+        head = {1: f"Draw one oval face with {eyes} and a gentle smile." if not f.get('faceNote') else f"Draw {f['faceNote']}.", 6: f"Draw six faces: three in front (centre and two turned sideways) and the other three implied behind, each with {eyes}."}.get(fc, f"Draw {fc} faces, the front one full and the others turned to the sides, each with {eyes}.")
         st.append(["Face and crown", head + " Top it with a tall conical crown (karaṇḍa-mukuṭa) and long earrings."])
     elif f.get('goddess'):
         st.append(["Rough in the figure", "Sketch a slender body: oval head, narrow waist and broad hips, with the hips pushed to one side, the chest to the other and the head tilted, to make the threefold bend."])
@@ -150,7 +170,7 @@ def steps(f):
         st.append(["Arms", f"Draw two arms: {say(r, 'right')}, and {say(l, 'left')}."])
     else:
         st.append([f"{NUM[n]} arms", f"Fan the {n} arms evenly from the shoulders, the lowest near the knees and the highest above the shoulders. "
-                   f"Counting from the bottom up on his right (your left): {listing(f['R'])}. On his left: {listing(f['L'])}."])
+                   f"Counting from the bottom up on {'her' if f.get('kind') == 'devi' else 'his'} right (your left): {listing(f['R'])}. On {'her' if f.get('kind') == 'devi' else 'his'} left: {listing(f['L'])}."])
     if f.get('consort'):
         st.append(["The goddess", f"Add {f['consort']}. Draw her about two-thirds of his height, turned slightly towards him."])
     st.append(["Crown and ornaments", "Draw a tall, tapering crown in stacked rings" + (" with a crescent moon" if 'candra' in ' '.join(f['verse']) or 'indu' in ' '.join(f['verse']) or 'śaśi' in ' '.join(f['verse']) else "") + ", then the necklaces, armlets, bracelets, waist belt" + (" and anklets" if f.get('goddess') else ", anklets and the sacred thread across the chest") + "."])
@@ -162,8 +182,8 @@ def details(f):
     if f.get('goddess'):
         d.append(["Arms", "Two arms."])
     else:
-        d.append(["Arms and faces", f"{f['arms']} arms, {f.get('faces', 1)} face{'s' if f.get('faces', 1) > 1 else ''}" + (f", {2 * f.get('faces', 1)} eyes" if f.get('faces', 1) > 1 else "") + "."] if f.get('kind') == 'male' else ["Arms and faces", f"{f['arms']} arms, " + {1: 'one elephant face', 2: 'two elephant faces', 3: 'three elephant faces', 4: 'four elephant faces', 5: 'five elephant faces'}[f.get('faces', 1)] + ('' if not f.get('faceNote') else f" ({f['faceNote']})") + "."])
-    if f.get('vehicle'): d.append(["Vāhana", {'mouse': 'A mouse (mūṣika).', 'lion': 'A lion (siṃha).', 'peacock': 'A peacock (mayūra).', 'elephant': 'An elephant (gaja).'}[f['vehicle']]])
+        d.append(["Arms and faces", f"{f['arms']} arms, {f.get('faces', 1)} face{'s' if f.get('faces', 1) > 1 else ''}" + (", three eyes in each" if f.get('trinetra') else (f", {2 * f.get('faces', 1)} eyes" if f.get('faces', 1) > 1 else "")) + "."] if f.get('kind') in ('male', 'devi') else ["Arms and faces", f"{f['arms']} arms, " + {1: 'one elephant face', 2: 'two elephant faces', 3: 'three elephant faces', 4: 'four elephant faces', 5: 'five elephant faces'}[f.get('faces', 1)] + ('' if not f.get('faceNote') else f" ({f['faceNote']})") + "."])
+    if f.get('vehicle'): d.append(["Vāhana", {'mouse': 'A mouse (mūṣika).', 'lion': 'A lion (siṃha).', 'peacock': 'A peacock (mayūra).', 'elephant': 'An elephant (gaja).'}.get(f['vehicle'], f['vehicle'][0].upper() + f['vehicle'][1:] + '.')])
     if f.get('consort'): d.append(["Companion", f['consort'][0].upper() + f['consort'][1:] + "."])
     d.append(["Colour", (f"The book does not name a body colour; {BODY[f['body']][0].lower()} is the traditional choice." if f.get('bodySource') == 'custom' else f"The book gives the body colour as {BODY[f['body']][0].lower()}.")])
     if f.get('note'): d.append(["Note", f['note']])
@@ -196,10 +216,12 @@ def make_entry(f, e, section, proportion=None, default_video=None, img_prefix=No
         'speech': [{'te': re.sub(r'[।॥]', '', t).strip(), 'hi': re.sub(r'[।॥]', '', deva(t)).strip(), 'en': roman(l.replace('|', ''))} for t, l in zip(tel, lines)],
         'meaning': f['meaning'],
         'words': [[deva(te(w)), syll(w), m, te(w), deva(te(w)), roman(w)] for w, m in (x.split('=') for x in f['words'].split(';'))],
-        'handsNote': ("The book describes her hands as follows." if f.get('goddess') else "The book counts the hands from the bottom up, starting on the god's own right side. In the picture, his right side is on your left.") + (" " + f['extra'] if f.get('extra') else ""),
+        'handsNote': ("The book describes her hands as follows." if f.get('goddess') else "The book counts the hands from the bottom up, starting on the goddess's own right side. In the picture, her right side is on your left." if f.get('kind') == 'devi' else "The book counts the hands from the bottom up, starting on the god's own right side. In the picture, his right side is on your left.") + (" " + f['extra'] if f.get('extra') else ""),
         'hands': hands(f), 'steps': steps(f), 'details': details(f), 'palette': palette(f),
     }
-    if f.get('goddess'): entry['goddessForm'] = True
+    if f.get('goddess') or f.get('kind') == 'devi': entry['goddessForm'] = True
+    if f.get('excerpt'): entry['verseNote'] = f['excerpt']
+    if f.get('note'): entry['details'].append(['Note', f['note']]) if not any(x[0] == 'Note' for x in entry['details']) else None
     if f.get('bodySource') == 'custom':
         entry['colourNote'] = f"The book does not name a body colour for this form; {BODY[f['body']][0].lower()} is the traditional choice. Fill the large areas first, then the objects in the hands, and finish with the gold ornaments."
     else:

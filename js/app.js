@@ -87,7 +87,7 @@ function renderForm(f) {
     <section class="panel chant"><div class="cgrid">
       <div>
         <div class="verse" id="verse" lang="sa"></div>
-        <p class="mean"><b>Meaning:</b> ${esc(f.meaning)}</p>
+        <p class="mean"><b>Meaning:</b> ${esc(f.meaning)}</p>${f.verseNote ? `<p class="note">${esc(f.verseNote)}</p>` : ""}
       </div>
       <div id="ctrlBox"${hasVid ? "" : ' class="tts"'}>
         ${hasVid ? `<div class="player"><iframe id="yt" src="https://www.youtube.com/embed/${esc(V.youtube)}?enablejsapi=1&playsinline=1&rel=0${vStart ? "&start=" + Math.floor(vStart) : ""}&origin=${encodeURIComponent(location.origin)}" title="${esc(V.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>` : ""}
