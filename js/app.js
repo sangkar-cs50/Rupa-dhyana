@@ -33,10 +33,9 @@ const utter = (t, rate) => { const u = new SpeechSynthesisUtterance(t); if (voic
 let ytPromise = null;
 const loadYT = () => ytPromise || (ytPromise = new Promise((res, rej) => {
   if (window.YT && window.YT.Player) return res(window.YT);
-  const t = setTimeout(() => rej(new Error("timeout")), 8000);
-  window.onYouTubeIframeAPIReady = () => { clearTimeout(t); res(window.YT); };
+  window.onYouTubeIframeAPIReady = () => res(window.YT);
   const s = document.createElement("script"); s.src = "https://www.youtube.com/iframe_api";
-  s.onerror = () => { clearTimeout(t); rej(new Error("blocked")); };
+  s.onerror = () => { ytPromise = null; rej(new Error("blocked")); };
   document.head.appendChild(s);
 }));
 
@@ -80,7 +79,7 @@ function renderForm(f) {
         <p class="mean"><b>Meaning:</b> ${esc(f.meaning)}</p>
       </div>
       <div id="ctrlBox">
-        <div class="player"><div id="yt"></div></div>
+        <div class="player"><iframe id="yt" src="https://www.youtube.com/embed/${esc(f.video.youtube)}?enablejsapi=1&playsinline=1&rel=0${f.video.start ? "&start=" + (+f.video.start) : ""}${f.video.end ? "&end=" + (+f.video.end) : ""}&origin=${encodeURIComponent(location.origin)}" title="${esc(f.video.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
         <div class="ctrl">
           <div class="play"><button class="big" id="playBtn">▶ Chant</button><button class="stop" id="resetBtn">Reset</button></div>
           <label for="reps">Repeat</label>
@@ -197,7 +196,7 @@ function renderForm(f) {
   const hiLine = j => document.querySelectorAll(".seg").forEach(s => s.classList.toggle("on", +s.dataset.i === j));
   const toTTS = why => {
     if (mode === "tts" || !$("ctrlBox")) return; mode = "tts"; $("ctrlBox").classList.add("tts");
-    $("pnote").innerHTML = `${esc(why)} Your device's voice will chant instead. You can still <a href="https://www.youtube.com/watch?v=${esc(f.video.youtube)}" target="_blank" rel="noopener">watch the video on YouTube</a>.`;
+    $("pnote").innerHTML = `${esc(why)} If the video above doesn't play, the Chant button uses your device's voice instead. You can also <a href="https://www.youtube.com/watch?v=${esc(f.video.youtube)}" target="_blank" rel="noopener">watch the video on YouTube</a>.`;
   };
   const finishOne = () => { n++; setCount(); if (n >= reps) { stop(); return false; } return true; };
   const speakLine = j => {
@@ -214,11 +213,9 @@ function renderForm(f) {
   loadYT().then(YT => {
     if (!$("yt")) return;
     yt = new YT.Player("yt", {
-      videoId: f.video.youtube,
-      playerVars: Object.assign({ playsinline: 1, rel: 0 }, st ? { start: st } : {}, en ? { end: en } : {}),
       events: {
         onReady: () => { ytReady = true; },
-        onError: () => toTTS("This video can't be played here."),
+        onError: e => { $("pnote").innerHTML = `YouTube reported a problem playing this video (code ${+e.data}). Try the play button on the video itself, or <a href="https://www.youtube.com/watch?v=${esc(f.video.youtube)}" target="_blank" rel="noopener">open it on YouTube</a>.`; },
         onStateChange: e => { if (e.data === 0 && run && finishOne()) { yt.seekTo(st, true); yt.playVideo(); } }
       }
     });
@@ -226,7 +223,10 @@ function renderForm(f) {
   $("playBtn").addEventListener("click", () => {
     if (run) { stop(); return; }
     run = true; n = 0; setCount(); $("playBtn").textContent = "■ Stop";
-    if (mode === "yt") { if (!ytReady) { stop(); $("pnote").textContent = "The video is still loading. Try again in a moment."; return; } yt.seekTo(st, true); yt.playVideo(); }
+    if (mode === "yt") {
+      if (ytReady) { yt.seekTo(st, true); yt.playVideo(); }
+      else { try { $("yt").contentWindow.postMessage(JSON.stringify({ event: "command", func: "playVideo", args: [] }), "*"); } catch (e) {} stop(); $("pnote").textContent = "The video controls are still loading, so it will play once without repeating. Tap Chant again in a moment to use the repeat count."; }
+    }
     else if (synth) { synth.cancel(); speakLine(0); } else stop();
   });
   $("resetBtn").addEventListener("click", () => { stop(); n = 0; setCount(); });
