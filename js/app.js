@@ -79,7 +79,7 @@ function renderForm(f) {
         <p class="mean"><b>Meaning:</b> ${esc(f.meaning)}</p>
       </div>
       <div id="ctrlBox">
-        <div class="player"><iframe id="yt" src="https://www.youtube.com/embed/${esc(f.video.youtube)}?enablejsapi=1&playsinline=1&rel=0${f.video.start ? "&start=" + (+f.video.start) : ""}${f.video.end ? "&end=" + (+f.video.end) : ""}&origin=${encodeURIComponent(location.origin)}" title="${esc(f.video.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+        <div class="player"><iframe id="yt" src="https://www.youtube.com/embed/${esc(f.video.youtube)}?enablejsapi=1&playsinline=1&rel=0${f.video.start ? "&start=" + (+f.video.start) : ""}&origin=${encodeURIComponent(location.origin)}" title="${esc(f.video.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
         <div class="ctrl">
           <div class="play"><button class="big" id="playBtn">▶ Chant</button><button class="stop" id="resetBtn">Reset</button></div>
           <label for="reps">Repeat</label>
@@ -228,10 +228,15 @@ function renderForm(f) {
   }).catch(() => toTTS("The video player couldn't load."));
   /* one recitation = start..end of the video; loop it the chosen number of times */
   let looping = false;
-  const loopNext = () => { if (looping) return; looping = true; if (finishOne()) { yt.seekTo(st, true); yt.playVideo(); } setTimeout(() => { looping = false; }, 600); };
+  // Jump back while the video is still playing, so it never pauses (phones won't restart a paused video from script).
+  const loopNext = () => {
+    if (looping) return; looping = true; setTimeout(() => { looping = false; }, 700);
+    if (!finishOne()) { try { yt.seekTo(st, true); } catch (e) {} return; }
+    try { yt.seekTo(st, true); const ps = yt.getPlayerState(); if (ps === 0 || ps === 2) yt.playVideo(); } catch (e) {}
+  };
   const tick = setInterval(() => {
     if (!ytReady || !en || mode !== "yt") return;
-    try { if (yt.getPlayerState() === 1 && yt.getCurrentTime() >= en - 0.15) { if (run) loopNext(); else { yt.pauseVideo(); yt.seekTo(st, true); } } } catch (e) {}
+    try { if (yt.getPlayerState() === 1 && yt.getCurrentTime() >= en - 0.25) { if (run) loopNext(); else { yt.pauseVideo(); yt.seekTo(st, true); } } } catch (e) {}
   }, 150);
   cleanup.push(() => clearInterval(tick));
   $("playBtn").addEventListener("click", () => {
