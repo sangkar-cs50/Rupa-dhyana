@@ -58,8 +58,13 @@ function renderForm(f) {
     return;
   }
 
-  const im = f.images, [aw, ah] = im.drawingRatio, prop = DATA.proportions[im.proportion];
-  app.innerHTML = `
+  const im = f.images || {}, [aw, ah] = im.drawingRatio || [3, 4], prop = DATA.proportions[im.proportion];
+  const vnote = f.video.shared
+    ? `This form doesn't have its own video yet, so this is the <a href="https://www.youtube.com/watch?v=${esc(f.video.youtube)}" target="_blank" rel="noopener">recording of all 32 verses</a>. Find ${esc(f.name.iast)} in it.`
+    : f.video.end
+      ? `Chanting video: <a href="https://www.youtube.com/watch?v=${esc(f.video.youtube)}" target="_blank" rel="noopener">${esc(f.video.title)} on YouTube</a>. Each repeat plays one recitation.`
+      : `Chanting video: <a href="https://www.youtube.com/watch?v=${esc(f.video.youtube)}" target="_blank" rel="noopener">${esc(f.video.title)} on YouTube</a>. Times for one recitation aren't set yet, so each repeat plays the whole video.`;
+  app.innerHTML = `${im.drawing ? `
   <section class="page" aria-label="Drawing">
     <div class="fig" style="--ar:${aw / ah};--arw:${aw};--arh:${ah}">
       <img src="${esc(im.drawing)}" alt="Line drawing of ${esc(f.name.iast)} from the book">
@@ -71,7 +76,7 @@ function renderForm(f) {
       <span class="gctl"><button class="chip step" data-g="r-" aria-label="Fewer rows">−</button><span class="gsize"><b id="gRows"></b>rows</span><button class="chip step" data-g="r+" aria-label="More rows">+</button></span>
     </div>
     <p class="hint">Swipe or use ‹ › to move between forms</p>
-  </section>
+  </section>` : ""}
   <main class="wrap">
     ${title}
     <section class="panel chant"><div class="cgrid">
@@ -88,7 +93,7 @@ function renderForm(f) {
           <span class="vonly"><label for="voiceSel">Voice</label><select id="voiceSel"></select><label for="rate">Pace</label><input type="range" id="rate" min="0.4" max="1.1" step="0.05" value="0.65"></span>
           <div class="count"><b id="cnt">0</b><span id="cntTxt"></span></div>
         </div>
-        <p class="note" id="pnote">Chanting video: <a href="https://www.youtube.com/watch?v=${esc(f.video.youtube)}" target="_blank" rel="noopener">${esc(f.video.title)} on YouTube</a>. It plays again from the start until the repeat count is reached.</p>
+        <p class="note" id="pnote">${vnote}</p>
       </div>
     </div></section>
 
@@ -106,13 +111,13 @@ function renderForm(f) {
     </section>
 
     <section class="sec">
-      <h2>What he holds</h2>
+      <h2>${f.goddessForm ? "What she holds" : "What he holds"}</h2>
       <p class="lede">${esc(f.handsNote)}</p>
       <div class="hands">${f.hands.map(h => `<div class="panel hand"><i class="dot" style="background:${esc(h[2])}"></i><div><b>${esc(h[1])}</b><span>${esc(h[0])} · ${esc(h[3])}</span></div></div>`).join("")}</div>
     </section>
 
     <section class="sec">
-      <h2>How to draw him</h2>
+      <h2>${f.goddessForm ? "How to draw her" : "How to draw him"}</h2>
       <p class="lede">Work from big shapes to small details, the way a sthapati blocks out a mūrti. Copy the drawing above square by square using the grid, and tick off each step as you go.</p>
       <div class="prog"><i id="progBar"></i></div>
       <ol class="steps" id="steps"></ol>
@@ -135,7 +140,7 @@ function renderForm(f) {
     <section class="sec">
       <h2>Colour guide</h2>
       <p class="lede">${esc(f.colourNote)}</p>
-      <div class="colour">
+      <div class="colour${im.coloured ? "" : " solo"}">
         ${im.coloured ? `<figure><img src="${esc(im.coloured)}" alt="${esc(f.name.iast)} drawing coloured in with the guide's colours" loading="lazy"><figcaption>A quick digital colouring of the book's drawing, to show how the colours sit together.</figcaption></figure>` : ""}
         <div>
           <div class="pal">${f.palette.map(p => `<div class="panel sw"><i style="background:${esc(p[1])}"></i><div><b>${esc(p[0])}</b><small>${esc(p[2])}</small><code>${esc(p[1])}</code> <span class="tag">${esc(p[3])}</span></div></div>`).join("")}</div>
@@ -157,13 +162,13 @@ function renderForm(f) {
     $("gridBtn").setAttribute("aria-pressed", gridOn);
     document.querySelectorAll("[data-g]").forEach(b => { const g = b.dataset.g, v = g[0] === "c" ? cols : rows; b.disabled = g[1] === "-" ? v <= 1 : v >= 40; });
   };
-  const gridObs = new ResizeObserver(drawGrid); gridObs.observe($("grid")); cleanup.push(() => gridObs.disconnect());
+  if ($("grid")) { const gridObs = new ResizeObserver(drawGrid); gridObs.observe($("grid")); cleanup.push(() => gridObs.disconnect()); }
   document.querySelectorAll("[data-g]").forEach(b => b.addEventListener("click", () => {
     const g = b.dataset.g, d = g[1] === "+" ? 1 : -1;
     if (g[0] === "c") cols = Math.max(1, Math.min(40, cols + d)); else rows = Math.max(1, Math.min(40, rows + d));
     gridOn = true; store.set("rd-cols", cols); store.set("rd-rows", rows); store.set("rd-grid", true); drawGrid();
   }));
-  $("gridBtn").addEventListener("click", () => { gridOn = !gridOn; store.set("rd-grid", gridOn); drawGrid(); });
+  if ($("gridBtn")) $("gridBtn").addEventListener("click", () => { gridOn = !gridOn; store.set("rd-grid", gridOn); drawGrid(); });
 
   /* verse, in Telugu script */
   $("verse").className = "verse te";

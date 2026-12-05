@@ -159,3 +159,5 @@ h1.tel{font-size:clamp(30px,6vw,42px)}
 .land .iast{font-size:20px;margin:2px 0 0}
 .titlebar .iast{font-size:21px;margin:2px 0 0}
 .soonpage .iast{font-size:22px;margin-top:2px}
+.colour.solo{grid-template-columns:1fr}
+.verse .seg{overflow-wrap:anywhere}
