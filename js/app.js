@@ -1,0 +1,281 @@
+{
+/* Rūpa Dhyāna web app: one shell, every form drawn from data/forms.json */
+const $ = id => document.getElementById(id);
+const app = $("app");
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const nb = s => String(s).replace(/ (।|॥|\|\|?)$/, " $1");
+const store = {
+  get: (k, d) => { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+};
+let DATA = null, cleanup = [];
+
+/* ---------- speech (device voice) ---------- */
+const synth = window.speechSynthesis;
+let voice = null, voices = [];
+const rank = v => { const l = (v.lang || "").toLowerCase(); return l.startsWith("te") ? 0 : l.startsWith("kn") ? 1 : l.startsWith("ml") ? 2 : l.startsWith("sa") ? 3 : l.startsWith("hi") ? 4 : /^(mr|ne)/.test(l) ? 5 : /^en.in/.test(l) ? 6 : 9; };
+const fam = v => { const l = (v?.lang || "").toLowerCase(); return l.startsWith("te") ? "te" : l.startsWith("kn") ? "kn" : l.startsWith("ml") ? "ml" : l.startsWith("en") ? "en" : "hi"; };
+const shift = (s, d) => [...s].map(c => { const k = c.codePointAt(0); return k >= 0x0C00 && k <= 0x0C7F ? String.fromCodePoint(k + d) : c; }).join("");
+const textFor = (te, hi, en) => { const f = fam(voice); return f === "te" ? te : f === "kn" ? shift(te, 0x80) : f === "ml" ? shift(te, 0x100) : f === "en" ? en : hi; };
+const loadVoices = () => {
+  if (!synth) return;
+  voices = synth.getVoices().filter(v => rank(v) < 9).sort((a, b) => rank(a) - rank(b));
+  const saved = store.get("rd-voice", "");
+  let i = voices.findIndex(v => v.voiceURI === saved); if (i < 0) i = 0;
+  voice = voices[i] || null;
+  const sel = $("voiceSel");
+  if (sel) { sel.innerHTML = voices.length ? voices.map((v, j) => `<option value="${j}">${esc(v.name)} (${esc(v.lang)})</option>`).join("") : `<option value="">Default voice</option>`; if (voices.length) sel.value = i; }
+};
+if (synth) { loadVoices(); synth.onvoiceschanged = loadVoices; }
+const utter = (t, rate) => { const u = new SpeechSynthesisUtterance(t); if (voice) { u.voice = voice; u.lang = voice.lang; } else u.lang = "hi-IN"; u.rate = rate; u.pitch = .9; return u; };
+
+/* ---------- YouTube API, loaded once ---------- */
+let ytPromise = null;
+const loadYT = () => ytPromise || (ytPromise = new Promise((res, rej) => {
+  if (window.YT && window.YT.Player) return res(window.YT);
+  const t = setTimeout(() => rej(new Error("timeout")), 8000);
+  window.onYouTubeIframeAPIReady = () => { clearTimeout(t); res(window.YT); };
+  const s = document.createElement("script"); s.src = "https://www.youtube.com/iframe_api";
+  s.onerror = () => { clearTimeout(t); rej(new Error("blocked")); };
+  document.head.appendChild(s);
+}));
+
+/* ---------- detail ---------- */
+function renderForm(f) {
+  document.title = `${f.name.iast} · Rūpa Dhyāna`;
+  const title = `<div class="titlebar"><div><h1>${esc(f.name.iast)}</h1><p>${esc(f.tagline || f.name.en)} · book page ${f.bookPage}</p></div></div>`;
+
+  if (f.status !== "complete") {
+    const v = f.video || (DATA.sections.find(x => x.id === f.section) || {}).video;
+    app.innerHTML = `<section class="soonpage">
+      <span class="no">${f.no}</span>
+      <h1>${esc(f.name.iast)}</h1>
+      <span class="te">${esc(f.name.te)}</span>
+      <p>${esc(f.name.en)}. Coming soon: the verse, drawing and colour guide are on page ${f.bookPage} of the book.</p>
+      ${v ? `<a class="chip" href="https://www.youtube.com/watch?v=${esc(v.youtube)}" target="_blank" rel="noopener">▶ Hear it chanted</a>` : ""}
+      <p class="hint">Swipe or use ‹ › to move between forms</p>
+    </section>`;
+    return;
+  }
+
+  const im = f.images, [aw, ah] = im.drawingRatio, prop = DATA.proportions[im.proportion];
+  app.innerHTML = `
+  <section class="page" aria-label="Drawing">
+    <div class="fig" style="--ar:${aw / ah};--arw:${aw};--arh:${ah}">
+      <img src="${esc(im.drawing)}" alt="Line drawing of ${esc(f.name.iast)} from the book">
+      <svg id="grid" aria-hidden="true"></svg>
+    </div>
+    <div class="gbar">
+      <button class="chip" id="gridBtn">Grid</button>
+      <span class="gctl"><button class="chip step" data-g="c-" aria-label="Fewer columns">−</button><span class="gsize"><b id="gCols"></b>columns</span><button class="chip step" data-g="c+" aria-label="More columns">+</button></span>
+      <span class="gctl"><button class="chip step" data-g="r-" aria-label="Fewer rows">−</button><span class="gsize"><b id="gRows"></b>rows</span><button class="chip step" data-g="r+" aria-label="More rows">+</button></span>
+    </div>
+    <p class="hint">Swipe or use ‹ › to move between forms</p>
+  </section>
+  <main class="wrap">
+    ${title}
+    <section class="panel chant"><div class="cgrid">
+      <div>
+        <div class="tabs">
+          <button class="chip" data-s="de">देवनागरी</button>
+          <button class="chip" data-s="te" style="font-family:'Noto Sans Telugu'">తెలుగు</button>
+          <button class="chip" data-s="la">Roman</button>
+        </div>
+        <div class="verse" id="verse" lang="sa"></div>
+        <p class="mean"><b>Meaning:</b> ${esc(f.meaning)}</p>
+      </div>
+      <div id="ctrlBox">
+        <div class="player"><div id="yt"></div></div>
+        <div class="ctrl">
+          <div class="play"><button class="big" id="playBtn">▶ Chant</button><button class="stop" id="resetBtn">Reset</button></div>
+          <label for="reps">Repeat</label>
+          <select id="reps">${[1, 3, 11, 21, 108].map(n => `<option${n === store.get("rd-reps", 3) ? " selected" : ""}>${n}</option>`).join("")}</select>
+          <span class="vonly"><label for="voiceSel">Voice</label><select id="voiceSel"></select><label for="rate">Pace</label><input type="range" id="rate" min="0.4" max="1.1" step="0.05" value="0.65"></span>
+          <div class="count"><b id="cnt">0</b><span id="cntTxt"></span></div>
+        </div>
+        <p class="note" id="pnote">Chanting video: <a href="https://www.youtube.com/watch?v=${esc(f.video.youtube)}" target="_blank" rel="noopener">${esc(f.video.title)} on YouTube</a>. It plays again from the start until the repeat count is reached.</p>
+      </div>
+    </div></section>
+
+    <section class="sec">
+      <h2>Say it word by word</h2>
+      <p class="lede">Each word is split into syllables. Tap a word to hear your device's voice say it, then copy the chanter in the video.</p>
+      <div class="words" id="words">${f.words.map((w, j) => `<button class="word" data-w="${j}"><span class="dv">${esc(w[0])}</span><span class="sy">${esc(w[1])}</span><span class="mn">${esc(w[2])}</span></button>`).join("")}</div>
+      <ul class="tips">
+        <li><b>Keep every vowel.</b> Short final vowels are spoken in Sanskrit, so don't clip the ends of words.</li>
+        <li><b>Long vowels (ā, ī, ū)</b> are held twice as long as short ones.</li>
+        <li><b>ṣ and ṇ</b> are said with the tongue curled back.</li>
+        <li><b>bh, dh, th</b> are breathy, with a puff of air. They are not the "th" of English "the".</li>
+        <li><b>c</b> is always "ch". A final <b>m</b> closes the lips gently.</li>
+      </ul>
+    </section>
+
+    <section class="sec">
+      <h2>What he holds</h2>
+      <p class="lede">${esc(f.handsNote)}</p>
+      <div class="hands">${f.hands.map(h => `<div class="panel hand"><i class="dot" style="background:${esc(h[2])}"></i><div><b>${esc(h[1])}</b><span>${esc(h[0])} · ${esc(h[3])}</span></div></div>`).join("")}</div>
+    </section>
+
+    <section class="sec">
+      <h2>How to draw him</h2>
+      <p class="lede">Work from big shapes to small details, the way a sthapati blocks out a mūrti. Copy the drawing above square by square using the grid, and tick off each step as you go.</p>
+      <div class="prog"><i id="progBar"></i></div>
+      <ol class="steps" id="steps"></ol>
+    </section>
+
+    ${prop ? `<section class="sec">
+      <h2>Proportions</h2>
+      <p class="lede">${esc(prop.intro)} (Book page ${prop.bookPage}.)</p>
+      <div class="prop">
+        <figure><img src="${esc(prop.image)}" alt="${esc(prop.title)}" loading="lazy"><figcaption>${esc(prop.title)}</figcaption></figure>
+        <ul>${prop.tips.map(t => `<li><b>${esc(t[0])}</b> ${esc(t[1])}</li>`).join("")}</ul>
+      </div>
+    </section>` : ""}
+
+    <section class="sec">
+      <h2>Other details</h2>
+      <div class="facts">${f.details.map(d => `<div class="panel"><b>${esc(d[0])}</b>${esc(d[1])}</div>`).join("")}</div>
+    </section>
+
+    <section class="sec">
+      <h2>Colour guide</h2>
+      <p class="lede">${esc(f.colourNote)}</p>
+      <div class="colour">
+        ${im.coloured ? `<figure><img src="${esc(im.coloured)}" alt="${esc(f.name.iast)} drawing coloured in with the guide's colours" loading="lazy"><figcaption>A quick digital colouring of the book's drawing, to show how the colours sit together.</figcaption></figure>` : ""}
+        <div>
+          <div class="pal">${f.palette.map(p => `<div class="panel sw"><i style="background:${esc(p[1])}"></i><div><b>${esc(p[0])}</b><small>${esc(p[2])}</small><code>${esc(p[1])}</code> <span class="tag">${esc(p[3])}</span></div></div>`).join("")}</div>
+          <p class="note"><span class="tag">book</span> stated in the verse or the book's note · <span class="tag">custom</span> traditional choice, free to adapt</p>
+        </div>
+      </div>
+    </section>
+  </main>`;
+
+  /* grid: columns and rows set separately */
+  let cols = store.get("rd-cols", 8), rows = store.get("rd-rows", 12), gridOn = store.get("rd-grid", true);
+  const drawGrid = () => {
+    const s = $("grid"); if (!s) return; const W = s.clientWidth, H = s.clientHeight; if (!W) return;
+    const cw = W / cols, rh = H / rows; let p = "";
+    for (let k = 1; k < cols; k++) p += `M${(k * cw).toFixed(1)} 0V${H}`;
+    for (let k = 1; k < rows; k++) p += `M0 ${(k * rh).toFixed(1)}H${W}`;
+    s.innerHTML = gridOn ? `<path d="${p}" stroke="#c8341b" stroke-opacity=".55" stroke-width="1" fill="none"/><rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" stroke="#c8341b" stroke-opacity=".55" fill="none"/>` : "";
+    $("gCols").textContent = cols; $("gRows").textContent = rows;
+    $("gridBtn").setAttribute("aria-pressed", gridOn);
+    document.querySelectorAll("[data-g]").forEach(b => { const g = b.dataset.g, v = g[0] === "c" ? cols : rows; b.disabled = g[1] === "-" ? v <= 1 : v >= 40; });
+  };
+  const gridObs = new ResizeObserver(drawGrid); gridObs.observe($("grid")); cleanup.push(() => gridObs.disconnect());
+  document.querySelectorAll("[data-g]").forEach(b => b.addEventListener("click", () => {
+    const g = b.dataset.g, d = g[1] === "+" ? 1 : -1;
+    if (g[0] === "c") cols = Math.max(1, Math.min(40, cols + d)); else rows = Math.max(1, Math.min(40, rows + d));
+    gridOn = true; store.set("rd-cols", cols); store.set("rd-rows", rows); store.set("rd-grid", true); drawGrid();
+  }));
+  $("gridBtn").addEventListener("click", () => { gridOn = !gridOn; store.set("rd-grid", gridOn); drawGrid(); });
+
+  /* verse */
+  let script = store.get("rd-script", "de");
+  const renderVerse = () => {
+    $("verse").className = "verse " + script;
+    $("verse").innerHTML = f.verse[script].map((l, j) => `<span class="seg" data-i="${j}">${esc(nb(l))}</span>`).join("");
+    document.querySelectorAll(".tabs .chip").forEach(x => x.setAttribute("aria-pressed", x.dataset.s === script));
+  };
+  renderVerse();
+  document.querySelectorAll(".tabs .chip").forEach(b => b.addEventListener("click", () => { script = b.dataset.s; store.set("rd-script", script); renderVerse(); }));
+
+  /* steps */
+  const sk = "rd-steps-" + f.id; let done = store.get(sk, []);
+  const renderSteps = () => {
+    $("steps").innerHTML = f.steps.map((s, j) => `<li class="panel${done.includes(j) ? " done" : ""}"><b>${esc(s[0])}</b><p>${esc(s[1])}</p><button data-i="${j}">${done.includes(j) ? "Undo" : "Mark done"}</button></li>`).join("");
+    $("progBar").style.width = (done.length / f.steps.length * 100) + "%";
+  };
+  renderSteps();
+  $("steps").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; const j = +b.dataset.i; done = done.includes(j) ? done.filter(x => x !== j) : [...done, j]; store.set(sk, done); renderSteps(); });
+
+  /* voice controls */
+  loadVoices();
+  $("voiceSel").addEventListener("change", e => { voice = voices[+e.target.value] || null; store.set("rd-voice", voice ? voice.voiceURI : ""); });
+  $("words").addEventListener("click", e => {
+    const b = e.target.closest(".word"); if (!b || !synth) return; const w = f.words[+b.dataset.w];
+    if (run) stop(); synth.cancel();
+    document.querySelectorAll(".word").forEach(x => x.classList.toggle("on", x === b));
+    const u = utter(textFor(w[3], w[4], w[5]), .65); u.onend = () => b.classList.remove("on"); synth.speak(u);
+  });
+
+  /* chant: YouTube video on repeat, device voice as fallback */
+  let yt = null, ytReady = false, mode = "yt", run = false, reps = store.get("rd-reps", 3), n = 0;
+  const st = f.video.start || 0, en = f.video.end || 0;
+  const setCount = () => { $("cnt").textContent = n; $("cntTxt").textContent = `of ${reps} recitation${reps > 1 ? "s" : ""}`; };
+  setCount();
+  $("reps").addEventListener("change", e => { reps = +e.target.value; store.set("rd-reps", reps); setCount(); });
+  const hiLine = j => document.querySelectorAll(".seg").forEach(s => s.classList.toggle("on", +s.dataset.i === j));
+  const toTTS = why => {
+    if (mode === "tts" || !$("ctrlBox")) return; mode = "tts"; $("ctrlBox").classList.add("tts");
+    $("pnote").innerHTML = `${esc(why)} Your device's voice will chant instead. You can still <a href="https://www.youtube.com/watch?v=${esc(f.video.youtube)}" target="_blank" rel="noopener">watch the video on YouTube</a>.`;
+  };
+  const finishOne = () => { n++; setCount(); if (n >= reps) { stop(); return false; } return true; };
+  const speakLine = j => {
+    if (!run) return;
+    if (j >= f.speech.length) { if (finishOne()) setTimeout(() => speakLine(0), 900); return; }
+    const L = f.speech[j], u = utter(textFor(L.te, L.hi, L.en), +$("rate").value);
+    u.onstart = () => hiLine(j); u.onend = () => setTimeout(() => speakLine(j + 1), 350); u.onerror = () => stop(); synth.speak(u);
+  };
+  function stop() {
+    run = false; if (synth) synth.cancel();
+    if (yt && ytReady && mode === "yt") { try { yt.pauseVideo(); } catch (e) {} }
+    hiLine(-1); if ($("playBtn")) $("playBtn").textContent = "▶ Chant";
+  }
+  loadYT().then(YT => {
+    if (!$("yt")) return;
+    yt = new YT.Player("yt", {
+      videoId: f.video.youtube,
+      playerVars: Object.assign({ playsinline: 1, rel: 0 }, st ? { start: st } : {}, en ? { end: en } : {}),
+      events: {
+        onReady: () => { ytReady = true; },
+        onError: () => toTTS("This video can't be played here."),
+        onStateChange: e => { if (e.data === 0 && run && finishOne()) { yt.seekTo(st, true); yt.playVideo(); } }
+      }
+    });
+  }).catch(() => toTTS("The video player couldn't load."));
+  $("playBtn").addEventListener("click", () => {
+    if (run) { stop(); return; }
+    run = true; n = 0; setCount(); $("playBtn").textContent = "■ Stop";
+    if (mode === "yt") { if (!ytReady) { stop(); $("pnote").textContent = "The video is still loading. Try again in a moment."; return; } yt.seekTo(st, true); yt.playVideo(); }
+    else if (synth) { synth.cancel(); speakLine(0); } else stop();
+  });
+  $("resetBtn").addEventListener("click", () => { stop(); n = 0; setCount(); });
+  cleanup.push(() => { stop(); try { yt && yt.destroy(); } catch (e) {} });
+}
+
+/* ---------- router: one form at a time ---------- */
+let curIdx = -1;
+function route() {
+  cleanup.forEach(fn => fn()); cleanup = [];
+  let i = DATA.forms.findIndex(x => x.id === location.hash.slice(1));
+  if (i < 0) i = Math.max(0, DATA.forms.findIndex(x => x.id === store.get("rd-last", "")));
+  const f = DATA.forms[i], prev = DATA.forms[i - 1], next = DATA.forms[i + 1];
+  store.set("rd-last", f.id);
+  $("barName").textContent = f.name.iast;
+  $("barPos").textContent = `${i + 1} / ${DATA.forms.length}`;
+  [["prevBtn", prev], ["nextBtn", next]].forEach(([id, g]) => { const a = $(id); a.href = g ? "#" + g.id : "#" + f.id; a.setAttribute("aria-disabled", !g); });
+  app.classList.remove("in-next", "in-prev"); void app.offsetWidth;
+  if (curIdx >= 0 && curIdx !== i) app.classList.add(i > curIdx ? "in-next" : "in-prev");
+  curIdx = i;
+  renderForm(f);
+  window.scrollTo(0, 0);
+}
+const go = d => { const g = DATA && DATA.forms[curIdx + d]; if (g) location.hash = g.id; };
+document.addEventListener("keydown", e => { if (e.target.closest("input,select,textarea")) return; if (e.key === "ArrowLeft") go(-1); if (e.key === "ArrowRight") go(1); });
+let sx = 0, sy = 0, st0 = 0, swipeOk = false;
+document.addEventListener("touchstart", e => { const t = e.touches[0]; sx = t.clientX; sy = t.clientY; st0 = Date.now(); swipeOk = e.touches.length === 1 && !e.target.closest("input,select,.player"); }, { passive: true });
+document.addEventListener("touchend", e => {
+  if (!swipeOk) return; const t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
+  if (Math.abs(dx) > 70 && Math.abs(dy) < Math.abs(dx) * 0.5 && Date.now() - st0 < 800) go(dx < 0 ? 1 : -1);
+}, { passive: true });
+fetch("data/forms.json").then(r => r.json()).then(d => {
+  DATA = d;
+  $("foot").textContent = `Verses, drawings, proportion charts and iconographic notes come from ${d.book}. Chanting videos are from YouTube. The drawing steps, digital colourings and colour codes are this app's own guidance.`;
+  route(); window.addEventListener("hashchange", route);
+}).catch(() => { app.innerHTML = `<p class="wrap loading">The list of forms couldn't load. Check your connection and reload the page.</p>`; });
+
+if ("serviceWorker" in navigator && location.protocol === "https:") {
+  try { navigator.serviceWorker.register("sw.js").catch(() => {}); } catch (e) {}
+}
+}

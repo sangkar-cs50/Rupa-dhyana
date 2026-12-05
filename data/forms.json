@@ -1,0 +1,125 @@
+{
+  "book": "Rūpa Dhyāna Ratnāvaḷi, ed. S.M. Ganapati Sthapati, trans. Sri Durisheti Venkata Ramacharyulu (Tirumala Tirupati Devasthanams, 2005)",
+  "sections": [
+    {"id": "ganapati", "name": "Gaṇapati", "te": "గణపతి", "count": 32,
+     "video": {"youtube": "1hR8uC7DzDM", "title": "All 32 Gaṇapati dhyāna mantras"}}
+  ],
+  "forms": [
+    {
+      "id": "bala-ganapati", "no": 1, "section": "ganapati", "status": "complete",
+      "name": {"iast": "Bāla Gaṇapati", "te": "బాల గణపతి", "en": "The child Gaṇeśa"},
+      "tagline": "The child Gaṇeśa, red as the rising sun",
+      "bookPage": 2, "drawingNo": 1,
+      "verse": {
+        "de": ["करस्थ-कदली-चूत-पनसेक्षुक-मोदकम् ।", "बालसूर्य-निभं वन्दे देवं बालगणाधिपम् ॥"],
+        "te": ["కరస్థ-కదలీ-చూత-పనసేక్షుక-మోదకమ్ ।", "బాలసూర్య-నిభం వందే దేవం బాలగణాధిపమ్ ॥"],
+        "la": ["karastha-kadalī-cūta-panasekṣuka-modakam |", "bāla-sūrya-nibhaṁ vande devaṁ bāla-gaṇādhipam ||"]
+      },
+      "speech": [
+        {"te": "కరస్థ కదలీ చూత పనసేక్షుక మోదకమ్", "hi": "करस्था कदली चूता पनसेक्षुका मोदकम्", "en": "karastha kadalee choota panasekshuka modakam"},
+        {"te": "బాలసూర్య నిభం వందే దేవం బాలగణాధిపమ్", "hi": "बालसूर्य निभं वन्दे देवं बालगणाधिपम्", "en": "baala soorya nibham vandey devam baala ganaadhipam"}
+      ],
+      "meaning": "I bow to the god Bāla Gaṇādhipa, the child lord of the gaṇas. He glows like the young rising sun, and his hands hold a banana, a mango, a jackfruit, sugarcane and a modaka sweet.",
+      "video": {"youtube": "d3E70tEhCqM", "title": "Bāla Gaṇapati Dhyānam", "start": 0, "end": 0},
+      "words": [
+        ["करस्थ", "ka·ra·stha", "held in the hand", "కరస్థ", "करस्था", "karastha"],
+        ["कदली", "ka·da·lī", "banana", "కదలీ", "कदली", "kadalee"],
+        ["चूत", "chū·ta", "mango", "చూత", "चूता", "choota"],
+        ["पनसेक्षुक", "pa·na·sek·ṣu·ka", "jackfruit + sugarcane", "పనసేక్షుక", "पनसेक्षुका", "panasekshuka"],
+        ["मोदकम्", "mo·da·kam", "the modaka sweet", "మోదకమ్", "मोदकम्", "modakam"],
+        ["बालसूर्य", "bā·la·sūr·ya", "the young, rising sun", "బాలసూర్య", "बालसूर्य", "baala soorya"],
+        ["निभं", "ni·bham", "glowing like", "నిభం", "निभं", "nibham"],
+        ["वन्दे", "van·de", "I bow to", "వందే", "वन्दे", "vandey"],
+        ["देवं", "de·vam", "the god", "దేవం", "देवं", "devam"],
+        ["बालगणाधिपम्", "bā·la·ga·ṇā·dhi·pam", "the child lord of the gaṇas", "బాలగణాధిపమ్", "बालगणाधिपम्", "baala ganaadhipam"]
+      ],
+      "handsNote": "The book counts the hands from the bottom up, starting on the god's own right side. In the picture, his right side is on your left.",
+      "hands": [
+        ["Right, lower", "Mango (cūta)", "#f2a81d", "Golden-yellow with an orange blush"],
+        ["Right, upper", "Banana (kadalī)", "#f5d63c", "Bright yellow; a bunch or a single fruit"],
+        ["Left, lower", "Jackfruit (panasa)", "#8fa83a", "Green-yellow, with a knobbly skin"],
+        ["Left, upper", "Sugarcane (ikṣu)", "#4f8a3a", "Jointed green-purple stalk with a leafy top"],
+        ["Trunk", "Modaka (sweet)", "#f4e3bf", "Pale cream dumpling, or golden like a laddu"]
+      ],
+      "steps": [
+        ["Mark the frame", "Draw a vertical centre line and a box about 4 units wide and 6 tall. The figure is symmetrical about the line, except for the hands and legs."],
+        ["Block the pedestal", "Use the bottom third for a stepped square pīṭha of three or four tiers, each a little narrower than the one below. Leave room at the front for the mouse."],
+        ["Rough in the body", "Draw a large round belly sitting on the top tier, with a smaller oval chest above it. Add the folded leg across the seat and the bent leg resting down the front."],
+        ["Head and ears", "Place a rounded elephant head on the chest, about as wide as the chest. Add broad fan-shaped ears on each side, their lower edges about level with the shoulders."],
+        ["Trunk", "Draw a thick, tapering trunk from between the eyes down over the belly, curling at the tip around the round modaka. Add one tusk if you like (Gaṇeśa is ekadanta)."],
+        ["Four arms", "Draw two upper arms raised at shoulder height and two lower arms resting near the knees. Place the mango and banana on his right (your left), and the jackfruit and sugarcane on his left."],
+        ["Crown and ornaments", "Draw a tall, tapering crown in stacked rings, then the necklaces, armlets, bracelets, waist belt, anklets and the sacred thread across the chest."],
+        ["Mouse and finish", "Draw the little mouse at the front of the pedestal. Ink the final lines, erase the guides, then colour using the guide at the end."]
+      ],
+      "details": [
+        ["Posture", "Seated on a stepped square pedestal (pīṭha), one leg folded and the other bent down."],
+        ["Vāhana", "A small mouse (mūṣika) on the front of the pedestal."],
+        ["Crown", "A tall, tiered karaṇḍa-mukuṭa with jewelled bands."],
+        ["Trunk", "Curls down over the belly and holds the modaka in its tip."],
+        ["Ornaments", "Necklaces, armlets, bracelets, anklets and a waist belt, plus a sacred thread across the chest."],
+        ["Mood", "A child's form: round, soft limbs and a gentle, playful look."]
+      ],
+      "colourNote": "The book gives his body colour as rakta-varṇa (red), like the rising sun (bāla-sūrya). Fill the large areas first, then the objects in his hands, and finish with the gold ornaments.",
+      "palette": [
+        ["Body (skin)", "#d8452b", "Sindūra red, like the dawn sun", "book"],
+        ["Body shading", "#9e2a18", "Deeper red in folds and under the belly", "custom"],
+        ["Crown & jewellery", "#d4a017", "Gold, with red or green gem dots", "custom"],
+        ["Lower garment", "#f0c419", "Yellow silk (pītāmbara)", "custom"],
+        ["Fruits", "#f2a81d", "See ‘What he holds’ for each fruit", "book"],
+        ["Mouse", "#969696", "Soft grey with pink ears", "custom"],
+        ["Pedestal", "#cdb696", "Stone beige, or lotus-pink mouldings", "custom"],
+        ["Halo", "#ffd68c", "Warm saffron glow behind the head", "custom"]
+      ],
+      "images": {
+        "drawing": "images/drawings/bala-ganapati.png", "drawingRatio": [724, 1125],
+        "coloured": "images/coloured/bala-ganapati.jpg",
+        "proportion": "ganapati-panca-tala"
+      }
+    },
+    {"id": "taruna-ganapati", "no": 2, "section": "ganapati", "status": "soon", "name": {"iast": "Taruṇa Gaṇapati", "te": "తరుణ గణపతి", "en": "The youthful Gaṇeśa"}, "bookPage": 2},
+    {"id": "bhakta-ganapati", "no": 3, "section": "ganapati", "status": "soon", "name": {"iast": "Bhakta Gaṇapati", "te": "భక్త గణపతి", "en": "Gaṇeśa dear to devotees"}, "bookPage": 2},
+    {"id": "vira-ganapati", "no": 4, "section": "ganapati", "status": "soon", "name": {"iast": "Vīra Gaṇapati", "te": "వీర గణపతి", "en": "The valiant Gaṇeśa"}, "bookPage": 3},
+    {"id": "shakti-ganapati", "no": 5, "section": "ganapati", "status": "soon", "name": {"iast": "Śakti Gaṇapati", "te": "శక్తి గణపతి", "en": "Gaṇeśa with his Śakti"}, "bookPage": 3},
+    {"id": "dvija-ganapati", "no": 6, "section": "ganapati", "status": "soon", "name": {"iast": "Dvija Gaṇapati", "te": "ద్విజ గణపతి", "en": "The twice-born Gaṇeśa"}, "bookPage": 4},
+    {"id": "siddhi-ganapati", "no": 7, "section": "ganapati", "status": "soon", "name": {"iast": "Siddhi Gaṇapati", "te": "సిద్ధి గణపతి", "en": "Gaṇeśa of accomplishment"}, "bookPage": 4},
+    {"id": "ucchishta-ganapati", "no": 8, "section": "ganapati", "status": "soon", "name": {"iast": "Ucchiṣṭa Gaṇapati", "te": "ఉచ్ఛిష్ట గణపతి", "en": "Ucchiṣṭa Gaṇeśa"}, "bookPage": 5},
+    {"id": "vighna-ganapati", "no": 9, "section": "ganapati", "status": "soon", "name": {"iast": "Vighna Gaṇapati", "te": "విఘ్న గణపతి", "en": "Lord of obstacles"}, "bookPage": 5},
+    {"id": "kshipra-ganapati", "no": 10, "section": "ganapati", "status": "soon", "name": {"iast": "Kṣipra Gaṇapati", "te": "క్షిప్ర గణపతి", "en": "The quick-to-grant Gaṇeśa"}, "bookPage": 6},
+    {"id": "heramba-ganapati", "no": 11, "section": "ganapati", "status": "soon", "name": {"iast": "Heramba Gaṇapati", "te": "హేరంబ గణపతి", "en": "Protector of the weak"}, "bookPage": 6},
+    {"id": "lakshmi-ganapati", "no": 12, "section": "ganapati", "status": "soon", "name": {"iast": "Lakṣmī Gaṇapati", "te": "లక్ష్మీ గణపతి", "en": "Gaṇeśa with Lakṣmī"}, "bookPage": 6},
+    {"id": "maha-ganapati", "no": 13, "section": "ganapati", "status": "soon", "name": {"iast": "Mahā Gaṇapati", "te": "మహా గణపతి", "en": "The great Gaṇeśa"}, "bookPage": 7},
+    {"id": "vijaya-ganapati", "no": 14, "section": "ganapati", "status": "soon", "name": {"iast": "Vijaya Gaṇapati", "te": "విజయ గణపతి", "en": "The victorious Gaṇeśa"}, "bookPage": 8},
+    {"id": "nritta-ganapati", "no": 15, "section": "ganapati", "status": "soon", "name": {"iast": "Nṛtta Gaṇapati", "te": "నృత్త గణపతి", "en": "The dancing Gaṇeśa"}, "bookPage": 8},
+    {"id": "urdhva-ganapati", "no": 16, "section": "ganapati", "status": "soon", "name": {"iast": "Ūrdhva Gaṇapati", "te": "ఊర్ధ్వ గణపతి", "en": "The elevated Gaṇeśa"}, "bookPage": 9},
+    {"id": "ekakshara-ganapati", "no": 17, "section": "ganapati", "status": "soon", "name": {"iast": "Ekākṣara Gaṇapati", "te": "ఏకాక్షర గణపతి", "en": "Gaṇeśa of the single syllable"}, "bookPage": 9},
+    {"id": "vara-ganapati", "no": 18, "section": "ganapati", "status": "soon", "name": {"iast": "Vara Gaṇapati", "te": "వర గణపతి", "en": "The boon-giving Gaṇeśa"}, "bookPage": 10},
+    {"id": "tryakshara-ganapati", "no": 19, "section": "ganapati", "status": "soon", "name": {"iast": "Tryakṣara Gaṇapati", "te": "త్ర్యక్షర గణపతి", "en": "Gaṇeśa of the three syllables"}, "bookPage": 10},
+    {"id": "kshipra-prasada-ganapati", "no": 20, "section": "ganapati", "status": "soon", "name": {"iast": "Kṣipra-prasāda Gaṇapati", "te": "క్షిప్రప్రసాద గణపతి", "en": "The quickly-pleased Gaṇeśa"}, "bookPage": 11},
+    {"id": "haridra-ganapati", "no": 21, "section": "ganapati", "status": "soon", "name": {"iast": "Haridrā Gaṇapati", "te": "హరిద్రా గణపతి", "en": "The turmeric Gaṇeśa"}, "bookPage": 11},
+    {"id": "ekadanta-ganapati", "no": 22, "section": "ganapati", "status": "soon", "name": {"iast": "Ekadanta Gaṇapati", "te": "ఏకదంత గణపతి", "en": "The single-tusked Gaṇeśa"}, "bookPage": 12},
+    {"id": "srishti-ganapati", "no": 23, "section": "ganapati", "status": "soon", "name": {"iast": "Sṛṣṭi Gaṇapati", "te": "సృష్టి గణపతి", "en": "Gaṇeśa of creation"}, "bookPage": 12},
+    {"id": "uddanda-ganapati", "no": 24, "section": "ganapati", "status": "soon", "name": {"iast": "Uddaṇḍa Gaṇapati", "te": "ఉద్దండ గణపతి", "en": "The unrestrained Gaṇeśa"}, "bookPage": 13},
+    {"id": "rinavimochaka-ganapati", "no": 25, "section": "ganapati", "status": "soon", "name": {"iast": "Ṛṇavimocaka Gaṇapati", "te": "ఋణవిమోచక గణపతి", "en": "Gaṇeśa who frees from debt"}, "bookPage": 13},
+    {"id": "dhundhi-ganapati", "no": 26, "section": "ganapati", "status": "soon", "name": {"iast": "Ḍhuṇḍhi Gaṇapati", "te": "ఢుంఢి గణపతి", "en": "The sought-after Gaṇeśa"}, "bookPage": 14},
+    {"id": "dvimukha-ganapati", "no": 27, "section": "ganapati", "status": "soon", "name": {"iast": "Dvimukha Gaṇapati", "te": "ద్విముఖ గణపతి", "en": "The two-faced Gaṇeśa"}, "bookPage": 14},
+    {"id": "trimukha-ganapati", "no": 28, "section": "ganapati", "status": "soon", "name": {"iast": "Trimukha Gaṇapati", "te": "త్రిముఖ గణపతి", "en": "The three-faced Gaṇeśa"}, "bookPage": 15},
+    {"id": "simha-ganapati", "no": 29, "section": "ganapati", "status": "soon", "name": {"iast": "Siṁha Gaṇapati", "te": "సింహ గణపతి", "en": "Gaṇeśa on the lion"}, "bookPage": 15},
+    {"id": "yoga-ganapati", "no": 30, "section": "ganapati", "status": "soon", "name": {"iast": "Yoga Gaṇapati", "te": "యోగ గణపతి", "en": "Gaṇeśa in yoga"}, "bookPage": 16},
+    {"id": "durga-ganapati", "no": 31, "section": "ganapati", "status": "soon", "name": {"iast": "Durgā Gaṇapati", "te": "దుర్గా గణపతి", "en": "The invincible Gaṇeśa"}, "bookPage": 16},
+    {"id": "sankatahara-ganapati", "no": 32, "section": "ganapati", "status": "soon", "name": {"iast": "Saṅkaṭahara Gaṇapati", "te": "సంకటహర గణపతి", "en": "Gaṇeśa who removes sorrow"}, "bookPage": 17}
+  ],
+  "proportions": {
+    "ganapati-panca-tala": {
+      "image": "images/proportions/ganapati-panca-tala.png",
+      "title": "Uttama pañca-tāla Vināyaka, front and side views",
+      "bookPage": 19,
+      "intro": "The book gives this chart for Gaṇapati figures. It follows the uttama pañca-tāla canon of the Kāśyapa Śilpa Śāstra, in which the whole figure measures five face-lengths (tālas). That squat canon gives Gaṇapati and child forms their round, compact build.",
+      "tips": [
+        ["Use the face as your unit.", "Measure the face height on your sketch and step it down the centre line: about five steps from the top of the crown to the soles."],
+        ["The tick marks", "beside each figure divide every tāla into smaller parts for the crown, face, neck, chest, belly, thighs, knees, shins and feet."],
+        ["The side view", "shows how far the belly and trunk stand out. Use it to place the curve of the trunk over the belly."],
+        ["For seated forms,", "keep the head-and-chest measures from the chart, and fold the legs into roughly the height of one tāla."]
+      ]
+    }
+  }
+}
