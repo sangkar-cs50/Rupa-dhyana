@@ -60,7 +60,8 @@ function renderForm(f) {
 
   const im = f.images || {}, [aw, ah] = im.drawingRatio || [3, 4], prop = DATA.proportions[im.proportion];
   const saved = store.get("rd-times-" + f.id, null);
-  const vStart = saved ? saved[0] : (f.video.start || 0), vEnd = saved ? saved[1] : (f.video.end || 0);
+  const useSaved = saved && !f.video.end;
+  const vStart = useSaved ? saved[0] : (f.video.start || 0), vEnd = useSaved ? saved[1] : (f.video.end || 0);
   const fmt = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, "0")}`;
   const vnote = vEnd
     ? `Chanting video: <a href="https://www.youtube.com/watch?v=${esc(f.video.youtube)}" target="_blank" rel="noopener">${esc(f.video.title)} on YouTube</a>. Each repeat plays one recitation (${fmt(vStart)}–${fmt(vEnd)}).`
@@ -97,7 +98,7 @@ function renderForm(f) {
           <div class="count"><b id="cnt">0</b><span id="cntTxt"></span></div>
         </div>
         <p class="note" id="pnote">${vnote}</p>
-        <details class="times"><summary>Set the recitation times</summary>
+        ${f.video.end ? "" : `<details class="times"><summary>Set the recitation times</summary>
           <p class="note" style="margin-top:6px">Play the video. Tap <b>Mark start</b> when the verse begins and <b>Mark end</b> when it finishes, then <b>Save</b>. The Chant repeats will use your times straight away on this phone. Tap <b>Copy</b> to send them to be added for everyone.</p>
           <div class="tbtns">
             <button class="chip" id="tStart">Mark start</button><button class="chip" id="tEnd">Mark end</button>
@@ -108,7 +109,7 @@ function renderForm(f) {
             <button class="chip" id="tCopy">Copy</button><button class="chip" id="tCopyAll">Copy all saved</button>
           </div>
           <p class="note" id="tMsg"></p>
-        </details>
+        </details>`}
       </div>
     </div></section>
 
@@ -275,6 +276,7 @@ function renderForm(f) {
   $("resetBtn").addEventListener("click", () => { stop(); n = 0; setCount(); });
 
   /* recitation times: mark them while the video plays */
+  if (f.video.end) { cleanup.push(() => {}); } else {
   let mS = saved ? saved[0] : null, mE = saved ? saved[1] : null;
   const showT = () => { $("tVal").textContent = `Start ${mS == null ? "–" : fmt(mS)} · End ${mE == null ? "–" : fmt(mE)}`; };
   showT();
@@ -295,6 +297,7 @@ function renderForm(f) {
     if (!lines.length) { $("tMsg").textContent = "No times saved yet."; return; }
     copy(lines.join("\n"), `Copied ${lines.length} form${lines.length > 1 ? "s" : ""}. Paste them into your message to Claude.`);
   });
+  }
   cleanup.push(() => { stop(); try { yt && yt.destroy(); } catch (e) {} });
 }
 
