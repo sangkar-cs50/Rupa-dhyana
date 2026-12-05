@@ -50,7 +50,8 @@ function renderForm(f) {
       <span class="no">${f.no}</span>
       <h1>${esc(f.name.iast)}</h1>
       <span class="te">${esc(f.name.te)}</span>
-      <p>${esc(f.name.en)}. Coming soon: the verse, drawing and colour guide are on page ${f.bookPage} of the book.</p>
+      ${f.checkName ? `<span class="check">Name read from a faint scan; to be checked against the book.</span>` : ""}
+      <p>${f.name.en ? esc(f.name.en) + ". " : ""}Coming soon: the verse, drawing and colour guide are on page ${f.bookPage} of the book.</p>
       ${v ? `<a class="chip" href="https://www.youtube.com/watch?v=${esc(v.youtube)}" target="_blank" rel="noopener">▶ Hear it chanted</a>` : ""}
       <p class="hint">Swipe or use ‹ › to move between forms</p>
     </section>`;
@@ -255,27 +256,49 @@ function renderForm(f) {
   cleanup.push(() => { stop(); try { yt && yt.destroy(); } catch (e) {} });
 }
 
-/* ---------- router: one form at a time ---------- */
-let curIdx = -1;
+/* ---------- landing: choose a deity ---------- */
+function renderHome() {
+  document.title = "Rūpa Dhyāna";
+  $("bar").classList.add("onhome");
+  app.innerHTML = `<section class="land">
+    <h1>Rūpa Dhyāna</h1>
+    <p class="sub">Choose a deity, then swipe through its forms.</p>
+    <div class="secs">${DATA.sections.map(s => {
+      const list = DATA.forms.filter(f => f.section === s.id), ready = list.filter(f => f.status === "complete");
+      const pic = ready.find(f => f.images && f.images.drawing);
+      return `<a class="panel sec-card" href="#${esc(lastIn(s.id) || list[0].id)}">
+        <span class="ic">${pic ? `<img src="${esc(pic.images.drawing)}" alt="">` : esc(s.te.slice(0, 1))}</span>
+        <span><b>${esc(s.name)}</b><span class="te">${esc(s.te)}</span><small>${esc(s.en)}</small></span>
+        <span class="ct"><strong>${list.length}</strong>forms${ready.length ? `<br><span class="ready">${ready.length} ready</span>` : ""}</span>
+      </a>`; }).join("")}</div>
+  </section>`;
+}
+const lastIn = sid => { const id = store.get("rd-last-" + sid, ""); return DATA.forms.some(f => f.id === id && f.section === sid) ? id : ""; };
+
+/* ---------- router: one form at a time, within its deity ---------- */
+let curList = [], curIdx = -1, curId = "";
 function route() {
   cleanup.forEach(fn => fn()); cleanup = [];
-  let i = DATA.forms.findIndex(x => x.id === location.hash.slice(1));
-  if (i < 0) i = Math.max(0, DATA.forms.findIndex(x => x.id === store.get("rd-last", "")));
-  const f = DATA.forms[i], prev = DATA.forms[i - 1], next = DATA.forms[i + 1];
-  store.set("rd-last", f.id);
+  const id = location.hash.slice(1);
+  const f = DATA.forms.find(x => x.id === id);
+  if (!f) { curList = []; curIdx = -1; curId = ""; renderHome(); window.scrollTo(0, 0); return; }
+  $("bar").classList.remove("onhome");
+  const list = DATA.forms.filter(x => x.section === f.section), i = list.indexOf(f), sec = DATA.sections.find(s => s.id === f.section);
+  const prev = list[i - 1], next = list[i + 1];
+  store.set("rd-last-" + f.section, f.id);
   $("barName").textContent = f.name.iast;
-  $("barPos").textContent = `${i + 1} / ${DATA.forms.length}`;
-  [["prevBtn", prev], ["nextBtn", next]].forEach(([id, g]) => { const a = $(id); a.href = g ? "#" + g.id : "#" + f.id; a.setAttribute("aria-disabled", !g); });
+  $("barPos").textContent = `${sec.name} · ${i + 1} / ${list.length}`;
+  [["prevBtn", prev], ["nextBtn", next]].forEach(([bid, g]) => { const a = $(bid); a.href = "#" + (g ? g.id : f.id); a.setAttribute("aria-disabled", !g); });
   app.classList.remove("in-next", "in-prev"); void app.offsetWidth;
-  if (curIdx >= 0 && curIdx !== i) app.classList.add(i > curIdx ? "in-next" : "in-prev");
-  curIdx = i;
+  if (curList === list || (curList.length && curList[0].section === f.section)) { if (curIdx >= 0 && curIdx !== i) app.classList.add(i > curIdx ? "in-next" : "in-prev"); }
+  curList = list; curIdx = i; curId = f.id;
   renderForm(f);
   window.scrollTo(0, 0);
 }
-const go = d => { const g = DATA && DATA.forms[curIdx + d]; if (g) location.hash = g.id; };
-document.addEventListener("keydown", e => { if (e.target.closest("input,select,textarea")) return; if (e.key === "ArrowLeft") go(-1); if (e.key === "ArrowRight") go(1); });
+const go = d => { const g = curList[curIdx + d]; if (g) location.hash = g.id; };
+document.addEventListener("keydown", e => { if (e.target.closest("input,select,textarea") || curIdx < 0) return; if (e.key === "ArrowLeft") go(-1); if (e.key === "ArrowRight") go(1); });
 let sx = 0, sy = 0, st0 = 0, swipeOk = false;
-document.addEventListener("touchstart", e => { const t = e.touches[0]; sx = t.clientX; sy = t.clientY; st0 = Date.now(); swipeOk = e.touches.length === 1 && !e.target.closest("input,select,.player"); }, { passive: true });
+document.addEventListener("touchstart", e => { const t = e.touches[0]; sx = t.clientX; sy = t.clientY; st0 = Date.now(); swipeOk = curIdx >= 0 && e.touches.length === 1 && !e.target.closest("input,select,.player"); }, { passive: true });
 document.addEventListener("touchend", e => {
   if (!swipeOk) return; const t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
   if (Math.abs(dx) > 70 && Math.abs(dy) < Math.abs(dx) * 0.5 && Date.now() - st0 < 800) go(dx < 0 ? 1 : -1);

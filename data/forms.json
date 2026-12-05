@@ -1,125 +1,5137 @@
 {
-  "book": "Rūpa Dhyāna Ratnāvaḷi, ed. S.M. Ganapati Sthapati, trans. Sri Durisheti Venkata Ramacharyulu (Tirumala Tirupati Devasthanams, 2005)",
-  "sections": [
-    {"id": "ganapati", "name": "Gaṇapati", "te": "గణపతి", "count": 32,
-     "video": {"youtube": "1hR8uC7DzDM", "title": "All 32 Gaṇapati dhyāna mantras"}}
-  ],
-  "forms": [
-    {
-      "id": "bala-ganapati", "no": 1, "section": "ganapati", "status": "complete",
-      "name": {"iast": "Bāla Gaṇapati", "te": "బాల గణపతి", "en": "The child Gaṇeśa"},
-      "tagline": "The child Gaṇeśa, red as the rising sun",
-      "bookPage": 2, "drawingNo": 1,
-      "verse": {
-        "de": ["करस्थ-कदली-चूत-पनसेक्षुक-मोदकम् ।", "बालसूर्य-निभं वन्दे देवं बालगणाधिपम् ॥"],
-        "te": ["కరస్థ-కదలీ-చూత-పనసేక్షుక-మోదకమ్ ।", "బాలసూర్య-నిభం వందే దేవం బాలగణాధిపమ్ ॥"],
-        "la": ["karastha-kadalī-cūta-panasekṣuka-modakam |", "bāla-sūrya-nibhaṁ vande devaṁ bāla-gaṇādhipam ||"]
-      },
-      "speech": [
-        {"te": "కరస్థ కదలీ చూత పనసేక్షుక మోదకమ్", "hi": "करस्था कदली चूता पनसेक्षुका मोदकम्", "en": "karastha kadalee choota panasekshuka modakam"},
-        {"te": "బాలసూర్య నిభం వందే దేవం బాలగణాధిపమ్", "hi": "बालसूर्य निभं वन्दे देवं बालगणाधिपम्", "en": "baala soorya nibham vandey devam baala ganaadhipam"}
-      ],
-      "meaning": "I bow to the god Bāla Gaṇādhipa, the child lord of the gaṇas. He glows like the young rising sun, and his hands hold a banana, a mango, a jackfruit, sugarcane and a modaka sweet.",
-      "video": {"youtube": "d3E70tEhCqM", "title": "Bāla Gaṇapati Dhyānam", "start": 1, "end": 17},
-      "words": [
-        ["करस्थ", "ka·ra·stha", "held in the hand", "కరస్థ", "करस्था", "karastha"],
-        ["कदली", "ka·da·lī", "banana", "కదలీ", "कदली", "kadalee"],
-        ["चूत", "chū·ta", "mango", "చూత", "चूता", "choota"],
-        ["पनसेक्षुक", "pa·na·sek·ṣu·ka", "jackfruit + sugarcane", "పనసేక్షుక", "पनसेक्षुका", "panasekshuka"],
-        ["मोदकम्", "mo·da·kam", "the modaka sweet", "మోదకమ్", "मोदकम्", "modakam"],
-        ["बालसूर्य", "bā·la·sūr·ya", "the young, rising sun", "బాలసూర్య", "बालसूर्य", "baala soorya"],
-        ["निभं", "ni·bham", "glowing like", "నిభం", "निभं", "nibham"],
-        ["वन्दे", "van·de", "I bow to", "వందే", "वन्दे", "vandey"],
-        ["देवं", "de·vam", "the god", "దేవం", "देवं", "devam"],
-        ["बालगणाधिपम्", "bā·la·ga·ṇā·dhi·pam", "the child lord of the gaṇas", "బాలగణాధిపమ్", "बालगणाधिपम्", "baala ganaadhipam"]
-      ],
-      "handsNote": "The book counts the hands from the bottom up, starting on the god's own right side. In the picture, his right side is on your left.",
-      "hands": [
-        ["Right, lower", "Mango (cūta)", "#f2a81d", "Golden-yellow with an orange blush"],
-        ["Right, upper", "Banana (kadalī)", "#f5d63c", "Bright yellow; a bunch or a single fruit"],
-        ["Left, lower", "Jackfruit (panasa)", "#8fa83a", "Green-yellow, with a knobbly skin"],
-        ["Left, upper", "Sugarcane (ikṣu)", "#4f8a3a", "Jointed green-purple stalk with a leafy top"],
-        ["Trunk", "Modaka (sweet)", "#f4e3bf", "Pale cream dumpling, or golden like a laddu"]
-      ],
-      "steps": [
-        ["Mark the frame", "Draw a vertical centre line and a box about 4 units wide and 6 tall. The figure is symmetrical about the line, except for the hands and legs."],
-        ["Block the pedestal", "Use the bottom third for a stepped square pīṭha of three or four tiers, each a little narrower than the one below. Leave room at the front for the mouse."],
-        ["Rough in the body", "Draw a large round belly sitting on the top tier, with a smaller oval chest above it. Add the folded leg across the seat and the bent leg resting down the front."],
-        ["Head and ears", "Place a rounded elephant head on the chest, about as wide as the chest. Add broad fan-shaped ears on each side, their lower edges about level with the shoulders."],
-        ["Trunk", "Draw a thick, tapering trunk from between the eyes down over the belly, curling at the tip around the round modaka. Add one tusk if you like (Gaṇeśa is ekadanta)."],
-        ["Four arms", "Draw two upper arms raised at shoulder height and two lower arms resting near the knees. Place the mango and banana on his right (your left), and the jackfruit and sugarcane on his left."],
-        ["Crown and ornaments", "Draw a tall, tapering crown in stacked rings, then the necklaces, armlets, bracelets, waist belt, anklets and the sacred thread across the chest."],
-        ["Mouse and finish", "Draw the little mouse at the front of the pedestal. Ink the final lines, erase the guides, then colour using the guide at the end."]
-      ],
-      "details": [
-        ["Posture", "Seated on a stepped square pedestal (pīṭha), one leg folded and the other bent down."],
-        ["Vāhana", "A small mouse (mūṣika) on the front of the pedestal."],
-        ["Crown", "A tall, tiered karaṇḍa-mukuṭa with jewelled bands."],
-        ["Trunk", "Curls down over the belly and holds the modaka in its tip."],
-        ["Ornaments", "Necklaces, armlets, bracelets, anklets and a waist belt, plus a sacred thread across the chest."],
-        ["Mood", "A child's form: round, soft limbs and a gentle, playful look."]
-      ],
-      "colourNote": "The book gives his body colour as rakta-varṇa (red), like the rising sun (bāla-sūrya). Fill the large areas first, then the objects in his hands, and finish with the gold ornaments.",
-      "palette": [
-        ["Body (skin)", "#d8452b", "Sindūra red, like the dawn sun", "book"],
-        ["Body shading", "#9e2a18", "Deeper red in folds and under the belly", "custom"],
-        ["Crown & jewellery", "#d4a017", "Gold, with red or green gem dots", "custom"],
-        ["Lower garment", "#f0c419", "Yellow silk (pītāmbara)", "custom"],
-        ["Fruits", "#f2a81d", "See ‘What he holds’ for each fruit", "book"],
-        ["Mouse", "#969696", "Soft grey with pink ears", "custom"],
-        ["Pedestal", "#cdb696", "Stone beige, or lotus-pink mouldings", "custom"],
-        ["Halo", "#ffd68c", "Warm saffron glow behind the head", "custom"]
-      ],
-      "images": {
-        "drawing": "images/drawings/bala-ganapati.png", "drawingRatio": [724, 1125],
-        "coloured": "images/coloured/bala-ganapati.jpg",
-        "proportion": "ganapati-panca-tala"
-      }
-    },
-    {"id": "taruna-ganapati", "no": 2, "section": "ganapati", "status": "soon", "name": {"iast": "Taruṇa Gaṇapati", "te": "తరుణ గణపతి", "en": "The youthful Gaṇeśa"}, "bookPage": 2},
-    {"id": "bhakta-ganapati", "no": 3, "section": "ganapati", "status": "soon", "name": {"iast": "Bhakta Gaṇapati", "te": "భక్త గణపతి", "en": "Gaṇeśa dear to devotees"}, "bookPage": 2},
-    {"id": "vira-ganapati", "no": 4, "section": "ganapati", "status": "soon", "name": {"iast": "Vīra Gaṇapati", "te": "వీర గణపతి", "en": "The valiant Gaṇeśa"}, "bookPage": 3},
-    {"id": "shakti-ganapati", "no": 5, "section": "ganapati", "status": "soon", "name": {"iast": "Śakti Gaṇapati", "te": "శక్తి గణపతి", "en": "Gaṇeśa with his Śakti"}, "bookPage": 3},
-    {"id": "dvija-ganapati", "no": 6, "section": "ganapati", "status": "soon", "name": {"iast": "Dvija Gaṇapati", "te": "ద్విజ గణపతి", "en": "The twice-born Gaṇeśa"}, "bookPage": 4},
-    {"id": "siddhi-ganapati", "no": 7, "section": "ganapati", "status": "soon", "name": {"iast": "Siddhi Gaṇapati", "te": "సిద్ధి గణపతి", "en": "Gaṇeśa of accomplishment"}, "bookPage": 4},
-    {"id": "ucchishta-ganapati", "no": 8, "section": "ganapati", "status": "soon", "name": {"iast": "Ucchiṣṭa Gaṇapati", "te": "ఉచ్ఛిష్ట గణపతి", "en": "Ucchiṣṭa Gaṇeśa"}, "bookPage": 5},
-    {"id": "vighna-ganapati", "no": 9, "section": "ganapati", "status": "soon", "name": {"iast": "Vighna Gaṇapati", "te": "విఘ్న గణపతి", "en": "Lord of obstacles"}, "bookPage": 5},
-    {"id": "kshipra-ganapati", "no": 10, "section": "ganapati", "status": "soon", "name": {"iast": "Kṣipra Gaṇapati", "te": "క్షిప్ర గణపతి", "en": "The quick-to-grant Gaṇeśa"}, "bookPage": 6},
-    {"id": "heramba-ganapati", "no": 11, "section": "ganapati", "status": "soon", "name": {"iast": "Heramba Gaṇapati", "te": "హేరంబ గణపతి", "en": "Protector of the weak"}, "bookPage": 6},
-    {"id": "lakshmi-ganapati", "no": 12, "section": "ganapati", "status": "soon", "name": {"iast": "Lakṣmī Gaṇapati", "te": "లక్ష్మీ గణపతి", "en": "Gaṇeśa with Lakṣmī"}, "bookPage": 6},
-    {"id": "maha-ganapati", "no": 13, "section": "ganapati", "status": "soon", "name": {"iast": "Mahā Gaṇapati", "te": "మహా గణపతి", "en": "The great Gaṇeśa"}, "bookPage": 7},
-    {"id": "vijaya-ganapati", "no": 14, "section": "ganapati", "status": "soon", "name": {"iast": "Vijaya Gaṇapati", "te": "విజయ గణపతి", "en": "The victorious Gaṇeśa"}, "bookPage": 8},
-    {"id": "nritta-ganapati", "no": 15, "section": "ganapati", "status": "soon", "name": {"iast": "Nṛtta Gaṇapati", "te": "నృత్త గణపతి", "en": "The dancing Gaṇeśa"}, "bookPage": 8},
-    {"id": "urdhva-ganapati", "no": 16, "section": "ganapati", "status": "soon", "name": {"iast": "Ūrdhva Gaṇapati", "te": "ఊర్ధ్వ గణపతి", "en": "The elevated Gaṇeśa"}, "bookPage": 9},
-    {"id": "ekakshara-ganapati", "no": 17, "section": "ganapati", "status": "soon", "name": {"iast": "Ekākṣara Gaṇapati", "te": "ఏకాక్షర గణపతి", "en": "Gaṇeśa of the single syllable"}, "bookPage": 9},
-    {"id": "vara-ganapati", "no": 18, "section": "ganapati", "status": "soon", "name": {"iast": "Vara Gaṇapati", "te": "వర గణపతి", "en": "The boon-giving Gaṇeśa"}, "bookPage": 10},
-    {"id": "tryakshara-ganapati", "no": 19, "section": "ganapati", "status": "soon", "name": {"iast": "Tryakṣara Gaṇapati", "te": "త్ర్యక్షర గణపతి", "en": "Gaṇeśa of the three syllables"}, "bookPage": 10},
-    {"id": "kshipra-prasada-ganapati", "no": 20, "section": "ganapati", "status": "soon", "name": {"iast": "Kṣipra-prasāda Gaṇapati", "te": "క్షిప్రప్రసాద గణపతి", "en": "The quickly-pleased Gaṇeśa"}, "bookPage": 11},
-    {"id": "haridra-ganapati", "no": 21, "section": "ganapati", "status": "soon", "name": {"iast": "Haridrā Gaṇapati", "te": "హరిద్రా గణపతి", "en": "The turmeric Gaṇeśa"}, "bookPage": 11},
-    {"id": "ekadanta-ganapati", "no": 22, "section": "ganapati", "status": "soon", "name": {"iast": "Ekadanta Gaṇapati", "te": "ఏకదంత గణపతి", "en": "The single-tusked Gaṇeśa"}, "bookPage": 12},
-    {"id": "srishti-ganapati", "no": 23, "section": "ganapati", "status": "soon", "name": {"iast": "Sṛṣṭi Gaṇapati", "te": "సృష్టి గణపతి", "en": "Gaṇeśa of creation"}, "bookPage": 12},
-    {"id": "uddanda-ganapati", "no": 24, "section": "ganapati", "status": "soon", "name": {"iast": "Uddaṇḍa Gaṇapati", "te": "ఉద్దండ గణపతి", "en": "The unrestrained Gaṇeśa"}, "bookPage": 13},
-    {"id": "rinavimochaka-ganapati", "no": 25, "section": "ganapati", "status": "soon", "name": {"iast": "Ṛṇavimocaka Gaṇapati", "te": "ఋణవిమోచక గణపతి", "en": "Gaṇeśa who frees from debt"}, "bookPage": 13},
-    {"id": "dhundhi-ganapati", "no": 26, "section": "ganapati", "status": "soon", "name": {"iast": "Ḍhuṇḍhi Gaṇapati", "te": "ఢుంఢి గణపతి", "en": "The sought-after Gaṇeśa"}, "bookPage": 14},
-    {"id": "dvimukha-ganapati", "no": 27, "section": "ganapati", "status": "soon", "name": {"iast": "Dvimukha Gaṇapati", "te": "ద్విముఖ గణపతి", "en": "The two-faced Gaṇeśa"}, "bookPage": 14},
-    {"id": "trimukha-ganapati", "no": 28, "section": "ganapati", "status": "soon", "name": {"iast": "Trimukha Gaṇapati", "te": "త్రిముఖ గణపతి", "en": "The three-faced Gaṇeśa"}, "bookPage": 15},
-    {"id": "simha-ganapati", "no": 29, "section": "ganapati", "status": "soon", "name": {"iast": "Siṁha Gaṇapati", "te": "సింహ గణపతి", "en": "Gaṇeśa on the lion"}, "bookPage": 15},
-    {"id": "yoga-ganapati", "no": 30, "section": "ganapati", "status": "soon", "name": {"iast": "Yoga Gaṇapati", "te": "యోగ గణపతి", "en": "Gaṇeśa in yoga"}, "bookPage": 16},
-    {"id": "durga-ganapati", "no": 31, "section": "ganapati", "status": "soon", "name": {"iast": "Durgā Gaṇapati", "te": "దుర్గా గణపతి", "en": "The invincible Gaṇeśa"}, "bookPage": 16},
-    {"id": "sankatahara-ganapati", "no": 32, "section": "ganapati", "status": "soon", "name": {"iast": "Saṅkaṭahara Gaṇapati", "te": "సంకటహర గణపతి", "en": "Gaṇeśa who removes sorrow"}, "bookPage": 17}
-  ],
-  "proportions": {
-    "ganapati-panca-tala": {
-      "image": "images/proportions/ganapati-panca-tala.png",
-      "title": "Uttama pañca-tāla Vināyaka, front and side views",
-      "bookPage": 19,
-      "intro": "The book gives this chart for Gaṇapati figures. It follows the uttama pañca-tāla canon of the Kāśyapa Śilpa Śāstra, in which the whole figure measures five face-lengths (tālas). That squat canon gives Gaṇapati and child forms their round, compact build.",
-      "tips": [
-        ["Use the face as your unit.", "Measure the face height on your sketch and step it down the centre line: about five steps from the top of the crown to the soles."],
-        ["The tick marks", "beside each figure divide every tāla into smaller parts for the crown, face, neck, chest, belly, thighs, knees, shins and feet."],
-        ["The side view", "shows how far the belly and trunk stand out. Use it to place the curve of the trunk over the belly."],
-        ["For seated forms,", "keep the head-and-chest measures from the chart, and fold the legs into roughly the height of one tāla."]
-      ]
-    }
+ "book": "Rūpa Dhyāna Ratnāvaḷi, ed. S.M. Ganapati Sthapati, trans. Sri Durisheti Venkata Ramacharyulu (Tirumala Tirupati Devasthanams, 2005)",
+ "sections": [
+  {
+   "id": "ganapati",
+   "name": "Gaṇapati",
+   "te": "గణపతి",
+   "en": "Forms of Gaṇeśa",
+   "video": {
+    "youtube": "1hR8uC7DzDM",
+    "title": "All 32 Gaṇapati dhyāna mantras"
+   }
+  },
+  {
+   "id": "kumara",
+   "name": "Kumārasvāmī",
+   "te": "కుమారస్వామి",
+   "en": "Forms of Skanda, Subrahmaṇya"
+  },
+  {
+   "id": "shakti",
+   "name": "Śakti",
+   "te": "శక్తి",
+   "en": "Forms of the Goddess"
+  },
+  {
+   "id": "akshara",
+   "name": "Akṣara Devatāḥ",
+   "te": "వర్ణ ధ్యానములు",
+   "en": "A goddess for each letter"
+  },
+  {
+   "id": "shiva",
+   "name": "Śiva",
+   "te": "శివ",
+   "en": "Forms of Śiva, with the eight Bhairavas"
+  },
+  {
+   "id": "vishnu",
+   "name": "Viṣṇu",
+   "te": "విష్ణు",
+   "en": "Forms of Viṣṇu, the avatāras and the reclining images"
+  },
+  {
+   "id": "devi",
+   "name": "Lakṣmī and other Devīs",
+   "te": "లక్ష్మీ, దేవతలు",
+   "en": "Aṣṭa Lakṣmī, the three Śaktis and other deities"
+  },
+  {
+   "id": "navagraha",
+   "name": "Navagraha",
+   "te": "నవగ్రహ",
+   "en": "The nine planets"
   }
+ ],
+ "forms": [
+  {
+   "id": "bala-ganapati",
+   "no": 1,
+   "section": "ganapati",
+   "status": "complete",
+   "name": {
+    "iast": "Bāla Gaṇapati",
+    "te": "బాల గణపతి",
+    "en": "The child Gaṇeśa"
+   },
+   "tagline": "The child Gaṇeśa, red as the rising sun",
+   "bookPage": 2,
+   "drawingNo": 1,
+   "verse": {
+    "de": [
+     "करस्थ-कदली-चूत-पनसेक्षुक-मोदकम् ।",
+     "बालसूर्य-निभं वन्दे देवं बालगणाधिपम् ॥"
+    ],
+    "te": [
+     "కరస్థ-కదలీ-చూత-పనసేక్షుక-మోదకమ్ ।",
+     "బాలసూర్య-నిభం వందే దేవం బాలగణాధిపమ్ ॥"
+    ],
+    "la": [
+     "karastha-kadalī-cūta-panasekṣuka-modakam |",
+     "bāla-sūrya-nibhaṁ vande devaṁ bāla-gaṇādhipam ||"
+    ]
+   },
+   "speech": [
+    {
+     "te": "కరస్థ కదలీ చూత పనసేక్షుక మోదకమ్",
+     "hi": "करस्था कदली चूता पनसेक्षुका मोदकम्",
+     "en": "karastha kadalee choota panasekshuka modakam"
+    },
+    {
+     "te": "బాలసూర్య నిభం వందే దేవం బాలగణాధిపమ్",
+     "hi": "बालसूर्य निभं वन्दे देवं बालगणाधिपम्",
+     "en": "baala soorya nibham vandey devam baala ganaadhipam"
+    }
+   ],
+   "meaning": "I bow to the god Bāla Gaṇādhipa, the child lord of the gaṇas. He glows like the young rising sun, and his hands hold a banana, a mango, a jackfruit, sugarcane and a modaka sweet.",
+   "video": {
+    "youtube": "d3E70tEhCqM",
+    "title": "Bāla Gaṇapati Dhyānam",
+    "start": 1,
+    "end": 17
+   },
+   "words": [
+    [
+     "करस्थ",
+     "ka·ra·stha",
+     "held in the hand",
+     "కరస్థ",
+     "करस्था",
+     "karastha"
+    ],
+    [
+     "कदली",
+     "ka·da·lī",
+     "banana",
+     "కదలీ",
+     "कदली",
+     "kadalee"
+    ],
+    [
+     "चूत",
+     "chū·ta",
+     "mango",
+     "చూత",
+     "चूता",
+     "choota"
+    ],
+    [
+     "पनसेक्षुक",
+     "pa·na·sek·ṣu·ka",
+     "jackfruit + sugarcane",
+     "పనసేక్షుక",
+     "पनसेक्षुका",
+     "panasekshuka"
+    ],
+    [
+     "मोदकम्",
+     "mo·da·kam",
+     "the modaka sweet",
+     "మోదకమ్",
+     "मोदकम्",
+     "modakam"
+    ],
+    [
+     "बालसूर्य",
+     "bā·la·sūr·ya",
+     "the young, rising sun",
+     "బాలసూర్య",
+     "बालसूर्य",
+     "baala soorya"
+    ],
+    [
+     "निभं",
+     "ni·bham",
+     "glowing like",
+     "నిభం",
+     "निभं",
+     "nibham"
+    ],
+    [
+     "वन्दे",
+     "van·de",
+     "I bow to",
+     "వందే",
+     "वन्दे",
+     "vandey"
+    ],
+    [
+     "देवं",
+     "de·vam",
+     "the god",
+     "దేవం",
+     "देवं",
+     "devam"
+    ],
+    [
+     "बालगणाधिपम्",
+     "bā·la·ga·ṇā·dhi·pam",
+     "the child lord of the gaṇas",
+     "బాలగణాధిపమ్",
+     "बालगणाधिपम्",
+     "baala ganaadhipam"
+    ]
+   ],
+   "handsNote": "The book counts the hands from the bottom up, starting on the god's own right side. In the picture, his right side is on your left.",
+   "hands": [
+    [
+     "Right, lower",
+     "Mango (cūta)",
+     "#f2a81d",
+     "Golden-yellow with an orange blush"
+    ],
+    [
+     "Right, upper",
+     "Banana (kadalī)",
+     "#f5d63c",
+     "Bright yellow; a bunch or a single fruit"
+    ],
+    [
+     "Left, lower",
+     "Jackfruit (panasa)",
+     "#8fa83a",
+     "Green-yellow, with a knobbly skin"
+    ],
+    [
+     "Left, upper",
+     "Sugarcane (ikṣu)",
+     "#4f8a3a",
+     "Jointed green-purple stalk with a leafy top"
+    ],
+    [
+     "Trunk",
+     "Modaka (sweet)",
+     "#f4e3bf",
+     "Pale cream dumpling, or golden like a laddu"
+    ]
+   ],
+   "steps": [
+    [
+     "Mark the frame",
+     "Draw a vertical centre line and a box about 4 units wide and 6 tall. The figure is symmetrical about the line, except for the hands and legs."
+    ],
+    [
+     "Block the pedestal",
+     "Use the bottom third for a stepped square pīṭha of three or four tiers, each a little narrower than the one below. Leave room at the front for the mouse."
+    ],
+    [
+     "Rough in the body",
+     "Draw a large round belly sitting on the top tier, with a smaller oval chest above it. Add the folded leg across the seat and the bent leg resting down the front."
+    ],
+    [
+     "Head and ears",
+     "Place a rounded elephant head on the chest, about as wide as the chest. Add broad fan-shaped ears on each side, their lower edges about level with the shoulders."
+    ],
+    [
+     "Trunk",
+     "Draw a thick, tapering trunk from between the eyes down over the belly, curling at the tip around the round modaka. Add one tusk if you like (Gaṇeśa is ekadanta)."
+    ],
+    [
+     "Four arms",
+     "Draw two upper arms raised at shoulder height and two lower arms resting near the knees. Place the mango and banana on his right (your left), and the jackfruit and sugarcane on his left."
+    ],
+    [
+     "Crown and ornaments",
+     "Draw a tall, tapering crown in stacked rings, then the necklaces, armlets, bracelets, waist belt, anklets and the sacred thread across the chest."
+    ],
+    [
+     "Mouse and finish",
+     "Draw the little mouse at the front of the pedestal. Ink the final lines, erase the guides, then colour using the guide at the end."
+    ]
+   ],
+   "details": [
+    [
+     "Posture",
+     "Seated on a stepped square pedestal (pīṭha), one leg folded and the other bent down."
+    ],
+    [
+     "Vāhana",
+     "A small mouse (mūṣika) on the front of the pedestal."
+    ],
+    [
+     "Crown",
+     "A tall, tiered karaṇḍa-mukuṭa with jewelled bands."
+    ],
+    [
+     "Trunk",
+     "Curls down over the belly and holds the modaka in its tip."
+    ],
+    [
+     "Ornaments",
+     "Necklaces, armlets, bracelets, anklets and a waist belt, plus a sacred thread across the chest."
+    ],
+    [
+     "Mood",
+     "A child's form: round, soft limbs and a gentle, playful look."
+    ]
+   ],
+   "colourNote": "The book gives his body colour as rakta-varṇa (red), like the rising sun (bāla-sūrya). Fill the large areas first, then the objects in his hands, and finish with the gold ornaments.",
+   "palette": [
+    [
+     "Body (skin)",
+     "#d8452b",
+     "Sindūra red, like the dawn sun",
+     "book"
+    ],
+    [
+     "Body shading",
+     "#9e2a18",
+     "Deeper red in folds and under the belly",
+     "custom"
+    ],
+    [
+     "Crown & jewellery",
+     "#d4a017",
+     "Gold, with red or green gem dots",
+     "custom"
+    ],
+    [
+     "Lower garment",
+     "#f0c419",
+     "Yellow silk (pītāmbara)",
+     "custom"
+    ],
+    [
+     "Fruits",
+     "#f2a81d",
+     "See ‘What he holds’ for each fruit",
+     "book"
+    ],
+    [
+     "Mouse",
+     "#969696",
+     "Soft grey with pink ears",
+     "custom"
+    ],
+    [
+     "Pedestal",
+     "#cdb696",
+     "Stone beige, or lotus-pink mouldings",
+     "custom"
+    ],
+    [
+     "Halo",
+     "#ffd68c",
+     "Warm saffron glow behind the head",
+     "custom"
+    ]
+   ],
+   "images": {
+    "drawing": "images/drawings/bala-ganapati.png",
+    "drawingRatio": [
+     724,
+     1125
+    ],
+    "coloured": "images/coloured/bala-ganapati.jpg",
+    "proportion": "ganapati-panca-tala"
+   }
+  },
+  {
+   "id": "taruna-ganapati",
+   "no": 2,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Taruṇa Gaṇapati",
+    "te": "తరుణ గణపతి",
+    "en": "The youthful Gaṇeśa"
+   },
+   "bookPage": 2
+  },
+  {
+   "id": "bhakta-ganapati",
+   "no": 3,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Bhakta Gaṇapati",
+    "te": "భక్త గణపతి",
+    "en": "Gaṇeśa dear to devotees"
+   },
+   "bookPage": 2
+  },
+  {
+   "id": "vira-ganapati",
+   "no": 4,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Vīra Gaṇapati",
+    "te": "వీర గణపతి",
+    "en": "The valiant Gaṇeśa"
+   },
+   "bookPage": 3
+  },
+  {
+   "id": "sakti-ganapati",
+   "no": 5,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Śakti Gaṇapati",
+    "te": "శక్తి గణపతి"
+   },
+   "bookPage": 3
+  },
+  {
+   "id": "dvija-ganapati",
+   "no": 6,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Dvija Gaṇapati",
+    "te": "ద్విజ గణపతి",
+    "en": "The twice-born Gaṇeśa"
+   },
+   "bookPage": 4
+  },
+  {
+   "id": "siddhi-ganapati",
+   "no": 7,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Siddhi Gaṇapati",
+    "te": "సిద్ధి గణపతి",
+    "en": "Gaṇeśa of accomplishment"
+   },
+   "bookPage": 4
+  },
+  {
+   "id": "ucchista-ganapati",
+   "no": 8,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Ucchiṣṭa Gaṇapati",
+    "te": "ఉచ్ఛిష్ట గణపతి"
+   },
+   "bookPage": 5
+  },
+  {
+   "id": "vighna-ganapati",
+   "no": 9,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Vighna Gaṇapati",
+    "te": "విఘ్న గణపతి",
+    "en": "Lord of obstacles"
+   },
+   "bookPage": 5
+  },
+  {
+   "id": "ksipra-ganapati",
+   "no": 10,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Kṣipra Gaṇapati",
+    "te": "క్షిప్ర గణపతి"
+   },
+   "bookPage": 6
+  },
+  {
+   "id": "heramba-ganapati",
+   "no": 11,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Heramba Gaṇapati",
+    "te": "హేరంబ గణపతి",
+    "en": "Protector of the weak"
+   },
+   "bookPage": 6
+  },
+  {
+   "id": "laksmi-ganapati",
+   "no": 12,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Lakṣmī Gaṇapati",
+    "te": "లక్ష్మీ గణపతి"
+   },
+   "bookPage": 6
+  },
+  {
+   "id": "maha-ganapati",
+   "no": 13,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Mahā Gaṇapati",
+    "te": "మహా గణపతి",
+    "en": "The great Gaṇeśa"
+   },
+   "bookPage": 7
+  },
+  {
+   "id": "vijaya-ganapati",
+   "no": 14,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Vijaya Gaṇapati",
+    "te": "విజయ గణపతి",
+    "en": "The victorious Gaṇeśa"
+   },
+   "bookPage": 8
+  },
+  {
+   "id": "nrtta-ganapati",
+   "no": 15,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Nṛtta Gaṇapati",
+    "te": "నృత్త గణపతి"
+   },
+   "bookPage": 8
+  },
+  {
+   "id": "urdhva-ganapati",
+   "no": 16,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Ūrdhva Gaṇapati",
+    "te": "ఊర్ధ్వ గణపతి",
+    "en": "The elevated Gaṇeśa"
+   },
+   "bookPage": 9
+  },
+  {
+   "id": "ekaksara-ganapati",
+   "no": 17,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Ekākṣara Gaṇapati",
+    "te": "ఏకాక్షర గణపతి"
+   },
+   "bookPage": 9
+  },
+  {
+   "id": "vara-ganapati",
+   "no": 18,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Vara Gaṇapati",
+    "te": "వర గణపతి",
+    "en": "The boon-giving Gaṇeśa"
+   },
+   "bookPage": 10
+  },
+  {
+   "id": "tryaksara-ganapati",
+   "no": 19,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Tryakṣara Gaṇapati",
+    "te": "త్ర్యక్షర గణపతి"
+   },
+   "bookPage": 10
+  },
+  {
+   "id": "ksipraprasada-ganapati",
+   "no": 20,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Kṣipraprasāda Gaṇapati",
+    "te": "క్షిప్రప్రసాద గణపతి"
+   },
+   "bookPage": 11
+  },
+  {
+   "id": "haridra-ganapati",
+   "no": 21,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Haridrā Gaṇapati",
+    "te": "హరిద్రా గణపతి",
+    "en": "The turmeric Gaṇeśa"
+   },
+   "bookPage": 11
+  },
+  {
+   "id": "ekadanta-ganapati",
+   "no": 22,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Ekadanta Gaṇapati",
+    "te": "ఏకదంత గణపతి",
+    "en": "The single-tusked Gaṇeśa"
+   },
+   "bookPage": 12
+  },
+  {
+   "id": "srsti-ganapati",
+   "no": 23,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Sṛṣṭi Gaṇapati",
+    "te": "సృష్టి గణపతి"
+   },
+   "bookPage": 12
+  },
+  {
+   "id": "uddanda-ganapati",
+   "no": 24,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Uddaṇḍa Gaṇapati",
+    "te": "ఉద్దండ గణపతి",
+    "en": "The unrestrained Gaṇeśa"
+   },
+   "bookPage": 13
+  },
+  {
+   "id": "rnavimocaka-ganapati",
+   "no": 25,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Ṛṇavimocaka Gaṇapati",
+    "te": "ఋణవిమోచక గణపతి"
+   },
+   "bookPage": 13
+  },
+  {
+   "id": "dhundhi-ganapati",
+   "no": 26,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Ḍhuṇḍhi Gaṇapati",
+    "te": "ఢుంఢి గణపతి",
+    "en": "The sought-after Gaṇeśa"
+   },
+   "bookPage": 14
+  },
+  {
+   "id": "dvimukha-ganapati",
+   "no": 27,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Dvimukha Gaṇapati",
+    "te": "ద్విముఖ గణపతి",
+    "en": "The two-faced Gaṇeśa"
+   },
+   "bookPage": 14
+  },
+  {
+   "id": "trimukha-ganapati",
+   "no": 28,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Trimukha Gaṇapati",
+    "te": "త్రిముఖ గణపతి",
+    "en": "The three-faced Gaṇeśa"
+   },
+   "bookPage": 15
+  },
+  {
+   "id": "simha-ganapati",
+   "no": 29,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Siṃha Gaṇapati",
+    "te": "సింహ గణపతి",
+    "en": "Gaṇeśa on the lion"
+   },
+   "bookPage": 15
+  },
+  {
+   "id": "yoga-ganapati",
+   "no": 30,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Yoga Gaṇapati",
+    "te": "యోగ గణపతి",
+    "en": "Gaṇeśa in yoga"
+   },
+   "bookPage": 16
+  },
+  {
+   "id": "durga-ganapati",
+   "no": 31,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Durgā Gaṇapati",
+    "te": "దుర్గా గణపతి",
+    "en": "The invincible Gaṇeśa"
+   },
+   "bookPage": 16
+  },
+  {
+   "id": "sankatahara-ganapati",
+   "no": 32,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Saṅkaṭahara Gaṇapati",
+    "te": "సంకటహర గణపతి",
+    "en": "Gaṇeśa who removes sorrow"
+   },
+   "bookPage": 17
+  },
+  {
+   "id": "vallabha-ganapati",
+   "no": 33,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Vallabha Gaṇapati",
+    "te": "వల్లభ గణపతి"
+   },
+   "bookPage": 17
+  },
+  {
+   "id": "siddhi-devi",
+   "no": 34,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Siddhi Devī",
+    "te": "సిద్ధి దేవీ"
+   },
+   "bookPage": 18
+  },
+  {
+   "id": "buddhi-devi",
+   "no": 35,
+   "section": "ganapati",
+   "status": "soon",
+   "name": {
+    "iast": "Buddhi Devī",
+    "te": "బుద్ధి దేవీ"
+   },
+   "bookPage": 18
+  },
+  {
+   "id": "kumara-jnanasaktidhara-svami",
+   "no": 1,
+   "section": "kumara",
+   "status": "soon",
+   "name": {
+    "iast": "Jñānaśaktidhara Svāmī",
+    "te": "జ్ఞానశక్తిధర స్వామీ"
+   },
+   "bookPage": 21
+  },
+  {
+   "id": "kumara-skanda-svami",
+   "no": 2,
+   "section": "kumara",
+   "status": "soon",
+   "name": {
+    "iast": "Skanda Svāmī",
+    "te": "స్కంద స్వామీ"
+   },
+   "bookPage": 21
+  },
+  {
+   "id": "kumara-senapati",
+   "no": 3,
+   "section": "kumara",
+   "status": "soon",
+   "name": {
+    "iast": "Senāpati",
+    "te": "సేనాపతి"
+   },
+   "bookPage": 22
+  },
+  {
+   "id": "kumara-subrahmanya-svami",
+   "no": 4,
+   "section": "kumara",
+   "status": "soon",
+   "name": {
+    "iast": "Subrahmaṇya Svāmī",
+    "te": "సుబ్రహ్మణ్య స్వామీ"
+   },
+   "bookPage": 22
+  },
+  {
+   "id": "kumara-gajavahana-svami",
+   "no": 5,
+   "section": "kumara",
+   "status": "soon",
+   "name": {
+    "iast": "Gajavāhana Svāmī",
+    "te": "గజవాహన స్వామీ"
+   },
+   "bookPage": 23
+  },
+  {
+   "id": "kumara-saravanabhava-svami",
+   "no": 6,
+   "section": "kumara",
+   "status": "soon",
+   "name": {
+    "iast": "Śaravaṇabhava Svāmī",
+    "te": "శరవణభవ స్వామీ"
+   },
+   "bookPage": 24
+  },
+  {
+   "id": "kumara-karttikeya-svami",
+   "no": 7,
+   "section": "kumara",
+   "status": "soon",
+   "name": {
+    "iast": "Kārttikeya Svāmī",
+    "te": "కార్త్తికేయ స్వామీ"
+   },
+   "bookPage": 24
+  },
+  {
+   "id": "kumara-kumara-svami",
+   "no": 8,
+   "section": "kumara",
+   "status": "soon",
+   "name": {
+    "iast": "Kumāra Svāmī",
+    "te": "కుమార స్వామీ"
+   },
+   "bookPage": 25
+  },
+  {
+   "id": "kumara-sanmukha-svami",
+   "no": 9,
+   "section": "kumara",
+   "status": "soon",
+   "name": {
+    "iast": "Ṣaṇmukha Svāmī",
+    "te": "షణ్ముఖ స్వామీ"
+   },
+   "bookPage": 25
+  },
+  {
+   "id": "kumara-taraka-svami",
+   "no": 10,
+   "section": "kumara",
+   "status": "soon",
+   "name": {
+    "iast": "Tāraka Svāmī",
+    "te": "తారక స్వామీ"
+   },
+   "bookPage": 26,
+   "checkName": true
+  },
+  {
+   "id": "kumara-senani-svami",
+   "no": 11,
+   "section": "kumara",
+   "status": "soon",
+   "name": {
+    "iast": "Senānī Svāmī",
+    "te": "సేనానీ స్వామీ"
+   },
+   "bookPage": 27
+  },
+  {
+   "id": "kumara-brahmasasta",
+   "no": 12,
+   "section": "kumara",
+   "status": "soon",
+   "name": {
+    "iast": "Brahmaśāstā",
+    "te": "బ్రహ్మశాస్తా"
+   },
+   "bookPage": 27
+  },
+  {
+   "id": "kumara-vallikalyanasundara-svami",
+   "no": 13,
+   "section": "kumara",
+   "status": "soon",
+   "name": {
+    "iast": "Vallīkalyāṇasundara Svāmī",
+    "te": "వల్లీకల్యాణసుందర స్వామీ"
+   },
+   "bookPage": 28
+  },
+  {
+   "id": "kumara-bala-svami",
+   "no": 14,
+   "section": "kumara",
+   "status": "soon",
+   "name": {
+    "iast": "Bāla Svāmī",
+    "te": "బాల స్వామీ"
+   },
+   "bookPage": 29
+  },
+  {
+   "id": "kumara-bala-svami-another-form",
+   "no": 15,
+   "section": "kumara",
+   "status": "soon",
+   "name": {
+    "iast": "Bāla Svāmī, another form",
+    "te": "బాల స్వామీ"
+   },
+   "bookPage": 29
+  },
+  {
+   "id": "kumara-krauncabhetta-svami",
+   "no": 16,
+   "section": "kumara",
+   "status": "soon",
+   "name": {
+    "iast": "Krauñcabhetta Svāmī",
+    "te": "క్రౌంచభేత్త స్వామీ"
+   },
+   "bookPage": 29
+  },
+  {
+   "id": "kumara-sikhivahana-svami",
+   "no": 17,
+   "section": "kumara",
+   "status": "soon",
+   "name": {
+    "iast": "Śikhivāhana Svāmī",
+    "te": "శిఖివాహన స్వామీ"
+   },
+   "bookPage": 30
+  },
+  {
+   "id": "shakti-rajarajesvari",
+   "no": 1,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Rājarājeśvarī",
+    "te": "రాజరాజేశ్వరీ"
+   },
+   "bookPage": 31
+  },
+  {
+   "id": "shakti-mahakali",
+   "no": 2,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Mahākālī",
+    "te": "మహాకాలీ"
+   },
+   "bookPage": 34
+  },
+  {
+   "id": "shakti-mahalaksmi",
+   "no": 3,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Mahālakṣmī",
+    "te": "మహాలక్ష్మీ"
+   },
+   "bookPage": 34
+  },
+  {
+   "id": "shakti-mahasarasvati",
+   "no": 4,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Mahāsarasvatī",
+    "te": "మహాసరస్వతీ"
+   },
+   "bookPage": 35
+  },
+  {
+   "id": "shakti-animadi-siddhi-devatah",
+   "no": 5,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Aṇimādi Siddhi Devatāḥ",
+    "te": "అణిమాది సిద్ధి దేవతాః"
+   },
+   "bookPage": 36
+  },
+  {
+   "id": "shakti-asta-matrkah-with-mahalaksmi",
+   "no": 6,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Aṣṭa Mātṛkāḥ with Mahālakṣmī",
+    "te": "అష్ట మాతృకాః wఇథ్ మహాలక్ష్మీ"
+   },
+   "bookPage": 36
+  },
+  {
+   "id": "shakti-sarvasanksobhinyadi-dasamudra-devyah",
+   "no": 7,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Sarvasaṅkṣobhiṇyādi Daśamudrā Devyaḥ",
+    "te": "సర్వసంక్షోభిణ్యాది దశముద్రా దేవ్యః"
+   },
+   "bookPage": 37
+  },
+  {
+   "id": "shakti-gupta-yogini",
+   "no": 8,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Gupta Yoginī",
+    "te": "గుప్త యోగినీ"
+   },
+   "bookPage": 38
+  },
+  {
+   "id": "shakti-guptatara-yogini",
+   "no": 9,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Guptatara Yoginī",
+    "te": "గుప్తతర యోగినీ"
+   },
+   "bookPage": 39
+  },
+  {
+   "id": "shakti-sampradaya-yogini",
+   "no": 10,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Sampradāya Yoginī",
+    "te": "సంప్రదాయ యోగినీ"
+   },
+   "bookPage": 39
+  },
+  {
+   "id": "shakti-kulottirna-yogini",
+   "no": 11,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Kulottīrṇa Yoginī",
+    "te": "కులోత్తీర్ణ యోగినీ"
+   },
+   "bookPage": 41
+  },
+  {
+   "id": "shakti-nigarbha-yogini",
+   "no": 12,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Nigarbha Yoginī",
+    "te": "నిగర్భ యోగినీ"
+   },
+   "bookPage": 42
+  },
+  {
+   "id": "shakti-rahasya-yogini",
+   "no": 13,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Rahasya Yoginī",
+    "te": "రహస్య యోగినీ"
+   },
+   "bookPage": 42
+  },
+  {
+   "id": "shakti-atirahasya-yogini",
+   "no": 14,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Atirahasya Yoginī",
+    "te": "అతిరహస్య యోగినీ"
+   },
+   "bookPage": 43
+  },
+  {
+   "id": "shakti-nitya-devatah",
+   "no": 15,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Nityā Devatāḥ",
+    "te": "నిత్యా దేవతాః"
+   },
+   "bookPage": 44
+  },
+  {
+   "id": "shakti-kamesi",
+   "no": 16,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Kāmeśī",
+    "te": "కామేశీ"
+   },
+   "bookPage": 44
+  },
+  {
+   "id": "shakti-bhagamala",
+   "no": 17,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Bhagamālā",
+    "te": "భగమాలా"
+   },
+   "bookPage": 45
+  },
+  {
+   "id": "shakti-nityaklinna",
+   "no": 18,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Nityaklinnā",
+    "te": "నిత్యక్లిన్నా"
+   },
+   "bookPage": 45
+  },
+  {
+   "id": "shakti-bherunda",
+   "no": 19,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Bheruṇḍā",
+    "te": "భేరుండా"
+   },
+   "bookPage": 46
+  },
+  {
+   "id": "shakti-vahnivasini",
+   "no": 20,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Vahnivāsinī",
+    "te": "వహ్నివాసినీ"
+   },
+   "bookPage": 47
+  },
+  {
+   "id": "shakti-vajresvari",
+   "no": 21,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Vajreśvarī",
+    "te": "వజ్రేశ్వరీ"
+   },
+   "bookPage": 47
+  },
+  {
+   "id": "shakti-sivaduti",
+   "no": 22,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Śivadūtī",
+    "te": "శివదూతీ"
+   },
+   "bookPage": 48
+  },
+  {
+   "id": "shakti-tvarita",
+   "no": 23,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Tvaritā",
+    "te": "త్వరితా"
+   },
+   "bookPage": 49
+  },
+  {
+   "id": "shakti-kulasundari",
+   "no": 24,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Kulasundarī",
+    "te": "కులసుందరీ"
+   },
+   "bookPage": 49
+  },
+  {
+   "id": "shakti-nitya",
+   "no": 25,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Nityā",
+    "te": "నిత్యా"
+   },
+   "bookPage": 50
+  },
+  {
+   "id": "shakti-nilapataka",
+   "no": 26,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Nīlapatākā",
+    "te": "నీలపతాకా"
+   },
+   "bookPage": 51
+  },
+  {
+   "id": "shakti-vijaya",
+   "no": 27,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Vijayā",
+    "te": "విజయా"
+   },
+   "bookPage": 51
+  },
+  {
+   "id": "shakti-sarvamangala",
+   "no": 28,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Sarvamaṅgalā",
+    "te": "సర్వమంగలా"
+   },
+   "bookPage": 52
+  },
+  {
+   "id": "shakti-jvalamalini",
+   "no": 29,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Jvālāmālinī",
+    "te": "జ్వాలామాలినీ"
+   },
+   "bookPage": 52
+  },
+  {
+   "id": "shakti-citra",
+   "no": 30,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Citrā",
+    "te": "చిత్రా"
+   },
+   "bookPage": 53
+  },
+  {
+   "id": "shakti-tripurasundari",
+   "no": 31,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Tripurasundarī",
+    "te": "త్రిపురసుందరీ"
+   },
+   "bookPage": 53
+  },
+  {
+   "id": "shakti-sadanga-devi",
+   "no": 32,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Ṣaḍaṅga Devī",
+    "te": "షడంగ దేవీ"
+   },
+   "bookPage": 54
+  },
+  {
+   "id": "shakti-yogini-devi",
+   "no": 33,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Yoginī Devī",
+    "te": "యోగినీ దేవీ"
+   },
+   "bookPage": 54
+  },
+  {
+   "id": "shakti-astadasabhuja-bhadrakali",
+   "no": 34,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Aṣṭādaśabhujā Bhadrakālī",
+    "te": "అష్టాదశభుజా భద్రకాలీ"
+   },
+   "bookPage": 54
+  },
+  {
+   "id": "shakti-muladhara-pithastha-sakini",
+   "no": 35,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Mūlādhāra Pīṭhastha Sākinī",
+    "te": "మూలాధార పీఠస్థ సాకినీ"
+   },
+   "bookPage": 55
+  },
+  {
+   "id": "shakti-svadhisthana-pithastha-kakini",
+   "no": 36,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Svādhiṣṭhāna Pīṭhastha Kākinī",
+    "te": "స్వాధిష్ఠాన పీఠస్థ కాకినీ"
+   },
+   "bookPage": 56
+  },
+  {
+   "id": "shakti-manipuraka-pithastha-lakini",
+   "no": 37,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Maṇipūraka Pīṭhastha Lākinī",
+    "te": "మణిపూరక పీఠస్థ లాకినీ"
+   },
+   "bookPage": 57
+  },
+  {
+   "id": "shakti-anahata-pithastha-rakini",
+   "no": 38,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Anāhata Pīṭhastha Rākinī",
+    "te": "అనాహత పీఠస్థ రాకినీ"
+   },
+   "bookPage": 57
+  },
+  {
+   "id": "shakti-visuddha-pithastha-dakini",
+   "no": 39,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Viśuddha Pīṭhastha Ḍākinī",
+    "te": "విశుద్ధ పీఠస్థ డాకినీ"
+   },
+   "bookPage": 58
+  },
+  {
+   "id": "shakti-ajna-pithastha-hakini",
+   "no": 40,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Ājñā Pīṭhastha Hākinī",
+    "te": "ఆజ్ఞా పీఠస్థ హాకినీ"
+   },
+   "bookPage": 59
+  },
+  {
+   "id": "shakti-jalandhara-pithastha-yakini",
+   "no": 41,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Jālandhara Pīṭhastha Yākinī",
+    "te": "జాలంధర పీఠస్థ యాకినీ"
+   },
+   "bookPage": 59,
+   "checkName": true
+  },
+  {
+   "id": "shakti-brahmi",
+   "no": 42,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Brāhmī",
+    "te": "బ్రాహ్మీ"
+   },
+   "bookPage": 60
+  },
+  {
+   "id": "shakti-mahesvari",
+   "no": 43,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Māheśvarī",
+    "te": "మాహేశ్వరీ"
+   },
+   "bookPage": 60
+  },
+  {
+   "id": "shakti-kaumari",
+   "no": 44,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Kaumārī",
+    "te": "కౌమారీ"
+   },
+   "bookPage": 61
+  },
+  {
+   "id": "shakti-vaisnavi",
+   "no": 45,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Vaiṣṇavī",
+    "te": "వైష్ణవీ"
+   },
+   "bookPage": 61
+  },
+  {
+   "id": "shakti-varahi",
+   "no": 46,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Vārāhī",
+    "te": "వారాహీ"
+   },
+   "bookPage": 62
+  },
+  {
+   "id": "shakti-aindri",
+   "no": 47,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Aindrī",
+    "te": "ఐంద్రీ"
+   },
+   "bookPage": 62
+  },
+  {
+   "id": "shakti-camunda",
+   "no": 48,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Cāmuṇḍā",
+    "te": "చాముండా"
+   },
+   "bookPage": 63
+  },
+  {
+   "id": "shakti-candika",
+   "no": 49,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Caṇḍikā",
+    "te": "చండికా"
+   },
+   "bookPage": 63
+  },
+  {
+   "id": "shakti-sailaputri-durga",
+   "no": 50,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Śailaputrī Durgā",
+    "te": "శైలపుత్రీ దుర్గా"
+   },
+   "bookPage": 64
+  },
+  {
+   "id": "shakti-brahmacarini-durga",
+   "no": 51,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Brahmacāriṇī Durgā",
+    "te": "బ్రహ్మచారిణీ దుర్గా"
+   },
+   "bookPage": 64
+  },
+  {
+   "id": "shakti-candraghanta-durga",
+   "no": 52,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Candraghaṇṭā Durgā",
+    "te": "చంద్రఘంటా దుర్గా"
+   },
+   "bookPage": 64
+  },
+  {
+   "id": "shakti-skanda-durga",
+   "no": 53,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Skanda Durgā",
+    "te": "స్కంద దుర్గా"
+   },
+   "bookPage": 64
+  },
+  {
+   "id": "shakti-kusmanda-durga",
+   "no": 54,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Kūṣmāṇḍa Durgā",
+    "te": "కూష్మాండ దుర్గా"
+   },
+   "bookPage": 65
+  },
+  {
+   "id": "shakti-katyayani-durga",
+   "no": 55,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Kātyāyanī Durgā",
+    "te": "కాత్యాయనీ దుర్గా"
+   },
+   "bookPage": 65
+  },
+  {
+   "id": "shakti-kalaratri-durga",
+   "no": 56,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Kālarātri Durgā",
+    "te": "కాలరాత్రి దుర్గా"
+   },
+   "bookPage": 65
+  },
+  {
+   "id": "shakti-mahagauri-durga",
+   "no": 57,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Mahāgaurī Durgā",
+    "te": "మహాగౌరీ దుర్గా"
+   },
+   "bookPage": 65
+  },
+  {
+   "id": "shakti-siddhidayini",
+   "no": 58,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Siddhidāyinī",
+    "te": "సిద్ధిదాయినీ"
+   },
+   "bookPage": 66
+  },
+  {
+   "id": "shakti-the-nine-durgas",
+   "no": 59,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "The Nine Durgās",
+    "te": "దుర్గాస్"
+   },
+   "bookPage": 66
+  },
+  {
+   "id": "shakti-sodasabhuja-durga",
+   "no": 60,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Ṣoḍaśabhujā Durgā",
+    "te": "షోడశభుజా దుర్గా"
+   },
+   "bookPage": 67
+  },
+  {
+   "id": "shakti-rudramsa-durga",
+   "no": 61,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Rudrāṃśa Durgā",
+    "te": "రుద్రాంశ దుర్గా"
+   },
+   "bookPage": 68
+  },
+  {
+   "id": "shakti-astabhuja-kali",
+   "no": 62,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Aṣṭabhujā Kālī",
+    "te": "అష్టభుజా కాలీ"
+   },
+   "bookPage": 68
+  },
+  {
+   "id": "shakti-navadurga",
+   "no": 63,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Navadurgā",
+    "te": "నవదుర్గా"
+   },
+   "bookPage": 69
+  },
+  {
+   "id": "shakti-pratyangira",
+   "no": 64,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Pratyaṅgirā",
+    "te": "ప్రత్యంగిరా"
+   },
+   "bookPage": 69
+  },
+  {
+   "id": "shakti-sulini",
+   "no": 65,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Śūlinī",
+    "te": "శూలినీ"
+   },
+   "bookPage": 70
+  },
+  {
+   "id": "shakti-dhumavati",
+   "no": 66,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Dhūmāvatī",
+    "te": "ధూమావతీ"
+   },
+   "bookPage": 70
+  },
+  {
+   "id": "shakti-vasyamukhi",
+   "no": 67,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Vaśyamukhī",
+    "te": "వశ్యముఖీ"
+   },
+   "bookPage": 71,
+   "checkName": true
+  },
+  {
+   "id": "shakti-ugratara",
+   "no": 68,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Ugratārā",
+    "te": "ఉగ్రతారా"
+   },
+   "bookPage": 71
+  },
+  {
+   "id": "shakti-kurukulla",
+   "no": 69,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Kurukullā",
+    "te": "కురుకుల్లా"
+   },
+   "bookPage": 72
+  },
+  {
+   "id": "shakti-varuni",
+   "no": 70,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Vāruṇī",
+    "te": "వారుణీ"
+   },
+   "bookPage": 72
+  },
+  {
+   "id": "shakti-aparajita",
+   "no": 71,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Aparājitā",
+    "te": "అపరాజితా"
+   },
+   "bookPage": 73
+  },
+  {
+   "id": "shakti-ksipravidhvamsini",
+   "no": 72,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Kṣipravidhvaṃsinī",
+    "te": "క్షిప్రవిధ్వంసినీ"
+   },
+   "bookPage": 74,
+   "checkName": true
+  },
+  {
+   "id": "shakti-svapnavesini",
+   "no": 73,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Svapnāveśinī",
+    "te": "స్వప్నావేశినీ"
+   },
+   "bookPage": 75
+  },
+  {
+   "id": "shakti-dandanatha-varahi",
+   "no": 74,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Daṇḍanātha Vārāhī",
+    "te": "దండనాథ వారాహీ"
+   },
+   "bookPage": 75
+  },
+  {
+   "id": "shakti-svapna-varahi",
+   "no": 75,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Svapna Vārāhī",
+    "te": "స్వప్న వారాహీ"
+   },
+   "bookPage": 76
+  },
+  {
+   "id": "shakti-suddha-varahi",
+   "no": 76,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Śuddha Vārāhī",
+    "te": "శుద్ధ వారాహీ"
+   },
+   "bookPage": 77
+  },
+  {
+   "id": "shakti-laghusyamala",
+   "no": 77,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Laghuśyāmalā",
+    "te": "లఘుశ్యామలా"
+   },
+   "bookPage": 77
+  },
+  {
+   "id": "shakti-rajamatangi",
+   "no": 78,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Rājamātaṅgī",
+    "te": "రాజమాతంగీ"
+   },
+   "bookPage": 78
+  },
+  {
+   "id": "shakti-bala",
+   "no": 79,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Bālā",
+    "te": "బాలా"
+   },
+   "bookPage": 78
+  },
+  {
+   "id": "shakti-bhuvanesvari",
+   "no": 80,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Bhuvaneśvarī",
+    "te": "భువనేశ్వరీ"
+   },
+   "bookPage": 79
+  },
+  {
+   "id": "shakti-mrtasanjivani",
+   "no": 81,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Mṛtasañjīvanī",
+    "te": "మృతసంజీవనీ"
+   },
+   "bookPage": 79
+  },
+  {
+   "id": "shakti-bagala-devi",
+   "no": 82,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Bagalā Devī",
+    "te": "బగలా దేవీ"
+   },
+   "bookPage": 80
+  },
+  {
+   "id": "shakti-pranasakti-devata",
+   "no": 83,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Prāṇaśakti Devatā",
+    "te": "ప్రాణశక్తి దేవతా"
+   },
+   "bookPage": 80
+  },
+  {
+   "id": "shakti-suddhavidya-devi",
+   "no": 84,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Śuddhavidyā Devī",
+    "te": "శుద్ధవిద్యా దేవీ"
+   },
+   "bookPage": 81
+  },
+  {
+   "id": "shakti-vidya-devi",
+   "no": 85,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Vidyā Devī",
+    "te": "విద్యా దేవీ"
+   },
+   "bookPage": 81
+  },
+  {
+   "id": "shakti-kamesvari",
+   "no": 86,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Kāmeśvarī",
+    "te": "కామేశ్వరీ"
+   },
+   "bookPage": 82
+  },
+  {
+   "id": "shakti-vanasankari-devi",
+   "no": 87,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Vanaśaṅkarī Devī",
+    "te": "వనశంకరీ దేవీ"
+   },
+   "bookPage": 82
+  },
+  {
+   "id": "shakti-sakambhari-devi",
+   "no": 88,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Śākambharī Devī",
+    "te": "శాకంభరీ దేవీ"
+   },
+   "bookPage": 83,
+   "checkName": true
+  },
+  {
+   "id": "shakti-sura-devi",
+   "no": 89,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Surā Devī",
+    "te": "సురా దేవీ"
+   },
+   "bookPage": 84
+  },
+  {
+   "id": "shakti-catuhsasti-kala-devi",
+   "no": 90,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Catuḥṣaṣṭi Kalā Devī",
+    "te": "చతుఃషష్టి కలా దేవీ"
+   },
+   "bookPage": 85
+  },
+  {
+   "id": "shakti-sarvaratnesvari",
+   "no": 91,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Sarvaratneśvarī",
+    "te": "సర్వరత్నేశ్వరీ"
+   },
+   "bookPage": 85,
+   "checkName": true
+  },
+  {
+   "id": "shakti-dvadasarna-devi",
+   "no": 92,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Dvādaśārṇa Devī",
+    "te": "ద్వాదశార్ణ దేవీ"
+   },
+   "bookPage": 86,
+   "checkName": true
+  },
+  {
+   "id": "shakti-tiraskarini-devi",
+   "no": 93,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Tiraskariṇī Devī",
+    "te": "తిరస్కరిణీ దేవీ"
+   },
+   "bookPage": 87
+  },
+  {
+   "id": "shakti-asvarudha-devi",
+   "no": 94,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Aśvārūḍhā Devī",
+    "te": "అశ్వారూఢా దేవీ"
+   },
+   "bookPage": 87
+  },
+  {
+   "id": "shakti-indraksi-devi",
+   "no": 95,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Indrākṣī Devī",
+    "te": "ఇంద్రాక్షీ దేవీ"
+   },
+   "bookPage": 88
+  },
+  {
+   "id": "shakti-tulaja-bhavani",
+   "no": 96,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Tulajā Bhavānī",
+    "te": "తులజా భవానీ"
+   },
+   "bookPage": 88,
+   "checkName": true
+  },
+  {
+   "id": "shakti-candra-paramesvari",
+   "no": 97,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Candra Parameśvarī",
+    "te": "చంద్ర పరమేశ్వరీ"
+   },
+   "bookPage": 89,
+   "checkName": true
+  },
+  {
+   "id": "shakti-tulasi-devi",
+   "no": 98,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Tulasī Devī",
+    "te": "తులసీ దేవీ"
+   },
+   "bookPage": 89
+  },
+  {
+   "id": "shakti-gayatri",
+   "no": 99,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Gāyatrī",
+    "te": "గాయత్రీ"
+   },
+   "bookPage": 90
+  },
+  {
+   "id": "shakti-savitri",
+   "no": 100,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Sāvitrī",
+    "te": "సావిత్రీ"
+   },
+   "bookPage": 91
+  },
+  {
+   "id": "shakti-sarasvati",
+   "no": 101,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Sarasvatī",
+    "te": "సరస్వతీ"
+   },
+   "bookPage": 92
+  },
+  {
+   "id": "shakti-dvibhuja-annapurna",
+   "no": 102,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Dvibhuja Annapūrṇā",
+    "te": "ద్విభుజ అన్నపూర్ణా"
+   },
+   "bookPage": 93
+  },
+  {
+   "id": "shakti-caturbhuja-annapurna",
+   "no": 103,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Caturbhuja Annapūrṇā",
+    "te": "చతుర్భుజ అన్నపూర్ణా"
+   },
+   "bookPage": 93
+  },
+  {
+   "id": "shakti-agnidurga",
+   "no": 104,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Agnidurgā",
+    "te": "అగ్నిదుర్గా"
+   },
+   "bookPage": 94
+  },
+  {
+   "id": "shakti-sitala-devi",
+   "no": 105,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Śītalā Devī",
+    "te": "శీతలా దేవీ"
+   },
+   "bookPage": 94
+  },
+  {
+   "id": "shakti-lopamudra-devata",
+   "no": 106,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Lopāmudrā Devatā",
+    "te": "లోపాముద్రా దేవతా"
+   },
+   "bookPage": 95
+  },
+  {
+   "id": "shakti-dvibhuja-laksmi",
+   "no": 107,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Dvibhuja Lakṣmī",
+    "te": "ద్విభుజ లక్ష్మీ"
+   },
+   "bookPage": 95
+  },
+  {
+   "id": "shakti-gajalaksmi",
+   "no": 108,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Gajalakṣmī",
+    "te": "గజలక్ష్మీ"
+   },
+   "bookPage": 96
+  },
+  {
+   "id": "shakti-mahalaksmi-another-form",
+   "no": 109,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Mahālakṣmī, another form",
+    "te": "మహాలక్ష్మీ"
+   },
+   "bookPage": 97
+  },
+  {
+   "id": "shakti-sridevi",
+   "no": 110,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Śrīdevī",
+    "te": "శ్రీదేవీ"
+   },
+   "bookPage": 97
+  },
+  {
+   "id": "shakti-viralaksmi",
+   "no": 111,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Vīralakṣmī",
+    "te": "వీరలక్ష్మీ"
+   },
+   "bookPage": 98
+  },
+  {
+   "id": "shakti-dvibhuja-viralaksmi",
+   "no": 112,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Dvibhuja Vīralakṣmī",
+    "te": "ద్విభుజ వీరలక్ష్మీ"
+   },
+   "bookPage": 98
+  },
+  {
+   "id": "shakti-astabhuja-viralaksmi",
+   "no": 113,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Aṣṭabhuja Vīralakṣmī",
+    "te": "అష్టభుజ వీరలక్ష్మీ"
+   },
+   "bookPage": 98
+  },
+  {
+   "id": "shakti-prasanna-laksmi",
+   "no": 114,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Prasanna Lakṣmī",
+    "te": "ప్రసన్న లక్ష్మీ"
+   },
+   "bookPage": 99
+  },
+  {
+   "id": "shakti-visnuparivara-saktayah",
+   "no": 115,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Viṣṇuparivāra Śaktayaḥ",
+    "te": "విష్ణుపరివార శక్తయః"
+   },
+   "bookPage": 99
+  },
+  {
+   "id": "shakti-saubhagya-bhuvanesvari",
+   "no": 116,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Saubhāgya Bhuvaneśvarī",
+    "te": "సౌభాగ్య భువనేశ్వరీ"
+   },
+   "bookPage": 100
+  },
+  {
+   "id": "shakti-maya-bhuvanesvari",
+   "no": 117,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Māyā Bhuvaneśvarī",
+    "te": "మాయా భువనేశ్వరీ"
+   },
+   "bookPage": 101
+  },
+  {
+   "id": "shakti-vajraprastarini",
+   "no": 118,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Vajraprastāriṇī",
+    "te": "వజ్రప్రస్తారిణీ"
+   },
+   "bookPage": 101
+  },
+  {
+   "id": "shakti-trikantaki-devi",
+   "no": 119,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Trikaṇṭakī Devī",
+    "te": "త్రికంటకీ దేవీ"
+   },
+   "bookPage": 102
+  },
+  {
+   "id": "shakti-mohini-nitya-devi",
+   "no": 120,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Mohinī Nityā Devī",
+    "te": "మోహినీ నిత్యా దేవీ"
+   },
+   "bookPage": 103
+  },
+  {
+   "id": "shakti-jayadurga",
+   "no": 121,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Jayadurgā",
+    "te": "జయదుర్గా"
+   },
+   "bookPage": 103
+  },
+  {
+   "id": "shakti-vindhyavasini-durga",
+   "no": 122,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Vindhyavāsinī Durgā",
+    "te": "వింధ్యవాసినీ దుర్గా"
+   },
+   "bookPage": 104
+  },
+  {
+   "id": "shakti-ripumarini-durga",
+   "no": 123,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Ripumāriṇī Durgā",
+    "te": "రిపుమారిణీ దుర్గా"
+   },
+   "bookPage": 105
+  },
+  {
+   "id": "shakti-tripurabhairavi",
+   "no": 124,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Tripurabhairavī",
+    "te": "త్రిపురభైరవీ"
+   },
+   "bookPage": 105
+  },
+  {
+   "id": "shakti-sampat-tripurasundari",
+   "no": 125,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Sampat Tripurasundarī",
+    "te": "సంపత్ త్రిపురసుందరీ"
+   },
+   "bookPage": 106,
+   "checkName": true
+  },
+  {
+   "id": "shakti-bala-tripurasundari",
+   "no": 126,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Bālā Tripurasundarī",
+    "te": "బాలా త్రిపురసుందరీ"
+   },
+   "bookPage": 106
+  },
+  {
+   "id": "shakti-nitya-devi",
+   "no": 127,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Nityā Devī",
+    "te": "నిత్యా దేవీ"
+   },
+   "bookPage": 107
+  },
+  {
+   "id": "shakti-tvarita-devi",
+   "no": 128,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Tvaritā Devī",
+    "te": "త్వరితా దేవీ"
+   },
+   "bookPage": 107
+  },
+  {
+   "id": "shakti-kalaratri",
+   "no": 129,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Kālarātri",
+    "te": "కాలరాత్రి"
+   },
+   "bookPage": 108
+  },
+  {
+   "id": "shakti-vagisvari",
+   "no": 130,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Vāgīśvarī",
+    "te": "వాగీశ్వరీ"
+   },
+   "bookPage": 108
+  },
+  {
+   "id": "shakti-deva-vagisvari",
+   "no": 131,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Deva Vāgīśvarī",
+    "te": "దేవ వాగీశ్వరీ"
+   },
+   "bookPage": 109
+  },
+  {
+   "id": "shakti-saubhagya-vagisvari",
+   "no": 132,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Saubhāgya Vāgīśvarī",
+    "te": "సౌభాగ్య వాగీశ్వరీ"
+   },
+   "bookPage": 110
+  },
+  {
+   "id": "shakti-padmanabha-laksmi",
+   "no": 133,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Padmanābha Lakṣmī",
+    "te": "పద్మనాభ లక్ష్మీ"
+   },
+   "bookPage": 110,
+   "checkName": true
+  },
+  {
+   "id": "shakti-catuhsasti-yogini",
+   "no": 134,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Catuḥṣaṣṭi Yoginī",
+    "te": "చతుఃషష్టి యోగినీ"
+   },
+   "bookPage": 111
+  },
+  {
+   "id": "shakti-sarirastha-satcakra-devatah",
+   "no": 135,
+   "section": "shakti",
+   "status": "soon",
+   "name": {
+    "iast": "Śarīrastha Ṣaṭcakra Devatāḥ",
+    "te": "శరీరస్థ షట్చక్ర దేవతాః"
+   },
+   "bookPage": 115
+  },
+  {
+   "id": "akshara-a-kara",
+   "no": 1,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "A-kāra",
+    "te": "అకార"
+   },
+   "bookPage": 117
+  },
+  {
+   "id": "a-kara-2",
+   "no": 2,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "ā-kāra",
+    "te": "ఆకార"
+   },
+   "bookPage": 117
+  },
+  {
+   "id": "akshara-i-kara",
+   "no": 3,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "I-kāra",
+    "te": "ఇకార"
+   },
+   "bookPage": 118
+  },
+  {
+   "id": "i-kara-2",
+   "no": 4,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "ī-kāra",
+    "te": "ఈకార"
+   },
+   "bookPage": 118
+  },
+  {
+   "id": "akshara-u-kara",
+   "no": 5,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "U-kāra",
+    "te": "ఉకార"
+   },
+   "bookPage": 118
+  },
+  {
+   "id": "u-kara-2",
+   "no": 6,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "ū-kāra",
+    "te": "ఊకార"
+   },
+   "bookPage": 119
+  },
+  {
+   "id": "akshara-r-kara",
+   "no": 7,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "ṛ-kāra",
+    "te": "ఋకార"
+   },
+   "bookPage": 119
+  },
+  {
+   "id": "r-kara-2",
+   "no": 8,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "ṝ-kāra",
+    "te": "ౠకార"
+   },
+   "bookPage": 120
+  },
+  {
+   "id": "akshara-l-kara",
+   "no": 9,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "ḷ-kāra",
+    "te": "ఌకార"
+   },
+   "bookPage": 120
+  },
+  {
+   "id": "l-kara-2",
+   "no": 10,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "ḹ-kāra",
+    "te": "ౡకార"
+   },
+   "bookPage": 120
+  },
+  {
+   "id": "akshara-e-kara",
+   "no": 11,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "E-kāra",
+    "te": "ఏకార"
+   },
+   "bookPage": 121
+  },
+  {
+   "id": "akshara-ai-kara",
+   "no": 12,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Ai-kāra",
+    "te": "ఐకార"
+   },
+   "bookPage": 121
+  },
+  {
+   "id": "akshara-o-kara",
+   "no": 13,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "O-kāra",
+    "te": "ఓకార"
+   },
+   "bookPage": 122
+  },
+  {
+   "id": "akshara-au-kara",
+   "no": 14,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Au-kāra",
+    "te": "ఔకార"
+   },
+   "bookPage": 122
+  },
+  {
+   "id": "akshara-am-kara",
+   "no": 15,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Aṃ-kāra",
+    "te": "అంకార"
+   },
+   "bookPage": 123
+  },
+  {
+   "id": "akshara-ah-kara",
+   "no": 16,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Aḥ-kāra",
+    "te": "అఃకార"
+   },
+   "bookPage": 123
+  },
+  {
+   "id": "akshara-ka-kara",
+   "no": 17,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Ka-kāra",
+    "te": "కకార"
+   },
+   "bookPage": 124
+  },
+  {
+   "id": "akshara-kha-kara",
+   "no": 18,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Kha-kāra",
+    "te": "ఖకార"
+   },
+   "bookPage": 124
+  },
+  {
+   "id": "akshara-ga-kara",
+   "no": 19,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Ga-kāra",
+    "te": "గకార"
+   },
+   "bookPage": 125
+  },
+  {
+   "id": "akshara-gha-kara",
+   "no": 20,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Gha-kāra",
+    "te": "ఘకార"
+   },
+   "bookPage": 125
+  },
+  {
+   "id": "akshara-na-kara",
+   "no": 21,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "ṅa-kāra",
+    "te": "ఙకార"
+   },
+   "bookPage": 125
+  },
+  {
+   "id": "akshara-ca-kara",
+   "no": 22,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Ca-kāra",
+    "te": "చకార"
+   },
+   "bookPage": 125
+  },
+  {
+   "id": "akshara-cha-kara",
+   "no": 23,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Cha-kāra",
+    "te": "ఛకార"
+   },
+   "bookPage": 126
+  },
+  {
+   "id": "akshara-ja-kara",
+   "no": 24,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Ja-kāra",
+    "te": "జకార"
+   },
+   "bookPage": 126
+  },
+  {
+   "id": "akshara-jha-kara",
+   "no": 25,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Jha-kāra",
+    "te": "ఝకార"
+   },
+   "bookPage": 127
+  },
+  {
+   "id": "na-kara-2",
+   "no": 26,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "ña-kāra",
+    "te": "ఞకార"
+   },
+   "bookPage": 127
+  },
+  {
+   "id": "akshara-ta-kara",
+   "no": 27,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "ṭa-kāra",
+    "te": "టకార"
+   },
+   "bookPage": 127
+  },
+  {
+   "id": "akshara-tha-kara",
+   "no": 28,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "ṭha-kāra",
+    "te": "ఠకార"
+   },
+   "bookPage": 128
+  },
+  {
+   "id": "akshara-da-kara",
+   "no": 29,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "ḍa-kāra",
+    "te": "డకార"
+   },
+   "bookPage": 128
+  },
+  {
+   "id": "akshara-dha-kara",
+   "no": 30,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "ḍha-kāra",
+    "te": "ఢకార"
+   },
+   "bookPage": 128
+  },
+  {
+   "id": "na-kara-3",
+   "no": 31,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "ṇa-kāra",
+    "te": "ణకార"
+   },
+   "bookPage": 129
+  },
+  {
+   "id": "ta-kara-2",
+   "no": 32,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Ta-kāra",
+    "te": "తకార"
+   },
+   "bookPage": 129
+  },
+  {
+   "id": "tha-kara-2",
+   "no": 33,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Tha-kāra",
+    "te": "థకార"
+   },
+   "bookPage": 130
+  },
+  {
+   "id": "da-kara-2",
+   "no": 34,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Da-kāra",
+    "te": "దకార"
+   },
+   "bookPage": 130
+  },
+  {
+   "id": "dha-kara-2",
+   "no": 35,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Dha-kāra",
+    "te": "ధకార"
+   },
+   "bookPage": 131
+  },
+  {
+   "id": "na-kara-4",
+   "no": 36,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Na-kāra",
+    "te": "నకార"
+   },
+   "bookPage": 131
+  },
+  {
+   "id": "akshara-pa-kara",
+   "no": 37,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Pa-kāra",
+    "te": "పకార"
+   },
+   "bookPage": 131
+  },
+  {
+   "id": "akshara-pha-kara",
+   "no": 38,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Pha-kāra",
+    "te": "ఫకార"
+   },
+   "bookPage": 132
+  },
+  {
+   "id": "akshara-ba-kara",
+   "no": 39,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Ba-kāra",
+    "te": "బకార"
+   },
+   "bookPage": 132
+  },
+  {
+   "id": "akshara-bha-kara",
+   "no": 40,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Bha-kāra",
+    "te": "భకార"
+   },
+   "bookPage": 132
+  },
+  {
+   "id": "akshara-ma-kara",
+   "no": 41,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Ma-kāra",
+    "te": "మకార"
+   },
+   "bookPage": 133
+  },
+  {
+   "id": "akshara-ya-kara",
+   "no": 42,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Ya-kāra",
+    "te": "యకార"
+   },
+   "bookPage": 133
+  },
+  {
+   "id": "akshara-ra-kara",
+   "no": 43,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Ra-kāra",
+    "te": "రకార"
+   },
+   "bookPage": 134
+  },
+  {
+   "id": "akshara-la-kara",
+   "no": 44,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "La-kāra",
+    "te": "లకార"
+   },
+   "bookPage": 134
+  },
+  {
+   "id": "akshara-va-kara",
+   "no": 45,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Va-kāra",
+    "te": "వకార"
+   },
+   "bookPage": 134
+  },
+  {
+   "id": "akshara-sa-kara",
+   "no": 46,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "śa-kāra",
+    "te": "శకార"
+   },
+   "bookPage": 135
+  },
+  {
+   "id": "sa-kara-2",
+   "no": 47,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "ṣa-kāra",
+    "te": "షకార"
+   },
+   "bookPage": 135
+  },
+  {
+   "id": "sa-kara-3",
+   "no": 48,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Sa-kāra",
+    "te": "సకార"
+   },
+   "bookPage": 135
+  },
+  {
+   "id": "akshara-ha-kara",
+   "no": 49,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Ha-kāra",
+    "te": "హకార"
+   },
+   "bookPage": 136
+  },
+  {
+   "id": "la-kara-2",
+   "no": 50,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "ḷa-kāra",
+    "te": "ళకార"
+   },
+   "bookPage": 136
+  },
+  {
+   "id": "akshara-ksa-kara",
+   "no": 51,
+   "section": "akshara",
+   "status": "soon",
+   "name": {
+    "iast": "Kṣa-kāra",
+    "te": "క్షకార"
+   },
+   "bookPage": 136
+  },
+  {
+   "id": "shiva-mahesvara",
+   "no": 1,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Maheśvara",
+    "te": "మహేశ్వర"
+   },
+   "bookPage": 137
+  },
+  {
+   "id": "shiva-gauri",
+   "no": 2,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Gaurī",
+    "te": "గౌరీ"
+   },
+   "bookPage": 138
+  },
+  {
+   "id": "shiva-mahakailasa-murti",
+   "no": 3,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Mahākailāsa Mūrti",
+    "te": "మహాకైలాస మూర్తి"
+   },
+   "bookPage": 139
+  },
+  {
+   "id": "shiva-thirty-two-armed-aghora-murti",
+   "no": 4,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Thirty-two-armed Aghora Mūrti",
+    "te": "అఘోర మూర్తి"
+   },
+   "bookPage": 141
+  },
+  {
+   "id": "shiva-ten-armed-aghora-murti",
+   "no": 5,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Ten-armed Aghora Mūrti",
+    "te": "అఘోర మూర్తి"
+   },
+   "bookPage": 142
+  },
+  {
+   "id": "shiva-mahakala-with-mahakali",
+   "no": 6,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Mahākāla with Mahākālī",
+    "te": "మహాకాల wఇథ్ మహాకాలీ"
+   },
+   "bookPage": 143
+  },
+  {
+   "id": "shiva-amrta-mrtyunjaya",
+   "no": 7,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Amṛta Mṛtyuñjaya",
+    "te": "అమృత మృత్యుంజయ"
+   },
+   "bookPage": 144
+  },
+  {
+   "id": "shiva-nilakantha",
+   "no": 8,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Nīlakaṇṭha",
+    "te": "నీలకంఠ"
+   },
+   "bookPage": 145
+  },
+  {
+   "id": "shiva-rudra-murti",
+   "no": 9,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Rudra Mūrti",
+    "te": "రుద్ర మూర్తి"
+   },
+   "bookPage": 145
+  },
+  {
+   "id": "shiva-five-faced-uma-mahesvara",
+   "no": 10,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Five-faced Umā-Maheśvara",
+    "te": "ఉమామహేశ్వర"
+   },
+   "bookPage": 146
+  },
+  {
+   "id": "shiva-pasupati",
+   "no": 11,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Paśupati",
+    "te": "పశుపతి"
+   },
+   "bookPage": 146
+  },
+  {
+   "id": "shiva-sadyojatadi-panca-murtayah",
+   "no": 12,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Sadyojātādi Pañca Mūrtayaḥ",
+    "te": "సద్యోజాతాది పంచ మూర్తయః"
+   },
+   "bookPage": 147
+  },
+  {
+   "id": "shiva-vamadeva-murti",
+   "no": 13,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Vāmadeva Mūrti",
+    "te": "వామదేవ మూర్తి"
+   },
+   "bookPage": 148
+  },
+  {
+   "id": "shiva-aghora-murti",
+   "no": 14,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Aghora Mūrti",
+    "te": "అఘోర మూర్తి"
+   },
+   "bookPage": 148
+  },
+  {
+   "id": "shiva-tatpurusa-murti",
+   "no": 15,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Tatpuruṣa Mūrti",
+    "te": "తత్పురుష మూర్తి"
+   },
+   "bookPage": 149
+  },
+  {
+   "id": "shiva-isana-murti",
+   "no": 16,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Īśāna Mūrti",
+    "te": "ఈశాన మూర్తి"
+   },
+   "bookPage": 149
+  },
+  {
+   "id": "shiva-ananda-tandava",
+   "no": 17,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Ānanda Tāṇḍava",
+    "te": "ఆనంద తాండవ"
+   },
+   "bookPage": 150
+  },
+  {
+   "id": "shiva-sandhya-tandava",
+   "no": 18,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Sandhyā Tāṇḍava",
+    "te": "సంధ్యా తాండవ"
+   },
+   "bookPage": 151
+  },
+  {
+   "id": "shiva-uma-tandava",
+   "no": 19,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Umā Tāṇḍava",
+    "te": "ఉమా తాండవ"
+   },
+   "bookPage": 152
+  },
+  {
+   "id": "shiva-gauri-tandava",
+   "no": 20,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Gaurī Tāṇḍava",
+    "te": "గౌరీ తాండవ"
+   },
+   "bookPage": 153
+  },
+  {
+   "id": "shiva-kalika-tandava",
+   "no": 21,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Kālikā Tāṇḍava",
+    "te": "కాలికా తాండవ"
+   },
+   "bookPage": 154
+  },
+  {
+   "id": "shiva-tripura-tandava",
+   "no": 22,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Tripura Tāṇḍava",
+    "te": "త్రిపుర తాండవ"
+   },
+   "bookPage": 155
+  },
+  {
+   "id": "shiva-samhara-tandava",
+   "no": 23,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Saṃhāra Tāṇḍava",
+    "te": "సంహార తాండవ"
+   },
+   "bookPage": 156
+  },
+  {
+   "id": "shiva-the-eight-murtis",
+   "no": 24,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "The Eight Mūrtis",
+    "te": "మూర్తిస్"
+   },
+   "bookPage": 157
+  },
+  {
+   "id": "shiva-sambhu",
+   "no": 25,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Śambhu",
+    "te": "శంభు"
+   },
+   "bookPage": 159
+  },
+  {
+   "id": "shiva-pinaki",
+   "no": 26,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Pinākī",
+    "te": "పినాకీ"
+   },
+   "bookPage": 159
+  },
+  {
+   "id": "shiva-girisa",
+   "no": 27,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Girīśa",
+    "te": "గిరీశ"
+   },
+   "bookPage": 159
+  },
+  {
+   "id": "shiva-sthanu",
+   "no": 28,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Sthāṇu",
+    "te": "స్థాణు"
+   },
+   "bookPage": 159
+  },
+  {
+   "id": "shiva-bharga",
+   "no": 29,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Bharga",
+    "te": "భర్గ"
+   },
+   "bookPage": 160
+  },
+  {
+   "id": "shiva-sadasiva",
+   "no": 30,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Sadāśiva",
+    "te": "సదాశివ"
+   },
+   "bookPage": 160,
+   "checkName": true
+  },
+  {
+   "id": "shiva-siva",
+   "no": 31,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Śiva",
+    "te": "శివ"
+   },
+   "bookPage": 160
+  },
+  {
+   "id": "shiva-hara",
+   "no": 32,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Hara",
+    "te": "హర"
+   },
+   "bookPage": 161
+  },
+  {
+   "id": "shiva-sarva",
+   "no": 33,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Śarva",
+    "te": "శర్వ"
+   },
+   "bookPage": 161
+  },
+  {
+   "id": "shiva-kapali",
+   "no": 34,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Kapālī",
+    "te": "కపాలీ"
+   },
+   "bookPage": 161
+  },
+  {
+   "id": "shiva-bhava",
+   "no": 35,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Bhava",
+    "te": "భవ"
+   },
+   "bookPage": 161
+  },
+  {
+   "id": "shiva-candrasekhara",
+   "no": 36,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Candraśekhara",
+    "te": "చంద్రశేఖర"
+   },
+   "bookPage": 163
+  },
+  {
+   "id": "shiva-gauri-another-form",
+   "no": 37,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Gaurī, another form",
+    "te": "గౌరీ"
+   },
+   "bookPage": 163
+  },
+  {
+   "id": "shiva-umamahesvara",
+   "no": 38,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Umāmaheśvara",
+    "te": "ఉమామహేశ్వర"
+   },
+   "bookPage": 164
+  },
+  {
+   "id": "shiva-vrsabharudha",
+   "no": 39,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Vṛṣabhārūḍha",
+    "te": "వృషభారూఢ"
+   },
+   "bookPage": 164
+  },
+  {
+   "id": "shiva-natya-murti",
+   "no": 40,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Nāṭya Mūrti",
+    "te": "నాట్య మూర్తి"
+   },
+   "bookPage": 165
+  },
+  {
+   "id": "shiva-bhiksatana-murti",
+   "no": 41,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Bhikṣāṭana Mūrti",
+    "te": "భిక్షాటన మూర్తి"
+   },
+   "bookPage": 166
+  },
+  {
+   "id": "shiva-kamadahana-murti",
+   "no": 42,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Kāmadahana Mūrti",
+    "te": "కామదహన మూర్తి"
+   },
+   "bookPage": 167
+  },
+  {
+   "id": "shiva-kalahara-murti",
+   "no": 43,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Kālahara Mūrti",
+    "te": "కాలహర మూర్తి"
+   },
+   "bookPage": 168
+  },
+  {
+   "id": "shiva-markandeya",
+   "no": 44,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Mārkaṇḍeya",
+    "te": "మార్కండేయ"
+   },
+   "bookPage": 169
+  },
+  {
+   "id": "shiva-mrtyu",
+   "no": 45,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Mṛtyu",
+    "te": "మృత్యు"
+   },
+   "bookPage": 169
+  },
+  {
+   "id": "shiva-tripurari-murti",
+   "no": 46,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Tripurāri Mūrti",
+    "te": "త్రిపురారి మూర్తి"
+   },
+   "bookPage": 169
+  },
+  {
+   "id": "shiva-jalandharahara-murti",
+   "no": 47,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Jalandharahara Mūrti",
+    "te": "జలంధరహర మూర్తి"
+   },
+   "bookPage": 170
+  },
+  {
+   "id": "shiva-brahmasiraschedaka-murti",
+   "no": 48,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Brahmaśiraśchedaka Mūrti",
+    "te": "బ్రహ్మశిరశ్ఛేదక మూర్తి"
+   },
+   "bookPage": 171
+  },
+  {
+   "id": "shiva-gajasurasamhara-murti",
+   "no": 49,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Gajāsurasaṃhāra Mūrti",
+    "te": "గజాసురసంహార మూర్తి"
+   },
+   "bookPage": 172
+  },
+  {
+   "id": "shiva-virabhadra-murti",
+   "no": 50,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Vīrabhadra Mūrti",
+    "te": "వీరభద్ర మూర్తి"
+   },
+   "bookPage": 173
+  },
+  {
+   "id": "shiva-harihara",
+   "no": 51,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Harihara",
+    "te": "హరిహర"
+   },
+   "bookPage": 174
+  },
+  {
+   "id": "shiva-ardhanarisvara-murti",
+   "no": 52,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Ardhanārīśvara Mūrti",
+    "te": "అర్ధనారీశ్వర మూర్తి"
+   },
+   "bookPage": 175
+  },
+  {
+   "id": "shiva-kiratarjuna",
+   "no": 53,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Kirātārjuna",
+    "te": "కిరాతార్జున"
+   },
+   "bookPage": 176
+  },
+  {
+   "id": "shiva-kankala-murti",
+   "no": 54,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Kaṅkāla Mūrti",
+    "te": "కంకాల మూర్తి"
+   },
+   "bookPage": 177
+  },
+  {
+   "id": "shiva-candesanugraha-murti",
+   "no": 55,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Caṇḍeśānugraha Mūrti",
+    "te": "చండేశానుగ్రహ మూర్తి"
+   },
+   "bookPage": 179
+  },
+  {
+   "id": "shiva-visapaharana-murti",
+   "no": 56,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Viṣāpaharaṇa Mūrti",
+    "te": "విషాపహరణ మూర్తి"
+   },
+   "bookPage": 180
+  },
+  {
+   "id": "shiva-cakradana-murti",
+   "no": 57,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Cakradāna Mūrti",
+    "te": "చక్రదాన మూర్తి"
+   },
+   "bookPage": 181
+  },
+  {
+   "id": "shiva-vighnesvaraprasanna-murti",
+   "no": 58,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Vighneśvaraprasanna Mūrti",
+    "te": "విఘ్నేశ్వరప్రసన్న మూర్తి"
+   },
+   "bookPage": 182
+  },
+  {
+   "id": "shiva-somaskanda-murti",
+   "no": 59,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Somāskanda Mūrti",
+    "te": "సోమాస్కంద మూర్తి"
+   },
+   "bookPage": 183
+  },
+  {
+   "id": "shiva-ekapada-murti",
+   "no": 60,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Ekapāda Mūrti",
+    "te": "ఏకపాద మూర్తి"
+   },
+   "bookPage": 185
+  },
+  {
+   "id": "shiva-sukhasana-murti",
+   "no": 61,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Sukhāsana Mūrti",
+    "te": "సుఖాసన మూర్తి"
+   },
+   "bookPage": 187
+  },
+  {
+   "id": "shiva-daksina-murti",
+   "no": 62,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Dakṣiṇā Mūrti",
+    "te": "దక్షిణా మూర్తి"
+   },
+   "bookPage": 188
+  },
+  {
+   "id": "shiva-lingodbhava-murti",
+   "no": 63,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Liṅgodbhava Mūrti",
+    "te": "లింగోద్భవ మూర్తి"
+   },
+   "bookPage": 189
+  },
+  {
+   "id": "shiva-sarabha-murti",
+   "no": 64,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Śarabha Mūrti",
+    "te": "శరభ మూర్తి"
+   },
+   "bookPage": 190
+  },
+  {
+   "id": "shiva-virabhadra",
+   "no": 65,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Vīrabhadra",
+    "te": "వీరభద్ర"
+   },
+   "bookPage": 191
+  },
+  {
+   "id": "shiva-raksika-murti",
+   "no": 66,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Rakṣikā Mūrti",
+    "te": "రక్షికా మూర్తి"
+   },
+   "bookPage": 192,
+   "checkName": true
+  },
+  {
+   "id": "shiva-sasta",
+   "no": 67,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Śāstā",
+    "te": "శాస్తా"
+   },
+   "bookPage": 193
+  },
+  {
+   "id": "shiva-nandikesvara",
+   "no": 68,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Nandikeśvara",
+    "te": "నందికేశ్వర"
+   },
+   "bookPage": 194
+  },
+  {
+   "id": "shiva-asitanga-bhairava",
+   "no": 69,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Asitāṅga Bhairava",
+    "te": "అసితాంగ భైరవ"
+   },
+   "bookPage": 195
+  },
+  {
+   "id": "shiva-ruru-bhairava",
+   "no": 70,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Ruru Bhairava",
+    "te": "రురు భైరవ"
+   },
+   "bookPage": 195
+  },
+  {
+   "id": "shiva-canda-bhairava",
+   "no": 71,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Caṇḍa Bhairava",
+    "te": "చండ భైరవ"
+   },
+   "bookPage": 196
+  },
+  {
+   "id": "shiva-krodha-bhairava",
+   "no": 72,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Krodha Bhairava",
+    "te": "క్రోధ భైరవ"
+   },
+   "bookPage": 197
+  },
+  {
+   "id": "shiva-unmatta-bhairava",
+   "no": 73,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Unmatta Bhairava",
+    "te": "ఉన్మత్త భైరవ"
+   },
+   "bookPage": 197
+  },
+  {
+   "id": "shiva-kapala-bhairava",
+   "no": 74,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Kapāla Bhairava",
+    "te": "కపాల భైరవ"
+   },
+   "bookPage": 198
+  },
+  {
+   "id": "shiva-bhisana-bhairava",
+   "no": 75,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Bhīṣaṇa Bhairava",
+    "te": "భీషణ భైరవ"
+   },
+   "bookPage": 198
+  },
+  {
+   "id": "shiva-samhara-bhairava",
+   "no": 76,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Saṃhāra Bhairava",
+    "te": "సంహార భైరవ"
+   },
+   "bookPage": 199
+  },
+  {
+   "id": "shiva-svarnakarsana-bhairava",
+   "no": 77,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Svarṇākarṣaṇa Bhairava",
+    "te": "స్వర్ణాకర్షణ భైరవ"
+   },
+   "bookPage": 199
+  },
+  {
+   "id": "shiva-vatuka-bhairava",
+   "no": 78,
+   "section": "shiva",
+   "status": "soon",
+   "name": {
+    "iast": "Vaṭuka Bhairava",
+    "te": "వటుక భైరవ"
+   },
+   "bookPage": 200
+  },
+  {
+   "id": "vishnu-visnu",
+   "no": 1,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Viṣṇu",
+    "te": "విష్ణు"
+   },
+   "bookPage": 203
+  },
+  {
+   "id": "vishnu-laksmi",
+   "no": 2,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Lakṣmī",
+    "te": "లక్ష్మీ"
+   },
+   "bookPage": 204
+  },
+  {
+   "id": "vishnu-bhudevi",
+   "no": 3,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Bhūdevī",
+    "te": "భూదేవీ"
+   },
+   "bookPage": 204
+  },
+  {
+   "id": "vishnu-niladevi",
+   "no": 4,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Nīlādevī",
+    "te": "నీలాదేవీ"
+   },
+   "bookPage": 205
+  },
+  {
+   "id": "vishnu-vaikuntha-narayana",
+   "no": 5,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Vaikuṇṭha Nārāyaṇa",
+    "te": "వైకుంఠ నారాయణ"
+   },
+   "bookPage": 205
+  },
+  {
+   "id": "vishnu-simsumara-murti",
+   "no": 6,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Śiṃśumāra Mūrti",
+    "te": "శింశుమార మూర్తి"
+   },
+   "bookPage": 206
+  },
+  {
+   "id": "vishnu-hayagriva",
+   "no": 7,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Hayagrīva",
+    "te": "హయగ్రీవ"
+   },
+   "bookPage": 207
+  },
+  {
+   "id": "vishnu-hayagriva-another-form",
+   "no": 8,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Hayagrīva, another form",
+    "te": "హయగ్రీవ"
+   },
+   "bookPage": 207
+  },
+  {
+   "id": "vishnu-bhuvaraha-murti",
+   "no": 9,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Bhūvarāha Mūrti",
+    "te": "భూవరాహ మూర్తి"
+   },
+   "bookPage": 208
+  },
+  {
+   "id": "vishnu-dharanivaraha-murti",
+   "no": 10,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Dharaṇīvarāha Mūrti",
+    "te": "ధరణీవరాహ మూర్తి"
+   },
+   "bookPage": 208
+  },
+  {
+   "id": "vishnu-hamsa-murti",
+   "no": 11,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Haṃsa Mūrti",
+    "te": "హంస మూర్తి"
+   },
+   "bookPage": 210
+  },
+  {
+   "id": "vishnu-dadhivamana-murti",
+   "no": 12,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Dadhivāmana Mūrti",
+    "te": "దధివామన మూర్తి"
+   },
+   "bookPage": 210,
+   "checkName": true
+  },
+  {
+   "id": "vishnu-asvattha-narayana",
+   "no": 13,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Aśvattha Nārāyaṇa",
+    "te": "అశ్వత్థ నారాయణ"
+   },
+   "bookPage": 211
+  },
+  {
+   "id": "vishnu-laksmi-nrsimha",
+   "no": 14,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Lakṣmī Nṛsiṃha",
+    "te": "లక్ష్మీ నృసింహ"
+   },
+   "bookPage": 211
+  },
+  {
+   "id": "vishnu-kesava",
+   "no": 15,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Keśava",
+    "te": "కేశవ"
+   },
+   "bookPage": 212
+  },
+  {
+   "id": "vishnu-narayana",
+   "no": 16,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Nārāyaṇa",
+    "te": "నారాయణ"
+   },
+   "bookPage": 212
+  },
+  {
+   "id": "vishnu-madhava",
+   "no": 17,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Mādhava",
+    "te": "మాధవ"
+   },
+   "bookPage": 213
+  },
+  {
+   "id": "vishnu-govinda",
+   "no": 18,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Govinda",
+    "te": "గోవింద"
+   },
+   "bookPage": 213
+  },
+  {
+   "id": "vishnu-visnu-murti",
+   "no": 19,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Viṣṇu Mūrti",
+    "te": "విష్ణు మూర్తి"
+   },
+   "bookPage": 213
+  },
+  {
+   "id": "vishnu-madhusudana",
+   "no": 20,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Madhusūdana",
+    "te": "మధుసూదన"
+   },
+   "bookPage": 214
+  },
+  {
+   "id": "vishnu-trivikrama",
+   "no": 21,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Trivikrama",
+    "te": "త్రివిక్రమ"
+   },
+   "bookPage": 214
+  },
+  {
+   "id": "vishnu-vamana",
+   "no": 22,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Vāmana",
+    "te": "వామన"
+   },
+   "bookPage": 214
+  },
+  {
+   "id": "vishnu-sridhara",
+   "no": 23,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Śrīdhara",
+    "te": "శ్రీధర"
+   },
+   "bookPage": 215
+  },
+  {
+   "id": "vishnu-hrsikesa",
+   "no": 24,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Hṛṣīkeśa",
+    "te": "హృషీకేశ"
+   },
+   "bookPage": 215
+  },
+  {
+   "id": "vishnu-padmanabha",
+   "no": 25,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Padmanābha",
+    "te": "పద్మనాభ"
+   },
+   "bookPage": 215
+  },
+  {
+   "id": "vishnu-damodara",
+   "no": 26,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Dāmodara",
+    "te": "దామోదర"
+   },
+   "bookPage": 216
+  },
+  {
+   "id": "vishnu-sankarsana",
+   "no": 27,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Saṅkarṣaṇa",
+    "te": "సంకర్షణ"
+   },
+   "bookPage": 216
+  },
+  {
+   "id": "vishnu-vasudeva",
+   "no": 28,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Vāsudeva",
+    "te": "వాసుదేవ"
+   },
+   "bookPage": 216
+  },
+  {
+   "id": "vishnu-pradyumna",
+   "no": 29,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Pradyumna",
+    "te": "ప్రద్యుమ్న"
+   },
+   "bookPage": 217
+  },
+  {
+   "id": "vishnu-aniruddha",
+   "no": 30,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Aniruddha",
+    "te": "అనిరుద్ధ"
+   },
+   "bookPage": 217
+  },
+  {
+   "id": "vishnu-purusottama",
+   "no": 31,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Puruṣottama",
+    "te": "పురుషోత్తమ"
+   },
+   "bookPage": 217
+  },
+  {
+   "id": "vishnu-adhoksaja",
+   "no": 32,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Adhokṣaja",
+    "te": "అధోక్షజ"
+   },
+   "bookPage": 217
+  },
+  {
+   "id": "vishnu-narasimha",
+   "no": 33,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Nārasiṃha",
+    "te": "నారసింహ"
+   },
+   "bookPage": 218
+  },
+  {
+   "id": "vishnu-acyuta",
+   "no": 34,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Acyuta",
+    "te": "అచ్యుత"
+   },
+   "bookPage": 218
+  },
+  {
+   "id": "vishnu-janardana",
+   "no": 35,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Janārdana",
+    "te": "జనార్దన"
+   },
+   "bookPage": 218
+  },
+  {
+   "id": "vishnu-upendra",
+   "no": 36,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Upendra",
+    "te": "ఉపేంద్ర"
+   },
+   "bookPage": 218
+  },
+  {
+   "id": "vishnu-srihari",
+   "no": 37,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Śrīhari",
+    "te": "శ్రీహరి"
+   },
+   "bookPage": 219
+  },
+  {
+   "id": "vishnu-krsna",
+   "no": 38,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Kṛṣṇa",
+    "te": "కృష్ణ"
+   },
+   "bookPage": 219
+  },
+  {
+   "id": "vishnu-sankarsana-vyuha-form",
+   "no": 39,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Saṅkarṣaṇa, vyūha form",
+    "te": "సంకర్షణ"
+   },
+   "bookPage": 221
+  },
+  {
+   "id": "vishnu-vasudeva-vyuha-form",
+   "no": 40,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Vāsudeva, vyūha form",
+    "te": "వాసుదేవ"
+   },
+   "bookPage": 222
+  },
+  {
+   "id": "vishnu-pradyumna-vyuha-form",
+   "no": 41,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Pradyumna, vyūha form",
+    "te": "ప్రద్యుమ్న"
+   },
+   "bookPage": 222
+  },
+  {
+   "id": "vishnu-aniruddha-vyuha-form",
+   "no": 42,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Aniruddha, vyūha form",
+    "te": "అనిరుద్ధ"
+   },
+   "bookPage": 222
+  },
+  {
+   "id": "vishnu-matsya",
+   "no": 43,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Matsya",
+    "te": "మత్స్య"
+   },
+   "bookPage": 223
+  },
+  {
+   "id": "vishnu-kurma",
+   "no": 44,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Kūrma",
+    "te": "కూర్మ"
+   },
+   "bookPage": 223
+  },
+  {
+   "id": "vishnu-nrsimha",
+   "no": 45,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Nṛsiṃha",
+    "te": "నృసింహ"
+   },
+   "bookPage": 223
+  },
+  {
+   "id": "vishnu-vamana-avatara",
+   "no": 46,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Vāmana avatāra",
+    "te": "వామన అవతార"
+   },
+   "bookPage": 224
+  },
+  {
+   "id": "vishnu-parasurama",
+   "no": 47,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Paraśurāma",
+    "te": "పరశురామ"
+   },
+   "bookPage": 224
+  },
+  {
+   "id": "vishnu-rama",
+   "no": 48,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Rāma",
+    "te": "రామ"
+   },
+   "bookPage": 225
+  },
+  {
+   "id": "vishnu-buddha",
+   "no": 49,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Buddha",
+    "te": "బుద్ధ"
+   },
+   "bookPage": 225
+  },
+  {
+   "id": "vishnu-kalki",
+   "no": 50,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Kalki",
+    "te": "కల్కి"
+   },
+   "bookPage": 225
+  },
+  {
+   "id": "vishnu-krsna-avatara",
+   "no": 51,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Kṛṣṇa avatāra",
+    "te": "కృష్ణ అవతార"
+   },
+   "bookPage": 226
+  },
+  {
+   "id": "vishnu-laksmi-narayana",
+   "no": 52,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Lakṣmī Nārāyaṇa",
+    "te": "లక్ష్మీ నారాయణ"
+   },
+   "bookPage": 228
+  },
+  {
+   "id": "vishnu-surya-narayana",
+   "no": 53,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Sūrya Nārāyaṇa",
+    "te": "సూర్య నారాయణ"
+   },
+   "bookPage": 228
+  },
+  {
+   "id": "vishnu-eight-faced-gandabherunda-nrsimha",
+   "no": 54,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Eight-faced Gaṇḍabheruṇḍa Nṛsiṃha",
+    "te": "గండభేరుండ నృసింహ"
+   },
+   "bookPage": 229
+  },
+  {
+   "id": "vishnu-five-faced-narasimha",
+   "no": 55,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Five-faced Nārasiṃha",
+    "te": "నారసింహ"
+   },
+   "bookPage": 229
+  },
+  {
+   "id": "vishnu-rama-another-form",
+   "no": 56,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Rāma, another form",
+    "te": "రామ"
+   },
+   "bookPage": 230,
+   "checkName": true
+  },
+  {
+   "id": "vishnu-ananta-murti",
+   "no": 57,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Ananta Mūrti",
+    "te": "అనంత మూర్తి"
+   },
+   "bookPage": 231
+  },
+  {
+   "id": "vishnu-gopalakrsna",
+   "no": 58,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Gopālakṛṣṇa",
+    "te": "గోపాలకృష్ణ"
+   },
+   "bookPage": 232
+  },
+  {
+   "id": "vishnu-madanagopala",
+   "no": 59,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Madanagopāla",
+    "te": "మదనగోపాల"
+   },
+   "bookPage": 232
+  },
+  {
+   "id": "vishnu-sudarsana",
+   "no": 60,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Sudarśana",
+    "te": "సుదర్శన"
+   },
+   "bookPage": 233
+  },
+  {
+   "id": "vishnu-sudarsana-cakra",
+   "no": 61,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Sudarśana Cakra",
+    "te": "సుదర్శన చక్ర"
+   },
+   "bookPage": 234
+  },
+  {
+   "id": "vishnu-visvaksena",
+   "no": 62,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Viṣvaksena",
+    "te": "విష్వక్సేన"
+   },
+   "bookPage": 235
+  },
+  {
+   "id": "vishnu-pancamukha-anjaneya",
+   "no": 63,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Pañcamukha Āñjaneya",
+    "te": "పంచముఖ ఆంజనేయ"
+   },
+   "bookPage": 235
+  },
+  {
+   "id": "vishnu-yoga-sayana",
+   "no": 64,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Yoga Śayana",
+    "te": "యోగ శయన"
+   },
+   "bookPage": 239
+  },
+  {
+   "id": "vishnu-srsti-sayana",
+   "no": 65,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Sṛṣṭi Śayana",
+    "te": "సృష్టి శయన"
+   },
+   "bookPage": 240
+  },
+  {
+   "id": "vishnu-bhoga-sayana",
+   "no": 66,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Bhoga Śayana",
+    "te": "భోగ శయన"
+   },
+   "bookPage": 241
+  },
+  {
+   "id": "vishnu-samhara-sayana",
+   "no": 67,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Saṃhāra Śayana",
+    "te": "సంహార శయన"
+   },
+   "bookPage": 243
+  },
+  {
+   "id": "vishnu-yogasana-murti",
+   "no": 68,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Yogāsana Mūrti",
+    "te": "యోగాసన మూర్తి"
+   },
+   "bookPage": 251
+  },
+  {
+   "id": "vishnu-bhogasana-murti",
+   "no": 69,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Bhogāsana Mūrti",
+    "te": "భోగాసన మూర్తి"
+   },
+   "bookPage": 252
+  },
+  {
+   "id": "vishnu-srstyasana-murti",
+   "no": 70,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Sṛṣṭyāsana Mūrti",
+    "te": "సృష్ట్యాసన మూర్తి"
+   },
+   "bookPage": 253
+  },
+  {
+   "id": "vishnu-samharasana-murti",
+   "no": 71,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Saṃhārāsana Mūrti",
+    "te": "సంహారాసన మూర్తి"
+   },
+   "bookPage": 254
+  },
+  {
+   "id": "vishnu-yoga-sthanaka-murti",
+   "no": 72,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Yoga Sthānaka Mūrti",
+    "te": "యోగ స్థానక మూర్తి"
+   },
+   "bookPage": 263
+  },
+  {
+   "id": "vishnu-bhoga-sthanaka-murti",
+   "no": 73,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Bhoga Sthānaka Mūrti",
+    "te": "భోగ స్థానక మూర్తి"
+   },
+   "bookPage": 264
+  },
+  {
+   "id": "vishnu-srsti-sthanaka-murti",
+   "no": 74,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Sṛṣṭi Sthānaka Mūrti",
+    "te": "సృష్టి స్థానక మూర్తి"
+   },
+   "bookPage": 265
+  },
+  {
+   "id": "vishnu-samhara-sthanaka-murti",
+   "no": 75,
+   "section": "vishnu",
+   "status": "soon",
+   "name": {
+    "iast": "Saṃhāra Sthānaka Mūrti",
+    "te": "సంహార స్థానక మూర్తి"
+   },
+   "bookPage": 265
+  },
+  {
+   "id": "devi-adilaksmi",
+   "no": 1,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Ādilakṣmī",
+    "te": "ఆదిలక్ష్మీ"
+   },
+   "bookPage": 271
+  },
+  {
+   "id": "devi-santanalaksmi",
+   "no": 2,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Santānalakṣmī",
+    "te": "సంతానలక్ష్మీ"
+   },
+   "bookPage": 271
+  },
+  {
+   "id": "devi-gajalaksmi",
+   "no": 3,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Gajalakṣmī",
+    "te": "గజలక్ష్మీ"
+   },
+   "bookPage": 272
+  },
+  {
+   "id": "devi-dhanalaksmi",
+   "no": 4,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Dhanalakṣmī",
+    "te": "ధనలక్ష్మీ"
+   },
+   "bookPage": 272
+  },
+  {
+   "id": "devi-dhanyalaksmi",
+   "no": 5,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Dhānyalakṣmī",
+    "te": "ధాన్యలక్ష్మీ"
+   },
+   "bookPage": 273
+  },
+  {
+   "id": "devi-vijayalaksmi",
+   "no": 6,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Vijayalakṣmī",
+    "te": "విజయలక్ష్మీ"
+   },
+   "bookPage": 273
+  },
+  {
+   "id": "devi-aisvaryalaksmi",
+   "no": 7,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Aiśvaryalakṣmī",
+    "te": "ఐశ్వర్యలక్ష్మీ"
+   },
+   "bookPage": 274
+  },
+  {
+   "id": "devi-viralaksmi",
+   "no": 8,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Vīralakṣmī",
+    "te": "వీరలక్ష్మీ"
+   },
+   "bookPage": 274
+  },
+  {
+   "id": "devi-kamaksi-devi",
+   "no": 9,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Kāmākṣī Devī",
+    "te": "కామాక్షీ దేవీ"
+   },
+   "bookPage": 275
+  },
+  {
+   "id": "devi-yoga-sakti",
+   "no": 10,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Yoga Śakti",
+    "te": "యోగ శక్తి"
+   },
+   "bookPage": 276
+  },
+  {
+   "id": "devi-bhoga-sakti",
+   "no": 11,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Bhoga Śakti",
+    "te": "భోగ శక్తి"
+   },
+   "bookPage": 276
+  },
+  {
+   "id": "devi-asana-bhoga-sakti",
+   "no": 12,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Āsana Bhoga Śakti",
+    "te": "ఆసన భోగ శక్తి"
+   },
+   "bookPage": 276
+  },
+  {
+   "id": "devi-sthanaka-bhoga-sakti",
+   "no": 13,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Sthānaka Bhoga Śakti",
+    "te": "స్థానక భోగ శక్తి"
+   },
+   "bookPage": 277
+  },
+  {
+   "id": "devi-vira-sakti",
+   "no": 14,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Vīra Śakti",
+    "te": "వీర శక్తి"
+   },
+   "bookPage": 278
+  },
+  {
+   "id": "devi-gauri",
+   "no": 15,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Gaurī",
+    "te": "గౌరీ"
+   },
+   "bookPage": 278
+  },
+  {
+   "id": "devi-valli",
+   "no": 16,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Vallī",
+    "te": "వల్లీ"
+   },
+   "bookPage": 279
+  },
+  {
+   "id": "devi-devasena",
+   "no": 17,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Devasenā",
+    "te": "దేవసేనా"
+   },
+   "bookPage": 280
+  },
+  {
+   "id": "devi-mahasmrti",
+   "no": 18,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Mahāsmṛti",
+    "te": "మహాస్మృతి"
+   },
+   "bookPage": 280,
+   "checkName": true
+  },
+  {
+   "id": "devi-sitala-devi",
+   "no": 19,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Śītalā Devī",
+    "te": "శీతలా దేవీ"
+   },
+   "bookPage": 281
+  },
+  {
+   "id": "devi-purna-devi",
+   "no": 20,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Pūrṇā Devī",
+    "te": "పూర్ణా దేవీ"
+   },
+   "bookPage": 281
+  },
+  {
+   "id": "devi-puskala-devi",
+   "no": 21,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Puṣkalā Devī",
+    "te": "పుష్కలా దేవీ"
+   },
+   "bookPage": 282
+  },
+  {
+   "id": "devi-visnudurga-devi",
+   "no": 22,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Viṣṇudurgā Devī",
+    "te": "విష్ణుదుర్గా దేవీ"
+   },
+   "bookPage": 282
+  },
+  {
+   "id": "devi-tripurasundari-devi",
+   "no": 23,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Tripurasundarī Devī",
+    "te": "త్రిపురసుందరీ దేవీ"
+   },
+   "bookPage": 283
+  },
+  {
+   "id": "devi-ganga",
+   "no": 24,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Gaṅgā",
+    "te": "గంగా"
+   },
+   "bookPage": 283
+  },
+  {
+   "id": "devi-yamuna-devi",
+   "no": 25,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Yamunā Devī",
+    "te": "యమునా దేవీ"
+   },
+   "bookPage": 284
+  },
+  {
+   "id": "devi-draupadi-devi",
+   "no": 26,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Draupadī Devī",
+    "te": "ద్రౌపదీ దేవీ"
+   },
+   "bookPage": 284
+  },
+  {
+   "id": "devi-kalyanasundara-murti",
+   "no": 27,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Kalyāṇasundara Mūrti",
+    "te": "కల్యాణసుందర మూర్తి"
+   },
+   "bookPage": 284
+  },
+  {
+   "id": "devi-revanta",
+   "no": 28,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Revanta",
+    "te": "రేవంత"
+   },
+   "bookPage": 286
+  },
+  {
+   "id": "devi-sivakanta",
+   "no": 29,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Śivakānta",
+    "te": "శివకాంత"
+   },
+   "bookPage": 287,
+   "checkName": true
+  },
+  {
+   "id": "devi-adhikanthesvara",
+   "no": 30,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Adhikaṇṭheśvara",
+    "te": "అధికంఠేశ్వర"
+   },
+   "bookPage": 287,
+   "checkName": true
+  },
+  {
+   "id": "devi-pattyamma",
+   "no": 31,
+   "section": "devi",
+   "status": "soon",
+   "name": {
+    "iast": "Pattyammā",
+    "te": "పత్త్యమ్మా"
+   },
+   "bookPage": 288,
+   "checkName": true
+  },
+  {
+   "id": "navagraha-surya",
+   "no": 1,
+   "section": "navagraha",
+   "status": "soon",
+   "name": {
+    "iast": "Sūrya",
+    "te": "సూర్య"
+   },
+   "bookPage": 288
+  },
+  {
+   "id": "navagraha-candra",
+   "no": 2,
+   "section": "navagraha",
+   "status": "soon",
+   "name": {
+    "iast": "Candra",
+    "te": "చంద్ర"
+   },
+   "bookPage": 289
+  },
+  {
+   "id": "navagraha-angaraka",
+   "no": 3,
+   "section": "navagraha",
+   "status": "soon",
+   "name": {
+    "iast": "Aṅgāraka",
+    "te": "అంగారక"
+   },
+   "bookPage": 289
+  },
+  {
+   "id": "navagraha-budha",
+   "no": 4,
+   "section": "navagraha",
+   "status": "soon",
+   "name": {
+    "iast": "Budha",
+    "te": "బుధ"
+   },
+   "bookPage": 289
+  },
+  {
+   "id": "navagraha-brhaspati",
+   "no": 5,
+   "section": "navagraha",
+   "status": "soon",
+   "name": {
+    "iast": "Bṛhaspati",
+    "te": "బృహస్పతి"
+   },
+   "bookPage": 290
+  },
+  {
+   "id": "navagraha-sukra",
+   "no": 6,
+   "section": "navagraha",
+   "status": "soon",
+   "name": {
+    "iast": "Śukra",
+    "te": "శుక్ర"
+   },
+   "bookPage": 290
+  },
+  {
+   "id": "navagraha-sanaiscara",
+   "no": 7,
+   "section": "navagraha",
+   "status": "soon",
+   "name": {
+    "iast": "Śanaiścara",
+    "te": "శనైశ్చర"
+   },
+   "bookPage": 291
+  },
+  {
+   "id": "navagraha-rahu",
+   "no": 8,
+   "section": "navagraha",
+   "status": "soon",
+   "name": {
+    "iast": "Rāhu",
+    "te": "రాహు"
+   },
+   "bookPage": 291
+  },
+  {
+   "id": "navagraha-ketu",
+   "no": 9,
+   "section": "navagraha",
+   "status": "soon",
+   "name": {
+    "iast": "Ketu",
+    "te": "కేతు"
+   },
+   "bookPage": 292
+  }
+ ],
+ "proportions": {
+  "ganapati-panca-tala": {
+   "image": "images/proportions/ganapati-panca-tala.png",
+   "title": "Uttama pañca-tāla Vināyaka, front and side views",
+   "bookPage": 19,
+   "intro": "The book gives this chart for Gaṇapati figures. It follows the uttama pañca-tāla canon of the Kāśyapa Śilpa Śāstra, in which the whole figure measures five face-lengths (tālas). That squat canon gives Gaṇapati and child forms their round, compact build.",
+   "tips": [
+    [
+     "Use the face as your unit.",
+     "Measure the face height on your sketch and step it down the centre line: about five steps from the top of the crown to the soles."
+    ],
+    [
+     "The tick marks",
+     "beside each figure divide every tāla into smaller parts for the crown, face, neck, chest, belly, thighs, knees, shins and feet."
+    ],
+    [
+     "The side view",
+     "shows how far the belly and trunk stand out. Use it to place the curve of the trunk over the belly."
+    ],
+    [
+     "For seated forms,",
+     "keep the head-and-chest measures from the chart, and fold the legs into roughly the height of one tāla."
+    ]
+   ]
+  }
+ }
 }
