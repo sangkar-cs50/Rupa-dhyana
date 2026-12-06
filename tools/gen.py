@@ -17,6 +17,7 @@ OBJ.update({
  'spear': ('Spear (śakti / vel)', '#9aa3a8', 'Steel leaf-shaped blade'),
 })
 OBJ.update({'broom': ('Broom (mārjanī)', '#c8a46a', 'Straw'), 'stylus': ('Stylus (lekhanī)', '#8a5a2b', 'Wood and iron')})
+OBJ.update({'drum': ('Kettle-drum (bherī)', '#8a5a2b', 'Wood and hide'), 'bhindi': ('Javelin (bhiṇḍipāla)', '#9aa3a8', 'Iron'), 'sheath': ('Sword-sheath (kośa)', '#6b4226', 'Leather'), 'pattisa': ('Spear-axe (paṭṭiśa)', '#9aa3a8', 'Steel'), 'myna': ('Myna bird (śārikā)', '#3a3a3a', 'Black with a yellow beak')})
 OBJ.update({'mirror': ('Mirror (ādarśa)', '#c0c7cc', 'Polished silver'), 'oar': ('Jewelled oar (aritra)', '#d4a017', 'Gold'), 'tongue': ("An enemy's tongue (jihvā)", '#c0392b', 'Red'), 'ladle': ('Ladle (darvī)', '#d4a017', 'Gold'), 'deer': ('Deer (hariṇa)', '#b98a55', 'Fawn'), 'vessel': ('Vessel (kalaśa)', '#b87333', 'Copper')})
 OBJ.update({
  'flowerarrows': ('Five flower arrows (puṣpa-bāṇa)', '#e86a8f', 'Pink-tipped'), 'plough': ('Plough (hala)', '#8a5a2b', 'Wood and iron'),
@@ -32,6 +33,7 @@ OBJ.update({
  'jnana': ('Jñāna mudrā (gesture of knowledge)', None, 'Thumb and forefinger joined'), 'wealth': ('Wealth (dhana)', '#d4a017', 'Gold coins'),
 })
 BODY.update({'patala': ('Pāṭala (rose-pink)', '#e07a6a', 'rose-pink'), 'black': ('Kṛṣṇa (black)', '#2b2b33', 'black'), 'multi': ('Citra (many-coloured)', '#b48ac0', 'many-coloured'),'coral': ('Pravāla (coral red)', '#d9483b', 'coral red'), 'lotusred': ('Padma (red-lotus pink)', '#e0604a', 'red like a red lotus')})
+BODY.update({'smoke': ('Dhūmra (smoke-grey)', '#8d8f91', 'smoky grey'), 'babhru': ('Babhru (tawny)', '#b5733c', 'tawny brown')})
 
 def te(line):
     line = line.replace("||", "॥").replace("|", "।")
